@@ -1,0 +1,149 @@
+---
+npc_id: 10532
+constant:
+  accessibility: 0
+  items:
+    - item: 995
+      minimum: 1000000
+      maximum: 5000000
+common:
+  accessibility: 10
+  items:
+    - item: 6199
+      minimum: 1
+      maximum: 5
+    - item: 21034
+      minimum: 1
+      maximum: 1
+    - item: 21079
+      minimum: 1
+      maximum: 1
+    - item: 26482
+      minimum: 1
+      maximum: 1
+uncommon:
+  accessibility: 120
+  items:
+    - item: 6199
+      minimum: 1
+      maximum: 5
+    - item: 6828
+      minimum: 1
+      maximum: 3
+    - item: 13346
+      minimum: 1
+      maximum: 2
+    - item: 20788
+      minimum: 1
+      maximum: 1
+    - item: 21295
+      minimum: 1
+      maximum: 1
+    - item: 22323
+      minimum: 1
+      maximum: 1
+    - item: 22325
+      minimum: 1
+      maximum: 1
+    - item: 20997
+      minimum: 1
+      maximum: 1
+    - item: 29796
+      minimum: 1
+      maximum: 1
+    - item: 22093
+      minimum: 1
+      maximum: 5
+    - item: 11181
+      minimum: 1
+      maximum: 2
+rare:
+  accessibility: 200
+  items:
+    - item: 2396
+      minimum: 1
+      maximum: 1
+    - item: 8167
+      minimum: 1
+      maximum: 1
+    - item: 33144
+      minimum: 1
+      maximum: 1
+    - item: 33145
+      minimum: 1
+      maximum: 1
+    - item: 33146
+      minimum: 1
+      maximum: 1
+    - item: 26241
+      minimum: 1
+      maximum: 1
+    - item: 26243
+      minimum: 1
+      maximum: 1
+    - item: 26243
+      minimum: 1
+      maximum: 1
+    - item: 26245
+      minimum: 1
+      maximum: 1
+    - item: 26382
+      minimum: 1
+      maximum: 1
+    - item: 26384
+      minimum: 1
+      maximum: 1
+    - item: 26386
+      minimum: 1
+      maximum: 1
+    - item: 27275
+      minimum: 1
+      maximum: 1
+    - item: 12817
+      minimum: 1
+      maximum: 1
+very_rare:
+  accessibility: 1000
+  items:
+    - item: 786
+      minimum: 1
+      maximum: 1
+    - item: 27624
+      minimum: 1
+      maximum: 1
+    - item: 25739
+      minimum: 1
+      maximum: 1
+    - item: 26374
+      minimum: 1
+      maximum: 1
+    - item: 28955
+      minimum: 1
+      maximum: 1
+extremely_rare:
+  accessibility: 1500
+  items:
+    - item: 761
+      minimum: 1
+      maximum: 1
+    - item: 28543
+      minimum: 1
+      maximum: 1
+    - item: 28547
+      minimum: 1
+      maximum: 1
+    - item: 28540
+      minimum: 1
+      maximum: 1
+    - item: 28331
+      minimum: 1
+      maximum: 3
+    - item: 25476
+      minimum: 1
+      maximum: 3
+    - item: 25744
+      minimum: 1
+      maximum: 3
+    - item: 25350
+      minimum: 1
+      maximum: 1

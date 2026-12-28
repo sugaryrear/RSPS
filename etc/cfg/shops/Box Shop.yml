@@ -1,0 +1,30 @@
+---
+id: 600
+name: "Box Shop"
+items:
+  - id: 6679 #mini mystery
+    price: 100
+  - id: 6199 #mystery
+    price: 5
+  - id: 6677 #mini smb
+    price: 200
+  - id: 6828 #smb
+    price: 10
+  - id: 6678 #mini ultra
+    price: 400
+  - id: 13346 #ultra
+    price: 20
+  - id: 12585 #mini cox
+    price: 800
+  - id: 12582 #cox
+    price: 1600
+  - id: 12579 #arbo
+    price: 6400
+  - id: 12588 #dono
+    price: 30000
+  - id: 6855 #nomad chest
+    price: 20000
+  - id: 11739 #vote
+    price: 3
+  - id: 19897 #cosmetic
+    price: 5

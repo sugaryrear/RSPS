@@ -1,0 +1,14 @@
+---
+id: 201
+name: "Warrior Guild Food Shop"
+items:
+  - name: "Trout"
+    amount: 10
+  - name: "bass"
+    amount: 10
+  - name: "plain pizza"
+    amount: 5
+  - name: "potato with cheese"
+    amount: 10
+  - name: "stew"
+    amount: 10

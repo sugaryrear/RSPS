@@ -1,0 +1,23 @@
+---
+id: 31
+name: "Ivan's Supplies"
+restockTicks: 1 # 0.6s (1t)
+items:
+  - name: "Silver sickle"
+    amount: 20
+    price: 175
+  - name: "Silver sickle b"
+    amount: 20
+    price: 250
+  - name: "Rod of ivandis 10"
+    amount: 20
+    price: 1000
+  - name: "Ivandis flail"
+    amount: 20
+    price: 20000
+  - name: "Blisterwood flail"
+    amount: 20
+    price: 40000
+  - name: "Blisterwood sickle"
+    amount: 20
+    price: 20000

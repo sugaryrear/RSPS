@@ -1,0 +1,160 @@
+npc_id: 6503
+
+constant:
+  accessibility: 0
+  items:
+    - name: "big bones"
+      minimum: 1
+      maximum: 1
+
+uncommon:
+  accessibility: 13
+  items:
+    - name: "coins"
+      minimum: 50000
+      maximum: 50000
+
+very_uncommon:
+  accessibility: 18
+  items:
+    - name: "rune pickaxe noted"
+      minimum: 1
+      maximum: 5
+    - name: "blood rune"
+      minimum: 1
+      maximum: 500
+    - name: "death rune"
+      minimum: 1
+      maximum: 700
+    - name: "chaos rune"
+      minimum: 1
+      maximum: 900
+    - name: "blighted anglerfish"
+      minimum: 5
+      maximum: 6
+    - name: "blighted karambwan"
+      minimum: 5
+      maximum: 6
+    - name: "ranging potion2"
+      minimum: 2
+      maximum: 3
+    - name: "super combat potion2"
+      minimum: 2
+      maximum: 3
+
+kinda_rare:
+  accessibility: 30
+  items:
+    - name: "soul rune"
+      minimum: 1
+      maximum: 600
+    - name: "mahogany logs noted"
+      minimum: 1
+      maximum: 600
+    - name: "limpwurt root noted"
+      minimum: 1
+      maximum: 100
+    - name: "magic logs noted"
+      minimum: 1
+      maximum: 225
+    - name: "ranarr seed"
+      minimum: 1
+      maximum: 11
+    - name: "snapdragon seed"
+      minimum: 1
+      maximum: 8
+    - name: "dark crab noted"
+      minimum: 1
+      maximum: 50
+    - name: "super restore4 noted"
+      minimum: 1
+      maximum: 10
+    - name: "cannonball"
+      minimum: 1
+      maximum: 600
+    - name: "rune 2h sword noted"
+      minimum: 1
+      maximum: 3
+    - name: "uncut ruby noted"
+      minimum: 1
+      maximum: 75
+    - name: "uncut diamond noted"
+      minimum: 1
+      maximum: 35
+    - name: "red dragonhide noted"
+      minimum: 1
+      maximum: 170
+    - name: "dragon bones noted"
+      minimum: 1
+      maximum: 75
+
+super_rare:
+  accessibility: 100
+  items:
+    - name: "mystic earth staff noted"
+      minimum: 1
+      maximum: 4
+    - name: "mystic robe top noted"
+      minimum: 1
+      maximum: 4
+    - name: "mystic robe bottom noted"
+      minimum: 1
+      maximum: 4
+    - name: "rune kiteshield noted"
+      minimum: 1
+      maximum: 4
+    - name: "rune platebody noted"
+      minimum: 1
+      maximum: 4
+    - name: "coconut noted"
+      minimum: 1
+      maximum: 135
+    - name: "uncut dragonstone noted"
+      minimum: 1
+      maximum: 5
+    - name: "grimy toadflax noted"
+      minimum: 1
+      maximum: 150
+    - name: "grimy dwarf weed noted"
+      minimum: 1
+      maximum: 45
+    - item: 11940 # Dark fishing bait
+      minimum: 1
+      maximum: 375
+
+# COLLECTION LOG ITEMS ONLY BELOW
+rare:
+  accessibility: 236
+  items:
+    - item: 27667 # Claws of callisto
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 11920 # Dragon pickaxe
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 7158 # Dragon 2h sword
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  accessibility: 436
+  items:
+    - item: 27681 # Voidwaker hilt
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 12603 # Tyrannical ring
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  accessibility: 1500
+  items:
+    - item: 13178 # Callisto cub
+      collection_log: true
+      minimum: 1
+      maximum: 1

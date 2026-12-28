@@ -1,0 +1,183 @@
+[
+  {
+    "name": "Tool Leprechaun",
+    "id": 0,
+    "x": 1261,
+    "y": 3730,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Master Farmer",
+    "id": 5731,
+    "x": 1265,
+    "y": 3725,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Allanna",
+    "id": 8531,
+    "x": 1249,
+    "y": 3734,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Garden Supplier",
+    "id": 3103,
+    "x": 1247,
+    "y": 3731,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Master Farmer",
+    "id": 5730,
+    "x": 1237,
+    "y": 3730,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Rosie",
+    "id": 8534,
+    "x": 1230,
+    "y": 3733,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Arno",
+    "id": 8588,
+    "x": 1229,
+    "y": 3727,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tool Leprechaun",
+    "id": 0,
+    "x": 1234,
+    "y": 3725,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Felfiz Yaryus",
+    "id": 8595,
+    "x": 1228,
+    "y": 3723,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Duckling",
+    "id": 2001,
+    "x": 1226,
+    "y": 3729,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Duck",
+    "id": 1838,
+    "x": 1226,
+    "y": 3731,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Rabbit",
+    "id": 8593,
+    "x": 1234,
+    "y": 3725,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Banker",
+    "id": 8589,
+    "x": 1249,
+    "y": 3760,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Banker",
+    "id": 8590,
+    "x": 1248,
+    "y": 3760,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Master Farmer",
+    "id": 5730,
+    "x": 1248,
+    "y": 3749,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tool Leprechaun",
+    "id": 0,
+    "x": 1253,
+    "y": 3754,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Amelia",
+    "id": 8180,
+    "x": 1246,
+    "y": 3739,
+    "z": 0,
+    "direction": "E",
+    "walkRange": 0
+  },
+
+  {
+    "name": "Nikkie",
+    "id": 8533,
+    "x": 1241,
+    "y": 3755,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Alexandra",
+    "id": 8536,
+    "x": 1233,
+    "y": 3752,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tool Leprechaun",
+    "id": 0,
+    "x": 1233,
+    "y": 3760,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

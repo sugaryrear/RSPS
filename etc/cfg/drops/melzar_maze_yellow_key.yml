@@ -1,0 +1,8 @@
+---
+npc_id: 3972
+constant:
+  accessibility: 0
+  items:
+    - item: 1545
+      minimum: 1
+      maximum: 1

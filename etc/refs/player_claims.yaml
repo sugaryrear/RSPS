@@ -1,0 +1,15 @@
+[ {
+  "username" : "sugary",
+  "ipAddress" : "127.0.0.1",
+  "macAddress" : "24-4B-FE-BC-06-44",
+  "claimedReferrals" : [ "PRAY" ],
+  "claimCount" : 1,
+  "uuid" : "6776ae04-360a-4624-8e01-4018f8b38e2a"
+}, {
+  "username" : "sugbut",
+  "ipAddress" : "174.86.209.243",
+  "macAddress" : "24-4B-FE-BC-06-44",
+  "claimedReferrals" : [ "NEWRELEASE", "pvm dog25", "EZSTART", "lol", "NOMAD", "PRAY" ],
+  "claimCount" : 6,
+  "uuid" : "6776ae04-360a-4624-8e01-4018f8b38e2a"
+} ]

@@ -1,0 +1,27 @@
+id: 21
+name: "Herblore Shop"
+items:
+  - id: 234 # Pestle and mortar (noted)
+  - id: 228 # Vial of water (noted)
+  - id: 222 # Eye of newt (noted)
+  - id: 236 # Unicorn horn dust (noted)
+  - id: 1526 # Snake weed
+  - id: 224 # Red spiders eggs (noted)
+  - id: 9737 # Goat horn dust (noted)
+  - id: 232 # Snape grass (noted)
+  - id: 226 # Limpwurt root (noted)
+  - id: 240 # White berries (noted)
+  - id: 244 # Blue dragon scale (noted)
+  - id: 6050 # Yew roots (noted)
+  - id: 6052 # Magic roots (noted)
+  - id: 3139 # Potato cactus (noted)
+  - id: 6694 # Crushed nest (noted)
+  - id: 246 # Wine of zamorak (noted)
+  - id: 1976 # Chocolate dust (noted)
+  - id: 2971 # Mort myre fungus (noted)
+  - id: 248 # Jangerberries (noted)
+  - id: 3189 # Cleaning cloth (noted)
+  - id: 19584 # Javelin shaft
+  - id: 5935 # Coconut milk
+  - id: 2398 # Cave nightshade
+  - id: 2153 # Toads legs (noted)

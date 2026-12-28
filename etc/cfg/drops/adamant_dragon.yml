@@ -1,0 +1,106 @@
+---
+npc_id: 8030
+constant:
+  accessibility: 0
+  items:
+    - name: "dragon bones"
+      minimum: 1
+      maximum: 1
+    - name: "adamantite bar"
+      minimum: 2
+      maximum: 2
+common:
+  # Average denominator: (10 + 12.22) / 2 = 11.11 -> 11
+  accessibility: 11
+  items:
+    - name: "adamant boltsunf"
+      minimum: 20
+      maximum: 40
+    - name: "adamant platebody"
+      minimum: 1
+      maximum: 1
+uncommon:
+  # Average denominator: (13.75 + 13.75 + 13.75) / 3 = 13.75 -> 14
+  accessibility: 14
+  items:
+    - name: "adamant arrow"
+      minimum: 30
+      maximum: 40
+    - name: "wrath rune"
+      minimum: 10
+      maximum: 30
+    - name: "adamant javelin heads"
+      minimum: 40
+      maximum: 50
+very_uncommon:
+  # Average denominator: (15.71 + 15.71 + 15.71 + 15.71 + 15.71 + 15.71) / 6 = 15.71 -> 16
+  accessibility: 16
+  items:
+    - name: "rune mace"
+      minimum: 1
+      maximum: 1
+    - name: "rune scimitar"
+      minimum: 1
+      maximum: 1
+    - name: "chaos rune"
+      minimum: 60
+      maximum: 120
+    - name: "death rune"
+      minimum: 30
+      maximum: 60
+    - name: "diamond"
+      minimum: 1
+      maximum: 3
+    - name: "dragon javelin heads"
+      minimum: 20
+      maximum: 30
+not_that_rare:
+  # Average denominator: (18.33 + 27.5) / 2 = 22.9 -> 23
+  accessibility: 23
+  items:
+    - name: "adamantite ore"
+      minimum: 8
+      maximum: 20
+    - name: "adamantite bar"
+      minimum: 5
+      maximum: 35
+kinda_rare:
+  # Average denominator: 110 (5 items all at 1/110)
+  accessibility: 110
+  items:
+    - name: "dragon med helm"
+      minimum: 1
+      maximum: 1
+    - name: "dragon platelegs"
+      minimum: 1
+      maximum: 1
+    - name: "dragon plateskirt"
+      minimum: 1
+      maximum: 1
+    - name: "dragon bolts unf"
+      minimum: 15
+      maximum: 20
+    - name: "wrath talisman"
+      minimum: 1
+      maximum: 1
+rare:
+  # Single item at 1/1000
+  accessibility: 1000
+  items:
+    - name: "dragon limbs"
+      minimum: 1
+      maximum: 1
+very_rare:
+  # Single item at 1/5000
+  accessibility: 5000
+  items:
+    - name: "dragon metal slice"
+      minimum: 1
+      maximum: 1
+extremely_rare:
+  # Single item at 1/9000
+  accessibility: 9000
+  items:
+    - name: "draconic visage"
+      minimum: 1
+      maximum: 1

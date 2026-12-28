@@ -1,0 +1,21 @@
+package io.xeros.content.skills.slayer;
+
+public enum SlayerUnlock {
+    IMBUE_HELMET,
+    MALEVOLENT_MASQUERADE,
+    BIGGER_AND_BADDER,
+    BROADER_FLETCHING,
+    GARGOYLE_SMASHER,
+    DULY_NOTED,
+    KALPHITE_KHAT,
+    KING_BLACK_BONNET,
+    UNHOLY_HELMET,
+    DARK_MANTLE,
+    UNDEAD_HEAD,
+    USE_MORE_HEAD,
+    EYE_SEE_YOU,
+    TWISTED_VISION
+}
+//3066,3481
+//3066,3494
+//3068,3494

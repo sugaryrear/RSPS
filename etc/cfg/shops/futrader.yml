@@ -1,0 +1,27 @@
+id: 88
+name: "Fur trader"
+items:
+  - id: 948 # Bear fur
+    amount: 3
+  - id: 958 # Grey wolf fur
+    amount: 3
+  - id: 10117 # Polar kebbit fur
+    amount: 0
+  - id: 10121 # Common kebbit fur
+    amount: 0
+  - id: 10119 # Feldip weasel fur
+    amount: 0
+  - id: 10123 # Desert devil fur
+    amount: 0
+  - id: 10093 # Tatty larupia fur
+    amount: 0
+  - id: 10095 # Larupia fur
+    amount: 0
+  - id: 10097 # Tatty graahk fur
+    amount: 0
+  - id: 10099 # Graahk fur
+    amount: 0
+  - id: 10101 # Tatty kyatt fur
+    amount: 0
+  - id: 10103 # Kyatt fur
+    amount: 0

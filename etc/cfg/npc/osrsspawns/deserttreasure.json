@@ -1,0 +1,588 @@
+[
+
+  {
+    "name": "Asgarnia Smith",
+    "id": 12162,
+    "x": 3174,
+    "y": 3040,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+
+  {
+    "name": "Terry Balando",
+    "id": 3639,
+    "x": 3352,
+    "y": 3335,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Azzanadra",
+    "id": 730,
+    "x": 3233,
+    "y": 9317,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2906,
+    "y": 4958,
+    "z": 3,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2898,
+    "y": 4948,
+    "z": 3,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2925,
+    "y": 4966,
+    "z": 3,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2829,
+    "y": 4971,
+    "z": 2,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2834,
+    "y": 4942,
+    "z": 2,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2842,
+    "y": 4942,
+    "z": 2,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2856,
+    "y": 4944,
+    "z": 2,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2863,
+    "y": 4948,
+    "z": 2,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2865,
+    "y": 4959,
+    "z": 2,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2859,
+    "y": 4965,
+    "z": 2,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2838,
+    "y": 4950,
+    "z": 2,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2781,
+    "y": 4942,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2778,
+    "y": 4947,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2799,
+    "y": 4937,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2798,
+    "y": 4949,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2784,
+    "y": 4952,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2770,
+    "y": 4954,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2768,
+    "y": 4964,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2764,
+    "y": 4973,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2775,
+    "y": 4972,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2780,
+    "y": 4967,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2797,
+    "y": 4975,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2808,
+    "y": 4975,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 2795,
+    "y": 4959,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3221,
+    "y": 9293,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3220,
+    "y": 9303,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3216,
+    "y": 9310,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3204,
+    "y": 9316,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3212,
+    "y": 9316,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3219,
+    "y": 9318,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3208,
+    "y": 9321,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3206,
+    "y": 9324,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3206,
+    "y": 9332,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3223,
+    "y": 9328,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3235,
+    "y": 9334,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3251,
+    "y": 9334,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3260,
+    "y": 9328,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3249,
+    "y": 9327,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3258,
+    "y": 9295,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3261,
+    "y": 9286,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3246,
+    "y": 9290,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3246,
+    "y": 9304,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mummy",
+    "id": 721,
+    "x": 3227,
+    "y": 9304,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Rasolo",
+    "id": 679,
+    "x": 2535,
+    "y": 3430,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Malak",
+    "id": 686,
+    "x": 3495,
+    "y": 3479,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Troll Child",
+    "id": 697,
+    "x": 2835,
+    "y": 3740,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },  {
+  "name": "Ice Troll",
+  "id": 705,
+  "x": 2848,
+  "y": 3738,
+  "z": 0,
+  "direction": "S",
+  "walkRange": 3
+},
+  {
+    "name": "Ice Troll",
+    "id": 704,
+    "x": 2856,
+    "y": 3734,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Troll",
+    "id": 699,
+    "x": 2861,
+    "y": 3729,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Troll",
+    "id": 701,
+    "x": 2858,
+    "y": 3728,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Troll",
+    "id": 704,
+    "x": 2854,
+    "y": 3728,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Troll",
+    "id": 699,
+    "x": 2862,
+    "y": 3728,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Troll",
+    "id": 704,
+    "x": 2867,
+    "y": 3727,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Troll",
+    "id": 702,
+    "x": 2866,
+    "y": 3723,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Wolf",
+    "id": 711,
+    "x": 2885,
+    "y": 3726,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Wolf",
+    "id": 712,
+    "x": 2888,
+    "y": 3723,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Wolf",
+    "id": 710,
+    "x": 2893,
+    "y": 3727,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Wolf",
+    "id": 711,
+    "x": 2896,
+    "y": 3739,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Wolf",
+    "id": 712,
+    "x": 2896,
+    "y": 3745,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Wolf",
+    "id": 710,
+    "x": 2897,
+    "y": 3747,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Wolf",
+    "id": 712,
+    "x": 2897,
+    "y": 3737,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ice Wolf",
+    "id": 711,
+    "x": 2899,
+    "y": 3734,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

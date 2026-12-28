@@ -1,0 +1,39 @@
+---
+id: 25
+name: "Crafting Supplies"
+items:
+  - name: "chisel"
+  - name: "ring mould"
+  - name: "Necklace mould"
+  - name: "Amulet mould"
+  - name: "Needle"
+  - name: "Thread"
+  - name: "strip of cloth"
+  - name: "soft clay"
+  - name: "ball of wool"
+    amount: 1000
+  - name: "fine cloth"
+    amount: 5
+  - name: "bucket of sand"
+    amount: 1000
+  - name: "soda ash"
+    amount: 1000
+  - name: "Holy mould"
+  - name: "Sickle mould"
+  - name: "Tiara mould"
+  - name: "Bolt mould"
+  - name: "bracelet mould"
+  - name: "uncut sapphire"
+  - name: "uncut emerald"
+  - name: "uncut ruby"
+  - name: "leather"
+    amount: 1000
+  - name: "green dragon leather"
+    amount: 0
+  - name: "blue dragon leather"
+    amount: 0
+  - name: "red dragon leather"
+    amount: 0
+  - name: "black dragon leather"
+    amount: 0
+

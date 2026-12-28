@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Glough",
+    "id": 1425,
+    "x": 2478,
+    "y": 3463,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "G.L.O. Caranock",
+    "id": 1460,
+    "x": 2956,
+    "y": 3025,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Waydar",
+    "id": 1446,
+    "x": 2392,
+    "y": 9895,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Waydar",
+    "id": 6675,
+    "x": 2897,
+    "y": 2727,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Lumdo",
+    "id": 1453,
+    "x": 2891,
+    "y": 2724,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Lumdo",
+    "id": 1454,
+    "x": 2803,
+    "y": 2707,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Zooknock",
+    "id": 1442,
+    "x": 2804,
+    "y": 9145,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Kruk",
+    "id": 5257,
+    "x": 2726,
+    "y": 2765,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  }
+]

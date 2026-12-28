@@ -1,0 +1,161 @@
+---
+npc_id: 14147
+constant:
+  accessibility: 1
+  items:
+    - item: 30640
+      minimum: 10
+      maximum: 19
+common:
+  # The source table is always accessed; weighted entries total 56.
+  accessibility: 1
+  items:
+    - item: 1403
+      minimum: 4
+      maximum: 4
+      weight: 2
+    - item: 1395
+      minimum: 6
+      maximum: 6
+      weight: 2
+    - item: 1079
+      minimum: 2
+      maximum: 2
+      weight: 2
+    - item: 1185
+      minimum: 2
+      maximum: 2
+      weight: 2
+    - item: 1359
+      minimum: 2
+      maximum: 2
+      weight: 2
+    - item: 1275
+      minimum: 2
+      maximum: 2
+      weight: 1
+    - item: 555
+      minimum: 1500
+      maximum: 3000
+      weight: 2
+    - item: 562
+      minimum: 200
+      maximum: 400
+      weight: 2
+    - item: 560
+      minimum: 150
+      maximum: 300
+      weight: 2
+    - item: 561
+      minimum: 100
+      maximum: 150
+      weight: 2
+    - item: 563
+      minimum: 100
+      maximum: 150
+      weight: 2
+    - item: 566
+      minimum: 100
+      maximum: 150
+      weight: 2
+    - item: 565
+      minimum: 100
+      maximum: 150
+      weight: 2
+    - item: 892
+      minimum: 100
+      maximum: 300
+      weight: 2
+    - item: 453
+      minimum: 280
+      maximum: 320
+      weight: 2
+    - item: 444
+      minimum: 60
+      maximum: 100
+      weight: 2
+    - item: 571
+      minimum: 20
+      maximum: 40
+      weight: 2
+    - item: 5298
+      minimum: 4
+      maximum: 4
+      weight: 2
+    - item: 5301
+      minimum: 4
+      maximum: 4
+      weight: 2
+    - item: 5303
+      minimum: 3
+      maximum: 3
+      weight: 2
+    - item: 5297
+      minimum: 4
+      maximum: 4
+      weight: 2
+    - item: 5299
+      minimum: 4
+      maximum: 4
+      weight: 2
+    - item: 5302
+      minimum: 4
+      maximum: 4
+      weight: 2
+    - item: 5295
+      minimum: 4
+      maximum: 4
+      weight: 2
+    - item: 5314
+      minimum: 4
+      maximum: 6
+      weight: 1
+    - item: 5289
+      minimum: 2
+      maximum: 2
+      weight: 1
+    - item: 5315
+      minimum: 2
+      maximum: 2
+      weight: 1
+    - item: 995
+      minimum: 10000
+      maximum: 30000
+      weight: 2
+    - item: 2434
+      minimum: 2
+      maximum: 4
+      weight: 2
+    - item: 30640
+      minimum: 6
+      maximum: 24
+      weight: 2
+pre_roll:
+  accessibility: 75
+  items:
+    - item: 30628
+      minimum: 1
+      maximum: 1
+      accessibility: 75
+      collection_log: true
+    - item: 30626
+      minimum: 1
+      maximum: 1
+      accessibility: 75
+      collection_log: true
+    - item: 30637
+      minimum: 1
+      maximum: 1
+      accessibility: 16
+      collection_log: true
+tertiary:
+  accessibility: 1
+  items:
+    - item: 24364
+      minimum: 1
+      maximum: 1
+      accessibility: 25
+    - item: 12113
+      minimum: 1
+      maximum: 1
+      accessibility: 100

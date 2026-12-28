@@ -1,0 +1,7 @@
+deals:
+- {itemId: 36000, cost: 10, buttonId: 52051, itemAmount: 1}
+- {itemId: 38206, cost: 50, buttonId: 52052, itemAmount: 1}
+- {itemId: 38198, cost: 500, buttonId: 52053, itemAmount: 1}
+- {itemId: 38199, cost: 250, buttonId: 52054, itemAmount: 1}
+- {itemId: 38200, cost: 250, buttonId: 52055, itemAmount: 1}
+- {itemId: 38201, cost: 250, buttonId: 52056, itemAmount: 1}

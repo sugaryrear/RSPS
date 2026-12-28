@@ -1,0 +1,14 @@
+---
+id: 211
+name: "Donator Store"
+items:
+  - id: 21295 #infernal cape
+    price: 20
+  - id: 28313 #magus ring
+    price: 20
+  - name: "barrows gloves"
+    price: 5
+  - name: "tormented bracelet"
+    price: 5
+  - id: 12002 #occult necklace
+    price: 20

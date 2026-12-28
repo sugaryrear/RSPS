@@ -1,0 +1,34 @@
+---
+id: 154
+name: "Quartermaster's Stores"
+# Wiki restock: most items 100t; empty jug pack 15t; dragon halberd 500t (shop-level only)
+restockTicks: 100 # 1m (100t)
+items:
+  - name: "pot"
+    amount: 5
+  - name: "jug"
+    amount: 2
+  - name: "empty jug pack"
+    amount: 5
+  - name: "shears"
+    amount: 3
+  - name: "tinderbox"
+    amount: 3
+  - name: "bread"
+    amount: 10
+  - name: "bronze halberd"
+    amount: 10
+  - name: "iron halberd"
+    amount: 10
+  - name: "steel halberd"
+    amount: 10
+  - name: "black halberd"
+    amount: 10
+  - name: "mithril halberd"
+    amount: 7
+  - name: "adamant halberd"
+    amount: 7
+  - name: "rune halberd"
+    amount: 7
+  - name: "dragon halberd"
+    amount: 5

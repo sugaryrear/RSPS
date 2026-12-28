@@ -1,0 +1,16 @@
+---
+id: 20
+name: "Crafting Shop"
+items:
+- name: "chisel"
+- name: "necklace mould"
+- name: "holy mould"
+- name: "ring mould"
+- name: "amulet mould"
+- name: "bracelet mould"
+- name: "needle"
+- name: "glassblowing pipe"
+- name: "sinew noted"
+- name: "flax"
+- name: "thread"
+  amount: 5

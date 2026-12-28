@@ -1,0 +1,103 @@
+---
+npc_id:
+  - 12441
+  - 14146
+constant:
+  accessibility: 0
+  items:
+    - name: "dragon bones"
+      minimum: 1
+      maximum: 1
+    - name: "black dragonhide"
+      minimum: 2
+      maximum: 2
+
+common:
+  accessibility: 16
+  items:
+    - name: "rune longsword"
+      minimum: 1
+      maximum: 1
+    - name: "adamant platebody"
+      minimum: 1
+      maximum: 1
+    - name: "amulet of power"
+      minimum: 1
+      maximum: 1
+    - name: "air rune"
+      minimum: 300
+      maximum: 300
+    - name: "yew logs"
+      minimum: 150
+      maximum: 150
+    - name: "iron arrow"
+      minimum: 690
+      maximum: 690
+    - name: "runite bolts"
+      minimum: 10
+      maximum: 25
+
+uncommon:
+  accessibility: 29
+  items:
+    - name: "fire rune"
+      minimum: 300
+      maximum: 300
+    - name: "blood rune"
+      minimum: 30
+      maximum: 30
+    - name: "law rune"
+      minimum: 30
+      maximum: 45
+    - name: "adamantite bar"
+      minimum: 3
+      maximum: 3
+    - name: "dragon arrowtips"
+      minimum: 5
+      maximum: 14
+    - name: "dragon dart tip"
+      minimum: 5
+      maximum: 14
+    - name: "dragon javelin heads"
+      minimum: 15
+      maximum: 15
+    - name: "runite limbs"
+      minimum: 1
+      maximum: 1
+    - name: "shark"
+      minimum: 4
+      maximum: 4
+    - name: "adamant kiteshield"
+      minimum: 1
+      maximum: 1
+    - name: "runite bar"
+      minimum: 1
+      maximum: 1
+    - name: "gold ore"
+      minimum: 100
+      maximum: 100
+    - name: "dragon med helm"
+      minimum: 1
+      maximum: 1
+rare:
+  accessibility: 79
+  items:
+    - name: "kbd heads"
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  accessibility: 3250
+  items:
+    - name: "dragon pickaxe"
+      minimum: 1
+      maximum: 1
+    - name: "draconic visage"
+      minimum: 1
+      maximum: 1
+extremely_rare:
+  accessibility: 5000
+  items:
+    - name: "prince black dragon"
+      minimum: 1
+      maximum: 1

@@ -1,0 +1,86 @@
+---
+npc_id: 12204
+constant:
+  accessibility: 0
+  items:
+    - item: 995
+      minimum: 500
+      maximum: 1000
+common:
+  accessibility: 4
+  items:
+    - item: 140  #prayer potion (3)
+      minimum: 10
+      maximum: 30
+    - item: 12696  #super combat (4)
+      minimum: 10
+      maximum: 20
+    - item: 392  #pineapple pizza
+      minimum: 10
+      maximum: 25
+    - item: 1608  #sapphire
+      minimum: 60
+      maximum: 160
+    - item: 1606  #emerald
+      minimum: 60
+      maximum: 150
+    - item: 1604  #ruby
+      minimum: 60
+      maximum: 150
+    - item: 1618  #diamond
+      minimum: 50
+      maximum: 120
+uncommon:
+  accessibility: 15
+  items:
+    - item: 441  #iron ore
+      minimum: 250
+      maximum: 500
+    - item: 454  #coal
+      minimum: 500
+      maximum: 800
+    - item: 448  #mithril ore
+      minimum: 125
+      maximum: 250
+    - item: 562  #chaos rune
+      minimum: 100
+      maximum: 250
+    - item: 4695  #mist rune
+      minimum: 100
+      maximum: 250
+    - item: 566  #soul rune
+      minimum: 666
+      maximum: 1000
+    - item: 556  #air rune
+      minimum: 200
+      maximum: 400
+    - item: 7937  #pure essence
+      minimum: 100
+      maximum: 500
+rare:
+  accessibility: 75
+  items:
+    - item: 450  #addy ore
+      minimum: 75
+      maximum: 125
+    - item: 452  #rune ore
+      minimum: 75
+      maximum: 100
+    - item: 19582  #dragon javelin heads
+      minimum: 50
+      maximum: 100
+    - item:  11232  #dragon dart tips
+      minimum: 50
+      maximum: 100
+very_rare:
+  accessibility: 500
+  items:
+    - item: 28323  #siren's staff
+      minimum: 1
+      maximum: 1
+    - item: 28279  #Bellator vestige
+      minimum: 1
+      maximum: 1
+    - item: 28276  #Cerimonial ingot
+      minimum: 1
+      maximum: 1

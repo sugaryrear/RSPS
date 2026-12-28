@@ -1,0 +1,30 @@
+[
+
+  {
+    "name": "Guildmaster",
+    "id": 814,
+    "x": 3189,
+    "y": 3360,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Valaine",
+    "id": 2870,
+    "x": 3192,
+    "y": 3361,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Scavvo",
+    "id": 2871,
+    "x": 3193,
+    "y": 3352,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

@@ -1,0 +1,80 @@
+---
+id: 202
+name: "Warrior Guild Armoury"
+items:
+  - name: "Iron battleaxe"
+    amount: 5
+  - name: "Steel battleaxe"
+    amount: 2
+  - name: "Mithril battleaxe"
+    amount: 1
+  - name: "Bronze sword"
+    amount: 5
+  - name: "Iron sword"
+    amount: 4
+  - name: "Steel sword"
+    amount: 4
+  - name: "Black sword"
+    amount: 3
+  - name: "Mithril sword"
+    amount: 3
+  - name: "Adamant sword"
+    amount: 2
+  - name: "Bronze longsword"
+    amount: 4
+  - name: "Iron longsword"
+    amount: 3
+  - name: "Steel longsword"
+    amount: 3
+  - name: "Black longsword"
+    amount: 2
+  - name: "Mithril longsword"
+    amount: 2
+  - name: "Adamant longsword"
+    amount: 1
+  - name: "Bronze dagger"
+    amount: 10
+  - name: "Iron dagger"
+    amount: 6
+  - name: "Steel dagger"
+    amount: 5
+  - name: "Black dagger"
+    amount: 4
+  - name: "Mithril dagger"
+    amount: 3
+  - name: "Adamant dagger"
+    amount: 2
+  - name: "Bronze mace"
+    amount: 5
+  - name: "Iron mace"
+    amount: 4
+  - name: "Steel mace"
+    amount: 4
+  - name: "Mithril mace"
+    amount: 3
+  - name: "Adamant mace"
+    amount: 2
+  - name: "Bronze 2h sword"
+    amount: 4
+  - name: "Iron 2h sword"
+    amount: 3
+  - name: "Steel 2h sword"
+    amount: 2
+  - name: "Black 2h sword"
+    amount: 1
+  - name: "Mithril 2h sword"
+    amount: 1
+  - name: "Adamant 2h sword"
+    amount: 1
+  - name: "Bronze chainbody"
+    amount: 5
+  - name: "Iron chainbody"
+    amount: 3
+  - name: "Steel chainbody"
+    amount: 3
+  - name: "Bronze med helm"
+    amount: 5
+  - name: "Iron med helm"
+    amount: 3
+  - name: "Steel med helm"
+    amount: 3

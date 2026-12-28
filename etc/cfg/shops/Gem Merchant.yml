@@ -1,0 +1,11 @@
+id: 89
+name: "Gem Merchant"
+items:
+  - id: 1607 # Sapphire
+    amount: 2
+  - id: 1605 # Emerald
+    amount: 1
+  - id: 1603 # Ruby
+    amount: 1
+  - id: 1601 # Diamond
+    amount: 0

@@ -1,0 +1,8 @@
+---
+npc_id: 5371
+common:
+  accessibility: 5
+  items:
+    - item: 995
+      minimum: 1
+      maximum: 1

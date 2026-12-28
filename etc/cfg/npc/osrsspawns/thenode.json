@@ -1,0 +1,30 @@
+[
+
+  {
+    "name": "Group Storage Tutor",
+    "id": 11230,
+    "x": 3099,
+    "y": 3028,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Group Ironman Tutor",
+    "id": 11231,
+    "x": 3107,
+    "y": 3028,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "Recruiter",
+    "id": 8973,
+    "x": 3103,
+    "y": 3030,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  }
+]

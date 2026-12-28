@@ -1,0 +1,13 @@
+id: 191
+name: "Stardust Shop"
+items:
+  - id: 25549
+    price: 2500
+  - id: 25551
+    price: 2500
+  - id: 25553
+    price: 2500
+  - id: 25555
+    price: 25000
+  - id: 23760
+    price: 250000

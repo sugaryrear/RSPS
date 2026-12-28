@@ -1,0 +1,81 @@
+id: 121
+name: "Boss Point Rewards"
+items:
+  - id: 13231 # Primordial crystal
+    price: 50
+  - id: 13227 # Eternal crystal
+    price: 50
+  - id: 13229 # Pegasian crystal
+    price: 50
+  - id: 21730 # Black tourmaline core
+    price: 50
+  - id: 13233 # Smouldering stone
+    price: 50
+  - id: 23953 # Crystal tool seed
+    price: 50
+  - id: 24777 # Blood shard
+    price: 50
+  - id: 28274 # Smoke quartz
+    price: 50
+  - id: 28272 # Shadow quartz
+    price: 50
+  - id: 28268 # Blood quartz
+    price: 50
+  - id: 28270 # Ice quartz
+    price: 50
+  - id: 28942 # Echo crystal
+    price: 50
+  - id: 29799 # Araxyte fang
+    price: 50
+  - id: 12004 # Kraken tentacle
+    price: 50
+  - id: 12932 # Magic fang
+    price: 50
+  - id: 22957 # Drake's claw
+    price: 50
+  - id: 22960 # Drake's tooth
+    price: 50
+  - id: 22988 # Hydra tail
+    price: 50
+  - id: 26372 # Nihil horn
+    price: 50
+  - id: 24268 # Basilisk jaw
+    price: 50
+  - id: 22966 # Hydra's claw
+    price: 50
+  - id: 22103 # Lump
+    price: 50
+  - id: 22100 # Slice
+    price: 50
+  - id: 22097 # Shard
+    price: 50
+  - id: 24217 # Guthixian icon
+    price: 50
+  - id: 13256 # Saradomin's light
+    price: 50
+  - id: 21043 # Kodai insignia
+    price: 50
+  - id: 25478 # Runescroll of swampbark
+    price: 50
+  - id: 25481 # Runescroll of bloodbark
+    price: 50
+  - id: 27269 # Armadylean plate
+    price: 50
+  - id: 26394 # Bandosian components
+    price: 50
+  - id: 27627 # Ancient icon
+    price: 50
+  - id: 31109 # Mokhaiotl cloth
+    price: 50
+  - name: "Jar of sand"
+    price: 50
+  - name: "jar of chemicals"
+    price: 50
+  - name: "Jar of dirt"
+    price: 50
+  - name: "Jar of dreams"
+    price: 50
+  - id: 7981 # kalphite queen head for construciton taxidermy
+    price: 50
+  - id: 25746 # sanguine dust
+    price: 50

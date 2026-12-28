@@ -1,0 +1,117 @@
+---
+#TOB WEEKLY
+- type: TOB
+  period: WEEKLY
+  item:
+    id: 19895
+    amount: 3
+  place: 1
+- type: TOB
+  period: WEEKLY
+  item:
+    id: 19895
+    amount: 2
+  place: 2
+- type: TOB
+  period: WEEKLY
+  item:
+    id: 19895
+    amount: 1
+  place: 3
+
+#TOA WEEKLY
+- type: TOA
+  period: WEEKLY
+  item:
+    id: 995
+    amount: 1
+  place: 1
+- type: TOA
+  period: WEEKLY
+  item:
+    id: 995
+    amount: 1
+  place: 2
+- type: TOA
+  period: WEEKLY
+  item:
+    id: 995
+    amount: 1
+  place: 3
+#MOST VOTES WEEKLY
+- type: MOST_VOTES
+  period: WEEKLY
+  item:
+    id: 6199
+    amount: 3
+  place: 1
+- type: MOST_VOTES
+  period: WEEKLY
+  item:
+    id: 6199
+    amount: 2
+  place: 2
+- type: MOST_VOTES
+  period: WEEKLY
+  item:
+    id: 6199
+    amount: 1
+  place: 3
+#BOSS_POINTS WEEKLY
+- type: BOSS_POINTS
+  period: WEEKLY
+  item:
+    id: 6678
+    amount: 25
+  place: 1
+- type: BOSS_POINTS
+  period: WEEKLY
+  item:
+    id: 6678
+    amount: 20
+  place: 2
+- type: BOSS_POINTS
+  period: WEEKLY
+  item:
+    id: 6677
+    amount: 20
+  place: 3
+
+#MOST_KILLS WEEKLY
+- type: MOST_KILLS
+  period: WEEKLY
+  item:
+    id: 2996
+    amount: 7500
+  place: 1
+- type: MOST_KILLS
+  period: WEEKLY
+  item:
+    id: 2996
+    amount: 5000
+  place: 2
+- type: MOST_KILLS
+  period: WEEKLY
+  item:
+    id: 2996
+    amount: 2500
+  place: 3
+#NIGHTMARE WEEKLY
+- type: NIGHTMARE
+  period: WEEKLY
+  item:
+    id: 19895
+    amount: 25
+  place: 1
+- type: NIGHTMARE
+  period: WEEKLY
+  item:
+    id: 12585
+    amount: 25
+  place: 2
+- type: NIGHTMARE
+  period: WEEKLY
+  item:
+    id: 6678
+    amount: 25
+  place: 3

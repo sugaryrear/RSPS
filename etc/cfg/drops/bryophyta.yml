@@ -1,0 +1,120 @@
+---
+npc_id: 8195
+
+constant:
+  accessibility: 0
+  items:
+    - item: 30898 # Giant bones
+      minimum: 1
+      maximum: 1
+
+common:
+  # Ignored from math: coins, herb table, seed table, gem drop table.
+  # Included denominators: 1/4, 1/16, 1/21.33, 1/24, 1/25.6, 1/32, 4x 1/42.67, 1/45.
+  # Average denominator = 31.
+  accessibility: 31
+  items:
+    - item: 7869 # Moss giant bone
+      minimum: 1
+      maximum: 1
+    - item: 22374 # Mossy key
+      minimum: 1
+      maximum: 1
+    - item: 2353 # Steel bar
+      minimum: 1
+      maximum: 1
+    - item: 13474 # Ensouled giant head
+      minimum: 1
+      maximum: 1
+    - item: 1179 # Black sq shield
+      minimum: 1
+      maximum: 1
+    - item: 563 # Law rune
+      minimum: 3
+      maximum: 3
+    - item: 556 # Air rune
+      minimum: 18
+      maximum: 18
+    - item: 557 # Earth rune
+      minimum: 27
+      maximum: 27
+    - item: 562 # Chaos rune
+      minimum: 7
+      maximum: 7
+    - item: 561 # Nature rune
+      minimum: 6
+      maximum: 6
+
+uncommon:
+  # Six 1/64 drops => average denominator = 64.
+  accessibility: 64
+  items:
+    - item: 1389 # Magic staff
+      minimum: 1
+      maximum: 1
+    - item: 1141 # Steel med helm
+      minimum: 1
+      maximum: 1
+    - item: 1285 # Mithril sword
+      minimum: 1
+      maximum: 1
+    - item: 1243 # Mithril spear
+      minimum: 1
+      maximum: 1
+    - item: 564 # Cosmic rune
+      minimum: 3
+      maximum: 3
+    - item: 884 # Iron arrow
+      minimum: 15
+      maximum: 15
+
+very_uncommon:
+  # Six 1/128 drops => average denominator = 128.
+  accessibility: 128
+  items:
+    - item: 1193 # Steel kiteshield
+      minimum: 1
+      maximum: 1
+    - item: 886 # Steel arrow
+      minimum: 30
+      maximum: 30
+    - item: 560 # Death rune
+      minimum: 3
+      maximum: 3
+    - item: 565 # Blood rune
+      minimum: 1
+      maximum: 1
+    - item: 453 # Coal
+      minimum: 1
+      maximum: 1
+    - item: 1969 # Spinach roll
+      minimum: 1
+      maximum: 1
+
+kinda_rare:
+  # Long bone = 1/400.
+  accessibility: 400
+  items:
+    - item: 10976 # Long bone
+      minimum: 1
+      maximum: 1
+
+super_rare:
+  # 1/5,000 and 1/5,012.5 => average denominator = 5,006.
+  accessibility: 5006
+  items:
+    - item: 6800 # Giant champion scroll
+      minimum: 1
+      maximum: 1
+    - item: 10977 # Curved bone
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  # Collection log item. Forced here so it obeys collection-log rules.
+  accessibility: 200
+  items:
+    - item: 22372 # Bryophyta's essence
+      collection_log: true
+      minimum: 1
+      maximum: 1

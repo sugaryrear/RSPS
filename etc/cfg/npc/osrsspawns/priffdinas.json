@@ -1,0 +1,111 @@
+[
+
+  {
+    "name": "Turgon",
+    "id": 9115,
+    "x": 3236,
+    "y": 6071,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Lenwe",
+    "id": 9116,
+    "x": 3244,
+    "y": 6075,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Aranwe",
+    "id": 9117,
+    "x": 3244,
+    "y": 6083,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Galathil",
+    "id": 9114,
+    "x": 3236,
+    "y": 6084,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Hendor",
+    "id": 9113,
+    "x": 3228,
+    "y": 6083,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Conwenna",
+    "id": 9136,
+    "x": 3238,
+    "y": 6068,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Lliann",
+    "id": 9170,
+    "x": 3379,
+    "y": 6070,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Enel",
+    "id": 9108,
+    "x": 3225,
+    "y": 6080,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Hendor",
+    "id": 9118,
+    "x": 3215,
+    "y": 6082,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Enel",
+    "id": 9112,
+    "x": 3212,
+    "y": 6075,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Caranthir",
+    "id": 9111,
+    "x": 3213,
+    "y": 6065,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Earwen",
+    "id": 9110,
+    "x": 3224,
+    "y": 6052,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

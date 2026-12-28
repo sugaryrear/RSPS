@@ -1,0 +1,13 @@
+---
+id: 214
+name: "Mahogany Homes"
+restockTicks: 100
+items:
+  - id: 24872
+    price: 26
+  - id: 24874
+    price: 325000
+  - id: 24874
+    price: 130000
+  - id: 24876
+    price: 975000

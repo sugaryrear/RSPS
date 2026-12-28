@@ -1,0 +1,22 @@
+---
+id: 64
+name: "Runecrafting Supplies"
+items:
+  - name: "rune essence"
+    amount: 10000
+  - name: "pure essence"
+    amount: 1000
+  - name: "air talisman"
+  - name: "water talisman"
+  - name: "earth talisman"
+  - name: "fire talisman"
+  - name: "body talisman"
+    amount: 10
+  - name: "chaos talisman"
+    amount: 10
+  - name: "cosmic talisman"
+    amount: 10
+  - name: "nature talisman"
+    amount: 10
+  - name: "law talisman"
+    amount: 10

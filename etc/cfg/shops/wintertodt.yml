@@ -1,0 +1,23 @@
+id: 99
+name: "Wintertodt rewards"
+items:
+  - id: 20693 # Phoenix
+    price: 30000
+  - id: 20716 # Tome of fire (empty)
+    price: 8000
+  - id: 20718 # Burnt page
+    price: 300
+  - id: 20704 # Pyromancer garb
+    price: 3000
+  - id: 20708 # Pyromancer hood
+    price: 3000
+  - id: 20706 # Pyromancer robe
+    price: 3000
+  - id: 20710 # Pyromancer boots
+    price: 3000
+  - id: 20712 # Warm gloves
+    price: 3000
+  - id: 20720 # Bruma torch
+    price: 300
+  - id: 6739 # Dragon axe
+    price: 5000

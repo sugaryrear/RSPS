@@ -1,0 +1,76 @@
+---
+npc_id:
+  - 12759
+  - 12762
+constant:
+  accessibility: 0
+  items:
+    - name: "bones"
+      minimum: 1
+      maximum: 1
+common:
+  accessibility: 1
+  items:
+    - name: "coins"
+      minimum: 50
+      maximum: 400
+    - name: "pure essence noted"
+      minimum: 20
+      maximum: 50
+    - name: "adamant arrow"
+      minimum: 12
+      maximum: 12
+    - name: "oak plank noted"
+      minimum: 5
+      maximum: 5
+    - name: "plank noted"
+      minimum: 10
+      maximum: 10
+    - name: "blood rune"
+      minimum: 4
+      maximum: 10
+    - name: "cosmic rune"
+      minimum: 10
+      maximum: 20
+    - name: "adamant mace"
+      minimum: 1
+      maximum: 1
+    - name: "coins"
+      minimum: 10
+      maximum: 20
+uncommon:
+  accessibility: 8
+  items:
+    - name: "nature rune"
+      minimum: 4
+      maximum: 10
+    - name: "teak plank noted"
+      minimum: 2
+      maximum: 2
+    - name: "chaos rune"
+      minimum: 10
+      maximum: 20
+    - name: "death rune"
+      minimum: 4
+      maximum: 10
+    - name: "adamant kiteshield"
+      minimum: 1
+      maximum: 1
+    - name: "eye of newt noted"
+      minimum: 2
+      maximum: 6
+    - name: "fishing bait"
+      minimum: 6
+      maximum: 6
+super_rare:
+  accessibility: 800
+  items:
+    - name: "broken zombie axe"
+      minimum: 1
+      maximum: 1
+very_uncommon:
+  accessibility: 5000
+  items:
+    - name: "zombie champion scroll"
+      minimum: 1
+      maximum: 1

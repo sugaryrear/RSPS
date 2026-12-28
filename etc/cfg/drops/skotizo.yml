@@ -1,0 +1,80 @@
+---
+npc_id: 7286
+constant:
+  accessibility: 0
+  items:
+  - name: "ancient shard"
+    minimum: 1
+    maximum: 5
+  - name: "infernal ashes"
+    minimum: 1
+    maximum: 1
+common:
+  accessibility: 1
+  items:
+  - name: "death rune"
+    minimum: 1
+    maximum: 500
+  - name: "soul rune"
+    minimum: 1
+    maximum: 450
+  - name: "blood rune"
+    minimum: 1
+    maximum: 450
+  - name: "rune platebody noted"
+    minimum: 1
+    maximum: 3
+  - name: "casket"
+    minimum: 1
+    maximum: 1
+  - name: "rune platelegs noted"
+    minimum: 1
+    maximum: 3
+  - name: "rune plateskirt noted"
+    minimum: 1
+    maximum: 3
+  - name: "rune kiteshield noted"
+    minimum: 1
+    maximum: 3
+  - name: "grimy ranarr weed noted"
+    minimum: 1
+    maximum: 40
+  - name: "grimy snapdragon noted"
+    minimum: 1
+    maximum: 20
+  - name: "uncut dragonstone noted"
+    minimum: 1
+    maximum: 10
+  - name: "battlestaff noted"
+    minimum: 1
+    maximum: 25
+  - name: "adamantite ore noted"
+    minimum: 1
+    maximum: 75
+  - name: "runite bar noted"
+    minimum: 1
+    maximum: 20
+  - name: "raw anglerfish noted"
+    minimum: 60
+    maximum: 60
+uncommon:
+  accessibility: 25
+  items:
+  - name: "darklight"
+    minimum: 1
+    maximum: 1
+rare:
+  accessibility: 100
+  items:
+  - name: "dark claw"
+    minimum: 1
+    maximum: 1
+  - name: "uncut onyx"
+    minimum: 1
+    maximum: 1
+very_rare:
+  accessibility: 300
+  items:
+  - name: "jar of darkness"
+    minimum: 1
+    maximum: 1

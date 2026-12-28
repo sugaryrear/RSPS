@@ -1,0 +1,80 @@
+---
+npc_id: 14857
+constant:
+  accessibility: 0
+  items:
+    - name: "bones"
+      minimum: 1
+      maximum: 1
+    - name: "gryphon feather"
+      minimum: 1
+      maximum: 3
+common:
+  accessibility: 13
+  items:
+    - name: "gryphon feather"
+      minimum: 10
+      maximum: 25
+    - name: "onion"
+      minimum: 1
+      maximum: 1
+    - name: "strawberry"
+      minimum: 1
+      maximum: 1
+    - name: "watermelon"
+      minimum: 1
+      maximum: 1
+    - name: "raw lobster"
+      minimum: 1
+      maximum: 1
+    - name: "raw swordfish"
+      minimum: 1
+      maximum: 1
+uncommon:
+  accessibility: 16
+  items:
+    - name: "raw shark"
+      minimum: 1
+      maximum: 1
+    - name: "potato"
+      minimum: 1
+      maximum: 1
+very_uncommon:
+  accessibility: 21
+  items:
+    - name: "mithril cannonball"
+      minimum: 8
+      maximum: 12
+not_that_rare:
+  accessibility: 32
+  items:
+    - name: "basket"
+      minimum: 1
+      maximum: 1
+    - name: "empty sack"
+      minimum: 1
+      maximum: 1
+rare:
+  accessibility: 64
+  items:
+    - name: "adamant cannonball"
+      minimum: 5
+      maximum: 9
+super_rare:
+  accessibility: 128
+  items:
+    - name: "cabbage"
+      minimum: 1
+      maximum: 1
+    - name: "tomato"
+      minimum: 1
+      maximum: 1
+    - name: "sweetcorn"
+      minimum: 1
+      maximum: 1
+very_rare:
+  accessibility: 2500
+  items:
+    - name: "horn of plenty empty"
+      minimum: 1
+      maximum: 1

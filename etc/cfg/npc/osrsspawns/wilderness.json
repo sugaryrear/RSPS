@@ -1,0 +1,200 @@
+[
+  {
+  "name": "Elder Chaos Druid",
+  "id": 7995,
+  "x": 2950,
+  "y": 3820,
+  "z": 0,
+  "direction": "S",
+  "walkRange": 3
+},
+  {
+    "name": "Callisto",
+    "id": 6503,
+    "x": 3360,
+    "y": 10330,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 8
+  },
+
+  {
+    "name": "Venenatis",
+    "id": 6610,
+    "x": 3423,
+    "y": 10205,
+    "z": 2,
+    "direction": "S",
+    "walkRange": 8
+  },
+  {
+    "name": "Mammoth",
+    "id": 6604,
+    "x": 3168,
+    "y": 3590,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mammoth",
+    "id": 6604,
+    "x": 3153,
+    "y": 3614,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mammoth",
+    "id": 6604,
+    "x": 3162,
+    "y": 3596,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mammoth",
+    "id": 6604,
+    "x": 3169,
+    "y": 3600,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mammoth",
+    "id": 6604,
+    "x": 3162,
+    "y": 3623,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mammoth",
+    "id": 6604,
+    "x": 3178,
+    "y": 3611,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mammoth",
+    "id": 6604,
+    "x": 3175,
+    "y": 3619,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mammoth",
+    "id": 6604,
+    "x": 3167,
+    "y": 3623,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mammoth",
+    "id": 6604,
+    "x": 3162,
+    "y": 3618,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mammoth",
+    "id": 6604,
+    "x": 3170,
+    "y": 3613,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Rogue",
+    "id": 526,
+    "x": 3282,
+    "y": 3938,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },  {
+  "name": "Rogue",
+  "id": 6603,
+  "x": 3276,
+  "y": 3939,
+  "z": 0,
+  "direction": "S",
+  "walkRange": 3
+},
+  {
+    "name": "Rogue",
+    "id": 6603,
+    "x": 3276,
+    "y": 3936,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Rogue",
+    "id": 6603,
+    "x": 3283,
+    "y": 3945,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Rogue",
+    "id": 6603,
+    "x": 3289,
+    "y": 3946,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Rogue",
+    "id": 6603,
+    "x": 3285,
+    "y": 3942,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Rogue",
+    "id": 6603,
+    "x": 3291,
+    "y": 3938,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Rogue",
+    "id": 6603,
+    "x": 3296,
+    "y": 3939,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Rogue",
+    "id": 6603,
+    "x": 3297,
+    "y": 3942,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

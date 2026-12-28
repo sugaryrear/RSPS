@@ -1,0 +1,90 @@
+---
+npc_id:
+  - 7221
+  - 7222
+constant:
+  accessibility: 0
+  items:
+    - name: "big bones"
+      minimum: 1
+      maximum: 1
+    - name: "raw rat meat"
+      minimum: 1
+      maximum: 1
+common:
+  accessibility: 17
+  items:
+    - name: "adamant platebody"
+      minimum: 1
+      maximum: 1
+    - name: "rune med helm"
+      minimum: 1
+      maximum: 1
+    - name: "rune full helm"
+      minimum: 1
+      maximum: 1
+    - name: "rune sq shield"
+      minimum: 1
+      maximum: 1
+    - name: "rune chainbody"
+      minimum: 1
+      maximum: 1
+    - name: "rune battleaxe"
+      minimum: 1
+      maximum: 1
+    - name: "adamant arrow"
+      minimum: 20
+      maximum: 50
+    - name: "rune arrow"
+      minimum: 20
+      maximum: 50
+    - name: "chaos rune"
+      minimum: 70
+      maximum: 125
+    - name: "trout"
+      minimum: 1
+      maximum: 3
+    - name: "tuna"
+      minimum: 1
+      maximum: 3
+    - name: "lobster"
+      minimum: 1
+      maximum: 3
+    - name: "prayer potion4"
+      minimum: 1
+      maximum: 1
+uncommon:
+  accessibility: 33
+  items:
+    - name: "scurrius spine"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "death rune"
+      minimum: 40
+      maximum: 90
+    - name: "law rune"
+      minimum: 10
+      maximum: 30
+    - name: "shark"
+      minimum: 1
+      maximum: 1
+    - name: "ranging potion4"
+      minimum: 1
+      maximum: 1
+    - name: "super strength4"
+      minimum: 1
+      maximum: 1
+very_uncommon:
+  accessibility: 100
+  items:
+    - name: "cheese"
+      minimum: 1
+      maximum: 1
+not_that_rare:
+  accessibility: 3000
+  items:
+    - name: "scurry"
+      minimum: 1
+      maximum: 1
+      collection_log: true

@@ -1,0 +1,33 @@
+id: 14
+name: "Llianns Wares"
+items:
+  - id: 23911 # Crystal crown
+    amount: 3
+  - id: 23927 # Crystal of Ithell
+    amount: 10
+  - id: 23929 # Crystal of Iorwerth
+    amount: 10
+  - id: 23931 # Crystal of Trahaearn
+    amount: 10
+  - id: 23933 # Crystal of Cadarn
+    amount: 10
+  - id: 23935 # Crystal of Crwys
+    amount: 10
+  - id: 23937 # Crystal of Meilyr
+    amount: 10
+  - id: 23939 # Crystal of Hefin
+    amount: 10
+  - id: 23941 # Crystal of Amlodd
+    amount: 10
+  - id: 24003 # Elven boots
+    amount: 50
+  - id: 24006 # Elven gloves
+    amount: 50
+  - id: 24020 # Elven skirt (yellow)
+    amount: 100
+  - id: 24010 # Elven top (white)
+    amount: 100
+  - id: 24013 # Elven skirt (white)
+    amount: 100
+  - id: 24024 # Elven legwear
+    amount: 100

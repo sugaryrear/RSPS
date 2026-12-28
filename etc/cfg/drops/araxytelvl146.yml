@@ -1,0 +1,92 @@
+npc_id: 11176
+
+constant:
+  accessibility: 0
+  items:
+    - item: 29784 # Araxyte venom sack
+      minimum: 1
+      maximum: 1
+
+common:
+  accessibility: 13
+  items:
+    - item: 556 # Air rune
+      minimum: 240
+      maximum: 280
+    - item: 555 # Water rune
+      minimum: 240
+      maximum: 280
+    - item: 557 # Earth rune
+      minimum: 240
+      maximum: 280
+    - item: 554 # Fire rune
+      minimum: 240
+      maximum: 280
+    - item: 995 # Coins
+      minimum: 1600
+      maximum: 2400
+
+uncommon:
+  accessibility: 25
+  items:
+    - item: 1301 # Adamant longsword
+      minimum: 2
+      maximum: 2
+    - item: 1371 # Adamant battleaxe
+      minimum: 2
+      maximum: 2
+    - item: 564 # Cosmic rune
+      minimum: 14
+      maximum: 24
+    - item: 562 # Chaos rune
+      minimum: 20
+      maximum: 30
+    - item: 561 # Nature rune
+      minimum: 30
+      maximum: 40
+    - item: 560 # Death rune
+      minimum: 40
+      maximum: 50
+    - item: 563 # Law rune
+      minimum: 24
+      maximum: 30
+    - item: 565 # Blood rune
+      minimum: 30
+      maximum: 36
+    - item: 566 # Soul rune
+      minimum: 18
+      maximum: 24
+    - item: 29784 # Araxyte venom sack
+      minimum: 4
+      maximum: 4
+
+very_uncommon:
+  accessibility: 42
+  items:
+    - item: 1213 # Rune dagger
+      minimum: 2
+      maximum: 2
+
+kinda_rare:
+  accessibility: 64
+  items:
+    - item: 1147 # Rune med helm
+      minimum: 2
+      maximum: 2
+    - item: 1079 # Rune platelegs
+      minimum: 2
+      maximum: 2
+
+rare:
+  accessibility: 1600
+  items:
+    - item: 29806 # Aranea boots
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  accessibility: 2000
+  items:
+    - item: 29788 # Araxyte head
+      minimum: 1
+      maximum: 1

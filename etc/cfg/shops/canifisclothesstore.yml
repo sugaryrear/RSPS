@@ -1,0 +1,68 @@
+id: 87
+name: "Barkers' Haberdashery"
+items:
+  - id: 2894 # Grey boots
+    amount: 5
+  - id: 2896 # Grey robe top
+    amount: 5
+  - id: 2898 # Grey robe bottoms
+    amount: 5
+  - id: 2900 # Grey hat
+    amount: 5
+  - id: 2902 # Grey gloves
+    amount: 5
+
+  - id: 2904 # Red boots
+    amount: 5
+  - id: 2906 # Red robe top
+    amount: 5
+  - id: 2908 # Red robe bottoms
+    amount: 5
+  - id: 2910 # Red hat
+    amount: 5
+  - id: 2912 # Red gloves
+    amount: 5
+
+  - id: 2914 # Yellow boots
+    amount: 5
+  - id: 2916 # Yellow robe top
+    amount: 5
+  - id: 2918 # Yellow robe bottoms
+    amount: 5
+  - id: 2920 # Yellow hat
+    amount: 5
+  - id: 2922 # Yellow gloves
+    amount: 5
+
+  - id: 2924 # Teal boots
+    amount: 5
+  - id: 2926 # Teal robe top
+    amount: 5
+  - id: 2928 # Teal robe bottoms
+    amount: 5
+  - id: 2930 # Teal hat
+    amount: 5
+  - id: 2932 # Teal gloves
+    amount: 5
+
+  - id: 2934 # Purple boots
+    amount: 5
+  - id: 2936 # Purple robe top
+    amount: 5
+  - id: 2938 # Purple robe bottoms
+    amount: 5
+  - id: 2940 # Purple hat
+    amount: 5
+  - id: 2942 # Purple gloves
+    amount: 5
+
+  - id: 1007 # Red cape
+    amount: 5
+  - id: 1019 # Black cape
+    amount: 5
+  - id: 1021 # Blue cape
+    amount: 5
+  - id: 1023 # Yellow cape
+    amount: 5
+  - id: 1027 # Green cape
+    amount: 5

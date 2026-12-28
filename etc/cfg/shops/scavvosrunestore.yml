@@ -1,0 +1,24 @@
+---
+id: 152
+name: "Scavvo's Rune Store"
+# Wiki restock varies: coif/d'hide 500t, rune sword 10000t, chainbody 15000t, etc. (shop-level only)
+restockTicks: 10000 # ~1h 40m (10,000t); many rune items are 7k–15k on wiki
+items:
+  - name: "Rune plateskirt"
+    amount: 1
+  - name: "Rune platelegs"
+    amount: 1
+  - name: "Rune mace"
+    amount: 1
+  - name: "Rune chainbody"
+    amount: 1
+  - name: "Rune longsword"
+    amount: 1
+  - name: "Rune sword"
+    amount: 1
+  - name: "green dhide chaps"
+    amount: 1
+  - name: "green dhide vamb"
+    amount: 1
+  - name: "Coif"
+    amount: 2

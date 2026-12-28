@@ -1,0 +1,14 @@
+---
+id: 151
+name: "Valaine's Shop of Champions"
+# Wiki restock varies: blue cape / black full helm 1000t, adamant platebody 8000t, black platelegs 20000t (shop-level only)
+restockTicks: 1000 # 10m (1,000t)
+items:
+  - name: "Blue cape"
+    amount: 2
+  - name: "Black full helm"
+    amount: 1
+  - name: "Black platelegs"
+    amount: 1
+  - name: "Adamant platebody"
+    amount: 1

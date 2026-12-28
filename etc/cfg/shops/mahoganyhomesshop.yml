@@ -1,0 +1,19 @@
+id: 33
+name: "Mahogany Homes Rewards"
+items:
+- name: "supply crate"
+  price: 25
+- name: "amys saw"
+  price: 500
+- name: "plank sack"
+  price: 350
+- name: "hosidius blueprints"
+  price: 2000
+- name: "carpenters helmet"
+  price: 400
+- name: "carpenters shirt"
+  price: 800
+- name: "carpenters trousers"
+  price: 600
+- name: "carpenters boots"
+  price: 200

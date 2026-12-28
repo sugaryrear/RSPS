@@ -1,0 +1,208 @@
+---
+npc_id:
+  - 7881
+  - 7931
+  - 7932
+constant:
+  accessibility: 0
+  items:
+    - name: "revenant ether"
+      minimum: 1
+      maximum: 12
+common:
+  accessibility: 10
+  items:
+    - name: "coins"
+      minimum: 1
+      maximum: 176
+    - name: "blighted entangle sack"
+      minimum: 1
+      maximum: 10
+    - name: "blighted manta ray"
+      minimum: 1
+      maximum: 2
+    - name: "blighted anglerfish"
+      minimum: 1
+      maximum: 2
+    - name: "blighted ancient ice sack"
+      minimum: 1
+      maximum: 10
+    - name: "blighted teleport spell sack"
+      minimum: 1
+      maximum: 10
+    - name: "blighted vengeance sack"
+      minimum: 1
+      maximum: 10
+    - name: "blighted karambwan"
+      minimum: 1
+      maximum: 2
+uncommon:
+  accessibility: 27
+  items:
+    - name: "bracelet of ethereum uncharged"
+      minimum: 1
+      maximum: 1
+    - name: "blighted super restore4"
+      minimum: 1
+      maximum: 1
+    - name: "revenant cave teleport"
+      minimum: 1
+      maximum: 1
+very_uncommon:
+  accessibility: 68
+  items:
+    - name: "coal"
+      minimum: 30
+      maximum: 60
+    - name: "adamantite bar"
+      minimum: 4
+      maximum: 6
+not_that_rare:
+  accessibility: 82
+  items:
+    - name: "battlestaff"
+      minimum: 4
+      maximum: 4
+    - name: "revenant cave teleport"
+      minimum: 1
+      maximum: 5
+    - name: "law rune"
+      minimum: 20
+      maximum: 45
+    - name: "death rune"
+      minimum: 30
+      maximum: 60
+    - name: "blood rune"
+      minimum: 50
+      maximum: 100
+rare:
+  accessibility: 102
+  items:
+    - name: "blighted manta ray"
+      minimum: 10
+      maximum: 15
+    - name: "runite ore"
+      minimum: 2
+      maximum: 4
+    - name: "black dragonhide"
+      minimum: 4
+      maximum: 4
+    - name: "yew logs"
+      minimum: 20
+      maximum: 40
+kinda_rare:
+  accessibility: 136
+  items:
+    - name: "blighted super restore4"
+      minimum: 1
+      maximum: 3
+    - name: "runite bar"
+      minimum: 2
+      maximum: 3
+    - name: "mahogany plank"
+      minimum: 8
+      maximum: 16
+    - name: "dragonstone bolt tips"
+      minimum: 20
+      maximum: 40
+    - name: "onyx bolt tips"
+      minimum: 3
+      maximum: 6
+super_rare:
+  accessibility: 205
+  items:
+    - name: "rune full helm"
+      minimum: 2
+      maximum: 2
+    - name: "rune platebody"
+      minimum: 2
+      maximum: 2
+    - name: "rune platelegs"
+      minimum: 2
+      maximum: 2
+    - name: "rune kiteshield"
+      minimum: 2
+      maximum: 2
+    - name: "rune warhammer"
+      minimum: 2
+      maximum: 2
+    - name: "magic logs"
+      minimum: 8
+      maximum: 16
+very_rare:
+  accessibility: 409
+  items:
+    - name: "dragon dagger"
+      minimum: 2
+      maximum: 2
+    - name: "dragon longsword"
+      minimum: 2
+      maximum: 2
+    - name: "uncut dragonstone"
+      minimum: 2
+      maximum: 5
+extremely_rare:
+  accessibility: 8373
+  items:
+    - name: "amulet of avarice"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "craws bow u"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "thammarons sceptre u"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "viggoras chainmace u"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "ancient emblem"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "ancient totem"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "ancient crystal"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "ancient statuette"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "ancient medallion"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "ancient effigy"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "ancient relic"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+ultra_rare:
+  accessibility: 12560
+  items:
+    - name: "dragon platelegs"
+      minimum: 1
+      maximum: 2
+    - name: "dragon plateskirt"
+      minimum: 1
+      maximum: 2
+    - name: "dragon med helm"
+      minimum: 1
+      maximum: 1
+    - name: "yew seed"
+      minimum: 2
+      maximum: 6
+    - name: "magic seed"
+      minimum: 2
+      maximum: 6

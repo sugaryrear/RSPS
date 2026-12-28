@@ -1,0 +1,123 @@
+npc_id: 14707
+
+constant:
+  accessibility: 1
+  items:
+    - item: 31111 # Demon tear (guaranteed 80 at delve 6)
+      minimum: 80
+      maximum: 80
+      collection_log: true
+common:
+  # Average denominator: (14.86 + 14.86 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 20.8 + 31.2 + 31.2) / 26 = 20.9 -> 21
+  accessibility: 21
+  items:
+    - item: 31111 # Demon tear
+      minimum: 100
+      maximum: 300
+    - item: 31099 # Mokhaiotl waystone
+      minimum: 1
+      maximum: 2
+      collection_log: true
+    - item: 1149 # Dragon med helm (noted)
+      minimum: 1
+      maximum: 1
+    - item: 3054 # Mystic earth staff (noted)
+      minimum: 1
+      maximum: 1
+    - item: 1275 # Rune pickaxe (noted)
+      minimum: 1
+      maximum: 3
+    - item: 560 # Death rune
+      minimum: 50
+      maximum: 70
+    - item: 562 # Chaos rune
+      minimum: 50
+      maximum: 70
+    - item: 557 # Earth rune
+      minimum: 500
+      maximum: 1000
+    - item: 554 # Fire rune
+      minimum: 500
+      maximum: 1000
+    - item: 2 # Steel cannonball
+      minimum: 200
+      maximum: 600
+    - item: 9245 # Onyx bolts
+      minimum: 5
+      maximum: 15
+    - item: 453 # Coal (noted)
+      minimum: 15
+      maximum: 50
+    - item: 444 # Gold ore (noted)
+      minimum: 20
+      maximum: 60
+    - item: 451 # Runite ore (noted)
+      minimum: 3
+      maximum: 6
+    - item: 30771 # Aether catalyst (need to verify this ID)
+      minimum: 151
+      maximum: 400
+    - item: 19582 # Dragon dart tip
+      minimum: 30
+      maximum: 90
+    - item: 29378 # Sun-kissed bones (need to verify this ID)
+      minimum: 18
+      maximum: 75
+    - item: 383 # Raw shark (noted)
+      minimum: 20
+      maximum: 35
+    - item: 4087 # Dragon platelegs (noted)
+      minimum: 2
+      maximum: 4
+
+uncommon:
+  # Average denominator: (34.67 + 34.67 + 52 + 62.4 + 75) / 5 = 51.7 -> 52
+  accessibility: 52
+  items:
+    - item: 22869 # Celastrus seed
+      minimum: 1
+      maximum: 1
+    - item: 5316 # Spirit seed
+      minimum: 1
+      maximum: 1
+    - item: 5295 # Ranarr seed
+      minimum: 1
+      maximum: 3
+    - item: 30900 # Shark lure (need to verify this ID)
+      minimum: 40
+      maximum: 70
+
+not_that_rare:
+  # Single item at 1/104
+  accessibility: 104
+  items:
+    - item: 30105 # Tooth half of key (moon key) (need to verify this ID)
+      minimum: 1
+      maximum: 1
+
+rare:
+  # Unique items at delve 6: 1/765 each
+  # Three items at 1/765, table rate = 765/3 = 255
+  accessibility: 255
+  items:
+    - item: 31109 # Mokhaiotl cloth
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - item: 31115 # Eye of Ayak (uncharged)
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - item: 31088 # Avernic treads
+      minimum: 1
+      maximum: 1
+      collection_log: true
+
+very_rare:
+  # Dom at 1/1000 (delve 6)
+  accessibility: 3000
+  items:
+    - item: 31130 # Dom
+      minimum: 1
+      maximum: 1
+      collection_log: true

@@ -1,0 +1,17 @@
+---
+npc_id: 5816
+constant:
+  accessibility: 0
+  items:
+    - name: "bones"
+      minimum: 1
+      maximum: 1
+    - name: "yak hide"
+      minimum: 1
+      maximum: 1
+    - name: "hair"
+      minimum: 1
+      maximum: 1
+    - name: "raw yak meat"
+      minimum: 1
+      maximum: 1

@@ -1,0 +1,32 @@
+---
+id: 17
+name: "Mage of Zamorak"
+items:
+  - name: "fire rune"
+    amount: 1000
+  - name: "water rune"
+    amount: 1000
+  - name: "air rune"
+    amount: 1000
+  - name: "earth rune"
+    amount: 1000
+  - name: "mind rune"
+    amount: 1000
+  - name: "chaos rune"
+    amount: 500
+  - name: "death rune"
+    amount: 500
+  - name: "blood rune"
+    amount: 500
+  - name: "fire rune pack"
+    amount: 50
+  - name: "water rune pack"
+    amount: 50
+  - name: "air rune pack"
+    amount: 50
+  - name: "earth rune pack"
+    amount: 50
+  - name: "mind rune pack"
+    amount: 35
+  - name: "chaos rune pack"
+    amount: 35

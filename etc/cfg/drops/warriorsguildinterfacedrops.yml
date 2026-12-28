@@ -1,0 +1,26 @@
+---
+npc_id: 13613
+constant:
+  accessibility: 0
+  items:
+    - name: "bronze defender"
+      minimum: 1
+      maximum: 1
+    - name: "iron defender"
+      minimum: 1
+      maximum: 1
+    - name: "steel defender"
+      minimum: 1
+      maximum: 1
+    - name: "mithril defender"
+      minimum: 1
+      maximum: 1
+    - name: "adamant defender"
+      minimum: 1
+      maximum: 1
+    - name: "rune defender"
+      minimum: 1
+      maximum: 1
+    - name: "dragon defender"
+      minimum: 1
+      maximum: 1

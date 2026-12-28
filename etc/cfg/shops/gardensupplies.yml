@@ -1,0 +1,78 @@
+---
+id: 215
+name: "Garden Supplies"
+restockTicks: 100
+items:
+  - name: "bagged dead tree"
+    amount: 20
+    price: 1000
+  - name: "bagged nice tree"
+    amount: 20
+    price: 2000
+  - name: "bagged oak tree"
+    amount: 20
+    price: 5000
+  - name: "bagged willow tree"
+    amount: 20
+    price: 10000
+  - name: "bagged maple tree"
+    amount: 20
+    price: 15000
+  - name: "bagged yew tree"
+    amount: 20
+    price: 20000
+  - name: "bagged magic tree"
+    amount: 20
+    price: 50000
+  - name: "bagged plant 1"
+    amount: 20
+    price: 1000
+  - name: "bagged plant 2"
+    amount: 20
+    price: 5000
+  - name: "bagged plant 3"
+    amount: 20
+    price: 10000
+  # Bagged hedge shop items (plain "thorny hedge" etc. resolve to unbagged IDs)
+  - id: 8437
+    amount: 20
+    price: 5000
+  - id: 8439
+    amount: 20
+    price: 10000
+  - id: 8441
+    amount: 20
+    price: 15000
+  - id: 8443
+    amount: 20
+    price: 20000
+  - id: 8445
+    amount: 20
+    price: 25000
+  - id: 8447
+    amount: 20
+    price: 50000
+  - id: 8449
+    amount: 20
+    price: 100000
+  - name: "bagged flower"
+    amount: 20
+    price: 5000
+  - name: "bagged daffodils"
+    amount: 20
+    price: 10000
+  - name: "bagged bluebells"
+    amount: 20
+    price: 15000
+  - name: "bagged sunflower"
+    amount: 20
+    price: 5000
+  - name: "bagged marigolds"
+    amount: 20
+    price: 10000
+  - name: "bagged roses"
+    amount: 20
+    price: 15000
+  - name: "bagged roses"
+    amount: 20
+    price: 15000

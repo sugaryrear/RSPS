@@ -1,0 +1,152 @@
+[
+  //gemstone crab
+  {
+    "id": 14779,
+    "position": {
+      "x": 1273,
+      "y": 3172,
+      "height": 0
+    },
+    "walkingType": "FACE_SOUTH"
+  },
+  //chaos elemental
+  {
+    "id": 2054,
+    "position": {
+      "x": 3275,
+      "y": 3914,
+      "height": 0
+    },
+    "walkingType": "WALK"
+  },
+  //venenatis
+  {
+    "id": 6610,
+    "position": {
+      "x": 3427,
+      "y": 10200,
+      "height": 2
+    },
+    "walkingType": "WALK"
+  },
+  //Vetion
+  {
+    "id": 6611,
+    "position": {
+      "x": 3295,
+      "y": 10202,
+      "height": 1
+    },
+    "walkingType": "WALK"
+  },
+  //scorpia
+  {
+    "id": 6615,
+    "position": {
+      "x": 3232,
+      "y": 10342,
+      "height": 0
+    },
+    "walkingType": "WALK"
+  },
+  //sarachnis
+    {
+      "id": 8713,
+      "position": {
+        "x": 1842,
+        "y": 9902,
+        "height": 0
+      },
+      "walkingType": "WALK"
+    },
+  //extreme_donator boss avatar of destruction
+  {
+    "id": 10532,
+    "position": {
+      "x": 1929,
+      "y": 5324,
+      "height": 0
+    },
+    "walkingType": "WALK"
+  },
+  {
+    "id": 5418,
+    "position": {
+      "x": 3066,
+      "y": 3477,
+      "height": 0
+    },
+    "walkingType": "WALK"
+  },
+  //kalphite queen
+  {
+    "id": 963,
+    "position": {
+      "x": 3478,
+      "y": 9491,
+      "height": 0
+    },
+    "walkingType": "WALK"
+  },
+  //king black dragon
+  {
+    "id": 239,
+    "position": {
+      "x": 2271,
+      "y": 4698,
+      "height": 0
+    },
+    "walkingType": "WALK"
+  },
+  //giant mole
+  {
+    "id": 5779,
+    "position": {
+      "x": 1760,
+      "y": 5189,
+      "height": 0
+    },
+    "walkingType": "WALK"
+  },
+  //brutus normal just there for lols
+  {
+    "id": 15625,
+    "position": {
+      "x": 3262,
+      "y": 3296,
+      "height": 0
+    },
+    "walkingType": "WALK"
+  }
+//  //the abomination
+//  {
+//    "id": 8262,
+//    "position": {
+//      "x": 2147,
+//      "y": 5143,
+//      "height": 0
+//    },
+//    "walkingType": "WALK"
+//  },
+//  //vanescula drakan
+//  {
+//    "id": 9577,
+//    "position": {
+//      "x": 3000,
+//      "y": 3268,
+//      "height": 0
+//    },
+//    "walkingType": "WALK"
+//  }
+//,
+//  //giant roc
+//  {
+//    "id": 6384,
+//    "position": {
+//      "x": 2750,
+//      "y": 3422,
+//      "height": 0
+//    },
+//    "walkingType": "WALK"
+//  }
+]

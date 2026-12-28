@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Experiment",
+    "id": 1273,
+    "x": 3561,
+    "y": 9944,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Experiment",
+    "id": 1273,
+    "x": 3553,
+    "y": 9948,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Experiment",
+    "id": 1273,
+    "x": 3563,
+    "y": 9953,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+
+  {
+    "name": "Alice",
+    "id": 504,
+    "x": 3630,
+    "y": 3526,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ghost Disciple",
+    "id": 2988,
+    "x": 3659,
+    "y": 3515,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

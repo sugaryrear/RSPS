@@ -1,0 +1,140 @@
+---
+id: 131
+name: "Tournament Shop"
+items:
+  - id: 13317 # Deadman's chest
+    price: 160
+  - id: 13318 # Deadman's legs
+    price: 160
+  - id: 13319 # Deadman's cape
+    price: 160
+  - id: 24219 # Swift blade
+    price: 350
+  - id: 24217 # Guthixian icon
+    price: 500
+  - id: 24187 # Trouver parchment
+    price: 18
+  - id: 24251 # Wilderness crabs teleport
+    price: 1
+  - id: 24613 # Blighted entangle sack (x70)
+    price: 1
+  - id: 24615 # Blighted teleport spell sack (x50)
+    price: 1
+  - id: 24621 # Blighted vengeance sack (x50)
+    price: 1
+  - id: 24607 # Blighted ancient ice sack (x30)
+    price: 1
+  - id: 890 # Adamant arrow (x350)
+    price: 1
+  - id: 4740 # Bolt rack (x200)
+    price: 1
+  - id: 892 # Rune arrow (x300)
+    price: 3
+  - id: 9244 # Dragonstone bolts (e) (x20)
+    price: 3
+  - id: 24595 # Blighted karambwan (x12)
+    price: 1
+  - id: 24589 # Blighted manta ray (x15)
+    price: 1
+  - id: 24592 # Blighted anglerfish (x15)
+    price: 1
+  - id: 24598 # Blighted super restore(4) (x4)
+    price: 1
+  - id: 3105 # Climbing boots (x20)
+    price: 1
+  - id: 11941 # Looting bag
+    price: 1
+  - id: 24585 # Looting bag note
+    price: 1
+  - id: 12783 # Ring of wealth scroll
+    price: 5
+  - id: 12786 # Magic shortbow scroll
+    price: 5
+  - id: 12789 # Clue box
+    price: 5
+  - id: 4207 # Crystal weapon seed
+    price: 12
+  - id: 12849 # Granite clamp
+    price: 25
+  - id: 24229 # Ornate maul handle
+    price: 15
+  - id: 12798 # Steam staff upgrade kit
+    price: 13
+  - id: 21202 # Lava staff upgrade kit
+    price: 13
+  - id: 12800 # Dragon pickaxe upgrade kit
+    price: 14
+  - id: 12802 # Ward upgrade kit
+    price: 20
+  - id: 12759 # Green dark bow paint
+    price: 25
+  - id: 12761 # Yellow dark bow paint
+    price: 25
+  - id: 12763 # White dark bow paint
+    price: 25
+  - id: 12757 # Blue dark bow paint
+    price: 25
+  - id: 12771 # Volcanic whip mix
+    price: 25
+  - id: 12769 # Frozen whip mix
+    price: 25
+  - id: 12791 # Rune pouch
+    price: 75
+  - id: 24587 # Rune pouch note
+    price: 75
+  - id: 24287 # Decorative emblem
+    price: 100
+  - id: 12804 # Saradomin's tear
+    price: 150
+  - id: 24336 # Target teleport scroll
+    price: 250
+  - id: 22613 # Vesta's longsword (inactive)
+    price: 300
+  - id: 24207 # Victor's cape (1)
+    price: 0
+  - id: 24209 # Victor's cape (10)
+    price: 0
+  - id: 24211 # Victor's cape (50)
+    price: 0
+  - id: 24213 # Victor's cape (100)
+    price: 0
+  - id: 24215 # Victor's cape (500)
+    price: 0
+  - id: 24520 # Victor's cape (1000)
+    price: 0
+  - id: 24192 # Armadyl halo
+    price: 450
+  - id: 24195 # Bandos halo
+    price: 450
+  - id: 24198 # Seren halo
+    price: 450
+  - id: 24201 # Ancient halo
+    price: 450
+  - id: 24204 # Brassica halo
+    price: 450
+  - id: 12781 # Paddewwa teleport (x2)
+    price: 1
+  - id: 12782 # Senntisten teleport (x2)
+    price: 1
+  - id: 12775 # Annakarl teleport (x2)
+    price: 1
+  - id: 12776 # Carrallanger teleport (x2)
+    price: 1
+  - id: 12777 # Dareeyak teleport (x2)
+    price: 1
+  - id: 12778 # Ghorrock teleport (x2)
+    price: 1
+  - id: 12779 # Kharyrll teleport (x2)
+    price: 1
+  - id: 12780 # Lassar teleport (x2)
+    price: 1
+  - id: 24336 # Target teleport
+    price: 1
+  - id: 24868 # Golden Armadyl Special
+    price: 75
+  - id: 24870 # Golden Saradomin Special
+    price: 75
+  - id: 24869 # Golden Bandos Special
+    price: 75
+  - id: 24871 # Golden Zamorak Special
+    price: 75

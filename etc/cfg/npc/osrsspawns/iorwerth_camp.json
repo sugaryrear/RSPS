@@ -1,0 +1,242 @@
+[
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "2188",
+		"y": "3242",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "2193",
+		"y": "3244",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "2193",
+		"y": "3256",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "2195",
+		"y": "3250",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "2197",
+		"y": "3251",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "2198",
+		"y": "3261",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "2200",
+		"y": "3249",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "2202",
+		"y": "3259",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "2204",
+		"y": "3255",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "2208",
+		"y": "3257",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "2210",
+		"y": "3239",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "2210",
+		"y": "3254",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "3212",
+		"y": "5994",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "3217",
+		"y": "5996",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "3217",
+		"y": "6008",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "3219",
+		"y": "6002",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "3221",
+		"y": "6003",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "3222",
+		"y": "6013",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "3224",
+		"y": "6001",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "3226",
+		"y": "6011",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Warrior",
+		"id": "3429",
+		"x": "3228",
+		"y": "6007",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "3232",
+		"y": "6009",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "3234",
+		"y": "5991",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	},
+	{
+		"name": "Iorwerth Archer",
+		"id": "3428",
+		"x": "3234",
+		"y": "6006",
+		"z": "0",
+		"direction": "W",
+		"walkRange": "5",
+		"world": "ECO"
+	}
+]

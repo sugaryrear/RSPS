@@ -1,0 +1,118 @@
+---
+npc_id: 15626
+
+constant:
+  accessibility: 0
+  items:
+    - item: 33115 # Bull bones
+      minimum: 1
+      maximum: 1
+    - item: 33106 # Raw t-bone steak
+      minimum: 1
+      maximum: 1
+
+common:
+  # Coins consolidated as requested: only the 60-80 coin drop at 1/5.4.
+  accessibility: 5
+  items:
+    - item: 995 # Coins
+      minimum: 60
+      maximum: 80
+
+uncommon:
+  # Average denominator: five 1/8.1 drops -> 8.1 -> 8
+  accessibility: 8
+  items:
+    - item: 884 # Iron arrow
+      minimum: 14
+      maximum: 14
+    - item: 556 # Air rune
+      minimum: 29
+      maximum: 29
+    - item: 5318 # Potato seed
+      minimum: 3
+      maximum: 3
+    - item: 33107 # Raw t-bone steak noted
+      minimum: 3
+      maximum: 3
+    - item: 1739 # Cowhide
+      minimum: 1
+      maximum: 1
+
+very_uncommon:
+  # Average denominator: (10.13 + 15 + 16.2 + 16.2 + 16.2) / 5 = 14.746 -> 15
+  # Clue scroll (beginner) stays out of rare/very_rare/extremely_rare so it does not enter the Brutus collection log.
+  accessibility: 15
+  items:
+    - item: 558 # Mind rune
+      minimum: 18
+      maximum: 18
+    - item: 5312 # Acorn
+      minimum: 2
+      maximum: 2
+    - item: 1521 # Oak logs
+      minimum: 2
+      maximum: 2
+    - item: 1511 # Logs
+      minimum: 2
+      maximum: 2
+
+kinda_rare:
+  # Average denominator: four 1/40.5 drops + one 1/40 clue -> 40.4 -> 40
+  # Clue scroll (easy) stays out of rare/very_rare/extremely_rare so it does not enter the Brutus collection log.
+  accessibility: 40
+  items:
+    - item: 1153 # Iron full helm
+      minimum: 1
+      maximum: 1
+    - item: 1115 # Iron platebody
+      minimum: 1
+      maximum: 1
+    - item: 562 # Chaos rune
+      minimum: 12
+      maximum: 12
+
+super_rare:
+  # Average denominator: two 1/81 drops -> 81
+  # These are rarer than Mooleta by denominator, but are intentionally kept out of collection-log policies.
+  accessibility: 81
+  items:
+    - item: 1067 # Iron platelegs
+      minimum: 1
+      maximum: 1
+    - item: 1081 # Iron plateskirt
+      minimum: 1
+      maximum: 1
+
+# COLLECTION LOG ITEMS ONLY BELOW
+# Collection log auto-counts non-constant drops only in rare, very_rare, and extremely_rare.
+rare:
+  # Average denominator: (30 + 37.5) / 2 = 33.75 -> 34
+  accessibility: 34
+  items:
+    - item: 33101 # Mooleta
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 33091 # Bottomless milk bucket (empty)
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  # Average denominator: 150
+  accessibility: 150
+  items:
+    - item: 33093 # Cow slippers
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  # Average denominator: 1000
+  accessibility: 1000
+  items:
+    - item: 33124 # Beef
+      collection_log: true
+      minimum: 1
+      maximum: 1

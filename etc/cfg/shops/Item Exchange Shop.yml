@@ -1,0 +1,62 @@
+---
+id: 171
+name: "Item Exchange Shop"
+items:
+  - id: 30010
+    price: 250000
+  - id: 30011
+    price: 300000
+  - id: 30012
+    price: 300000
+  - id: 30013
+    price: 350000
+  - id: 30014
+    price: 15000000
+  - id: 30015
+    price: 750000
+  - id: 30016
+    price: 750000
+  - id: 30017
+    price: 750000
+  - id: 30018
+    price: 800000
+  - id: 30019
+    price: 800000
+  - id: 23939
+    price: 10000000
+  - id: 30020
+    price: 50000000
+  - id: 30021
+    price: 50000000
+  - id: 8167
+    price: 150000000
+  - id: 4012
+    price: 1000000000
+  - name: "ring of wealth scroll"
+    price: 1000000
+  - id: 21259
+    price: 350000
+  - name: "level 1 certificate"
+    price: 11000
+  - name: "level 2 certificate"
+    price: 27500
+  - name: "level 3 certificate"
+    price: 55000
+  - id: 696
+    price: 275000
+  - name: "ancient tablet"
+    price: 85000
+  - name: "steel key"
+    price: 25000
+  - id: 8868
+    price: 1000000
+  - id: 7629
+    price: 125000
+  - id: 7968
+    price: 400000
+  - id: 24460
+    price: 250000
+  - id: 11730
+    price: 20000
+  - id: 20718
+    price: 5000

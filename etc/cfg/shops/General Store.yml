@@ -1,0 +1,30 @@
+---
+id: 2
+name: "Walmart"
+items:
+  - name: "enchanted gem"
+  - name: "chronicle"
+  - name: "pot"
+    amount: 5
+  - name: "jug"
+    amount: 2
+  - name: "empty jug pack"
+    amount: 5
+  - name: "shears"
+    amount: 2
+  - name: "knife"
+    amount: 5
+  - name: "bucket"
+    amount: 3
+  - name: "bowl"
+    amount: 2
+  - name: "cake tin"
+    amount: 2
+  - name: "tinderbox"
+    amount: 2
+  - name: "chisel"
+    amount: 2
+  - name: "spade"
+    amount: 2
+  - name: "hammer"
+    amount: 2

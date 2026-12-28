@@ -1,0 +1,136 @@
+npc_id: 2054
+
+constant:
+  accessibility: 0
+  items:
+    - name: "blighted anglerfish"
+      minimum: 2
+      maximum: 2
+    - name: "blighted karambwan"
+      minimum: 3
+      maximum: 3
+    - name: "blighted super restore4"
+      minimum: 1
+      maximum: 1
+    - name: "dragon bones"
+      minimum: 1
+      maximum: 1
+    - name: "super combat potion1"
+      minimum: 1
+      maximum: 1
+
+common:
+  accessibility: 30
+  items:
+    - name: "chaos rune"
+      minimum: 300
+      maximum: 500
+    - name: "blood rune"
+      minimum: 100
+      maximum: 250
+    - name: "coins"
+      minimum: 20005
+      maximum: 29995
+    - name: "rune dart"
+      minimum: 100
+      maximum: 100
+    - name: "rune arrow"
+      minimum: 150
+      maximum: 150
+    - name: "coal"
+      minimum: 75
+      maximum: 150
+    - name: "mahogany plank"
+      minimum: 8
+      maximum: 16
+    - name: "blighted ancient ice sack"
+      minimum: 20
+      maximum: 40
+    - name: "dragon platelegs"
+      minimum: 1
+      maximum: 1
+    - name: "dragon plateskirt"
+      minimum: 1
+      maximum: 1
+uncommon:
+  accessibility: 40
+  items:
+    - name: "rune platelegs"
+      minimum: 1
+      maximum: 1
+    - name: "rune plateskirt"
+      minimum: 1
+      maximum: 1
+    - name: "grimy ranarr weed"
+      minimum: 5
+      maximum: 8
+    - name: "grimy snapdragon"
+      minimum: 5
+      maximum: 8
+    - name: "runite bar"
+      minimum: 3
+      maximum: 5
+    - name: "adamantite bar"
+      minimum: 8
+      maximum: 12
+    - name: "blighted karambwan"
+      minimum: 15
+      maximum: 25
+    - name: "blighted anglerfish"
+      minimum: 10
+      maximum: 15
+    - name: "dragon dagger"
+      minimum: 1
+      maximum: 1
+    - name: "wilderness crabs teleport"
+      minimum: 2
+      maximum: 2
+kinda_rare:
+  accessibility: 80
+  items:
+    - name: "rune 2h sword"
+      minimum: 1
+      maximum: 1
+    - name: "rune battleaxe"
+      minimum: 1
+      maximum: 1
+    - name: "rune full helm"
+      minimum: 1
+      maximum: 1
+    - name: "rune kiteshield"
+      minimum: 1
+      maximum: 1
+    - name: "mystic air staff"
+      minimum: 1
+      maximum: 1
+    - name: "mystic water staff"
+      minimum: 1
+      maximum: 1
+    - name: "mystic earth staff"
+      minimum: 1
+      maximum: 1
+    - name: "mystic fire staff"
+      minimum: 1
+      maximum: 1
+    - name: "grimy avantoe"
+      minimum: 5
+      maximum: 8
+    - name: "grimy kwuarm"
+      minimum: 5
+      maximum: 8
+
+very_rare:
+  accessibility: 100
+  items:
+    - name: "dragon 2h sword"
+      minimum: 1
+      maximum: 1
+    - name: "dragon pickaxe"
+      minimum: 1
+      maximum: 1
+extremely_rare:
+  accessibility: 2000
+  items:
+    - name: "pet chaos elemental"
+      minimum: 1
+      maximum: 1

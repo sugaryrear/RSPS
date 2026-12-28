@@ -1,0 +1,97 @@
+npc_id: 2205
+
+constant:
+  accessibility: 0
+  items:
+    - item: 526          # Bones
+      minimum: 1
+      maximum: 1
+
+common:
+  accessibility: 5      # ~1/4.071 rounded up
+  items:
+    - item: 995           # Coins
+      minimum: 19500
+      maximum: 20000
+
+uncommon:
+  accessibility: 16     # 8/127 => 1/15.88 rounded up
+  items:
+    - item: 1123          # Adamant platebody
+      minimum: 1
+      maximum: 1
+    - item: 811           # Rune dart
+      minimum: 35
+      maximum: 40
+    - item: 1201          # Rune kiteshield
+      minimum: 1
+      maximum: 1
+    - item: 1093          # Rune plateskirt
+      minimum: 1
+      maximum: 1
+    - item: 2434          # Prayer potion(4)
+      minimum: 3
+      maximum: 3
+    - item: 2444          # Super defence(3)
+      minimum: 3
+      maximum: 3
+    - item: 3042          # Magic potion(3)
+      minimum: 3
+      maximum: 3
+    - item: 1602          # Diamond (noted)
+      minimum: 6
+      maximum: 6
+    - item: 563           # Law rune
+      minimum: 95
+      maximum: 100
+    - item: 208           # Grimy ranarr weed (noted)
+      minimum: 5
+      maximum: 5
+    - item: 5295          # Ranarr seed
+      minimum: 2
+      maximum: 2
+    - item: 6687          # Saradomin brew(3)
+      minimum: 3
+      maximum: 3
+    - item: 3024          # Super restore(4)
+      minimum: 3
+      maximum: 3
+
+very_rare:
+  accessibility: 413    # avg(127,254,508,762)=412.75 -> 413
+  items:
+    - item: 11838         # Saradomin sword
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 13256         # Saradomin's light
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 11785         # Armadyl crossbow
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 11814         # Saradomin hilt
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 11818         # Godsword shard 1
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 11820         # Godsword shard 2
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 11822         # Godsword shard 3
+      collection_log: true
+      minimum: 1
+      maximum: 1
+extremely_rare:
+  accessibility: 5000
+  items:
+    - item: 12651         # pet
+      collection_log: true
+      minimum: 1
+      maximum: 1

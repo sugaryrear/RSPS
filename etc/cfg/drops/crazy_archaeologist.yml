@@ -1,0 +1,44 @@
+---
+npc_id: 6618
+constant:
+  accessibility: 0
+  items:
+  - name: "bones"
+    minimum: 1
+    maximum: 1
+common:
+  accessibility: 32
+  items:
+  - name: "amulet of power"
+    minimum: 1
+    maximum: 1
+  - name: "rune crossbow"
+    minimum: 1
+    maximum: 2
+  - name: "red dhide body"
+    minimum: 1
+    maximum: 1
+  - name: "rune knife"
+    minimum: 10
+    maximum: 10
+uncommon:
+  accessibility: 128
+  items:
+  - name: "dragon arrow"
+    minimum: 75
+    maximum: 75
+very_rare:
+  accessibility: 128
+  items:
+    - name: "fedora"
+      minimum: 1
+      maximum: 1
+extremely_rare:
+  accessibility: 256
+  items:
+  - name: "odium shard 2"
+    minimum: 1
+    maximum: 1
+  - name: "malediction shard 2"
+    maximum: 1
+    minimum: 1

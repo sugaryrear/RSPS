@@ -1,0 +1,11 @@
+---
+npc_id: 6603
+constant:
+  accessibility: 0
+  items:
+    - name: "big bones"
+      minimum: 1
+      maximum: 1
+    - name: "coins"
+      minimum: 1000
+      maximum: 3000

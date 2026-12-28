@@ -1,0 +1,27 @@
+id: 164
+name: "Void Knight Archery Store"
+items:
+  - id: 825 # Bronze arrow
+    amount: 300
+  - id: 826 # Iron arrow
+    amount: 300
+  - id: 827 # Steel arrow
+    amount: 100
+  - id: 828 # Mithril arrow
+    amount: 100
+  - id: 829 # Adamant arrow
+    amount: 250
+  - id: 830 # Rune arrow
+    amount: 10
+  - id: 39 # Bronze arrowtips
+    amount: 100
+  - id: 40 # Iron arrowtips
+    amount: 100
+  - id: 41 # Steel arrowtips
+    amount: 100
+  - id: 42 # Mithril arrowtips
+    amount: 30
+  - id: 43 # Adamant arrowtips
+    amount: 30
+  - id: 44 # Rune arrowtips
+    amount: 10

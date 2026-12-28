@@ -1,0 +1,60 @@
+[
+
+
+
+  {
+    "name": "Mysterious Ghost",
+    "id": 3452,
+    "x": 2558,
+    "y": 3448,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mysterious Ghost",
+    "id": 3450,
+    "x": 3022,
+    "y": 3946,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mysterious Ghost",
+    "id": 3453,
+    "x": 2950,
+    "y": 3820,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mysterious Ghost",
+    "id": 3454,
+    "x": 3042,
+    "y": 3204,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mysterious Ghost",
+    "id": 3451,
+    "x": 3109,
+    "y": 3158,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Mysterious Ghost",
+    "id": 3455,
+    "x": 3444,
+    "y": 3553,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]
+

@@ -1,0 +1,10 @@
+---
+id: 177
+name: "White Knight Armory"
+items:
+  - id: 5574 # Bronze arrow
+    amount: 2000
+  - id: 5575 # Iron arrow
+    amount: 1500
+  - id: 5576 # Steel arrow
+    amount: 1000

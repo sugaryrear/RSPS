@@ -1,0 +1,65 @@
+---
+id: 157
+name: "Culinaromancer's Chest"
+restockTicks: 1 # gloves restock at 1t; utensils are 100t on wiki (shop-level only)
+items:
+  - name: "Hardleather gloves"
+    amount: 60
+    price: 65
+  - name: "Bronze gloves"
+    amount: 60
+    price: 130
+  - name: "Iron gloves"
+    amount: 60
+    price: 325
+  - name: "Steel gloves"
+    amount: 60
+    price: 650
+  - name: "Black gloves"
+    amount: 60
+    price: 1300
+  - name: "Mithril gloves"
+    amount: 60
+    price: 1950
+  - name: "Adamant gloves"
+    amount: 60
+    price: 3250
+  - name: "Rune gloves"
+    amount: 60
+    price: 6500
+  - name: "Dragon gloves"
+    amount: 60
+    price: 130000
+  - name: "Barrows gloves"
+    amount: 60
+    price: 130000
+  - name: "Wooden spoon"
+    amount: 10
+    price: 45
+  - name: "Egg whisk"
+    amount: 10
+    price: 65
+  - name: "Spork"
+    amount: 10
+    price: 422
+  - name: "Spatula"
+    amount: 10
+    price: 2496
+  - name: "Frying pan"
+    amount: 10
+    price: 2158
+  - name: "Skewer"
+    amount: 10
+    price: 4160
+  - name: "Rolling pin"
+    amount: 10
+    price: 18720
+  - name: "Kitchen knife"
+    amount: 10
+    price: 10400
+  - name: "Meat tenderiser"
+    amount: 10
+    price: 53950
+  - name: "Cleaver"
+    amount: 10
+    price: 33280

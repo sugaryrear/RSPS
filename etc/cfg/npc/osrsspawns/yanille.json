@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Aleck",
+    "id": 1501,
+    "x": 2567,
+    "y": 3083,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 5
+  },
+  {
+    "name": "Leon",
+    "id": 1502,
+    "x": 2564,
+    "y": 3082,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 5
+  },
+  {
+    "name": "Watchman",
+    "id": 5420,
+    "x": 2541,
+    "y": 3091,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Watchman",
+    "id": 5420,
+    "x": 2544,
+    "y": 3092,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Watchman",
+    "id": 5420,
+    "x": 2600,
+    "y": 3097,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Watchman",
+    "id": 5420,
+    "x": 2615,
+    "y": 3103,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Watchman",
+    "id": 5420,
+    "x": 2613,
+    "y": 3104,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ogre",
+    "id": 136,
+    "x": 2511,
+    "y": 3115,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ogre",
+    "id": 136,
+    "x": 2505,
+    "y": 3118,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ogre",
+    "id": 136,
+    "x": 2501,
+    "y": 3111,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ogre",
+    "id": 136,
+    "x": 2496,
+    "y": 3106,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ogre",
+    "id": 136,
+    "x": 2506,
+    "y": 3098,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ogre",
+    "id": 136,
+    "x": 2519,
+    "y": 3102,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Ogre",
+    "id": 136,
+    "x": 2510,
+    "y": 3126,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

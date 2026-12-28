@@ -1,0 +1,11 @@
+---
+npc_id: 6349
+constant:
+  accessibility: 0
+  items:
+    - name: "dragon bones"
+      minimum: 1
+      maximum: 1
+    - name: "elvargs head"
+      minimum: 1
+      maximum: 1

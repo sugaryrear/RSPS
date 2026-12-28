@@ -1,0 +1,25 @@
+id: 76
+name: "Thieves' Supplies"
+items:
+  - id: 954 # Rope
+    amount: 50
+  - id: 1523 # Lockpick
+    amount: 25
+  - id: 1755 # Chisel
+    amount: 30
+  - id: 946 # Knife
+    amount: 20
+  - id: 5560 # Stethoscope
+    amount: 25
+  - id: 864 # Bronze knife
+    amount: 15
+  - id: 863 # Iron knife
+    amount: 10
+  - id: 865 # Steel knife
+    amount: 5
+  - id: 3095 # Bronze claws
+    amount: 3
+  - id: 3096 # Iron claws
+    amount: 2
+  - id: 3097 # Steel claws
+    amount: 1

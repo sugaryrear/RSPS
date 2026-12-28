@@ -1,0 +1,34 @@
+---
+id: 117
+name: "Varrock Sword Shop"
+items:
+  - id: 882 # Bronze arrow
+    amount: 2000
+  - id: 884 # Iron arrow
+    amount: 1500
+  - id: 886 # Steel arrow
+    amount: 1000
+  - id: 888 # Mithril arrow
+    amount: 800
+  - id: 890 # Adamant arrow
+    amount: 600
+  - id: 877 # Bronze bolts
+    amount: 1500
+  - id: 841 # Shortbow
+    amount: 4
+  - id: 839 # Longbow
+    amount: 4
+  - id: 843 # Oak shortbow
+    amount: 3
+  - id: 845 # Oak longbow
+    amount: 3
+  - id: 849 # Willow shortbow
+    amount: 2
+  - id: 847 # Willow longbow
+    amount: 2
+  - id: 853 # Maple shortbow
+    amount: 1
+  - id: 851 # Maple longbow
+    amount: 1
+  - id: 837 # Crossbow
+    amount: 2

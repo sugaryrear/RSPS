@@ -1,0 +1,41 @@
+id: 73
+name: "Slayer Equipment"
+items:
+  - id: 4158 # Leaf-bladed spear
+    amount: 50
+  - id: 4170 # Slayer's staff
+    amount: 50
+  - id: 4156 # Mirror shield
+    amount: 50
+  - id: 8923 # Witchwood icon
+    amount: 50
+  - id: 4551 # Spiny helmet
+    amount: 50
+  - id: 4162 # Rock hammer
+    amount: 50
+  - id: 7421 # Fungicide spray (10)
+    amount: 50
+  - id: 4166 # Earmuffs
+    amount: 50
+  - id: 4164 # Facemask
+    amount: 50
+  - id: 7159 # Insulated boots
+    amount: 50
+  - id: 4168 # Nose peg
+    amount: 50
+  - id: 6708 # Slayer gloves
+    amount: 50
+  - id: 10952 # Slayer bell
+    amount: 50
+  - id: 4155 # Enchanted gem
+    amount: 50
+  - id: 6660 # Fishing explosive
+    amount: 5000
+  - id: 4161 # Bag of salt
+    amount: 5000
+  - id: 7432 # Fungicide
+    amount: 5000
+  - id: 6696 # Ice cooler
+    amount: 5000
+  - id: 4150 # Broad arrows
+    amount: 50000

@@ -1,0 +1,155 @@
+npc_id: 494
+
+common:
+  accessibility: 13
+  items:
+    - item: 555   # Water rune (wiki: 400)
+      minimum: 1
+      maximum: 400
+    - item: 562   # Chaos rune (wiki: 200)
+      minimum: 1
+      maximum: 200
+    - item: 560   # Death rune (wiki: 150)
+      minimum: 1
+      maximum: 150
+    - item: 565   # Blood rune (wiki: 60)
+      minimum: 1
+      maximum: 60
+
+uncommon:
+  accessibility: 9
+  items:
+    - item: 995   # Coins (wiki: 10,000–19,999)
+      minimum: 10000
+      maximum: 19999
+
+very_uncommon:
+  accessibility: 18
+  items:
+    - item: 385   # Shark (wiki: 5)
+      minimum: 1
+      maximum: 5
+    - item: 566   # Soul rune (wiki: 50)
+      minimum: 1
+      maximum: 50
+
+kinda_rare:
+  accessibility: 96
+  items:
+    - item: 4695  # Mist rune (wiki: 100)
+      minimum: 1
+      maximum: 100
+    - item: 1392  # Battlestaff (wiki: 10 noted)
+      minimum: 1
+      maximum: 10
+    - item: 7114  # Pirate boots
+      minimum: 1
+      maximum: 1
+    - item: 10925 # Sanfew serum(4) (wiki: 2)
+      minimum: 1
+      maximum: 2
+    - item: 5321  # Watermelon seed (wiki: 24)
+      minimum: 1
+      maximum: 24
+    - item: 402   # Seaweed (wiki: 125 noted)
+      minimum: 1
+      maximum: 125
+    - item: 8779  # Oak plank (wiki: 60 noted)
+      minimum: 1
+      maximum: 60
+    - item: 403   # Edible seaweed (wiki: 5)
+      minimum: 1
+      maximum: 5
+    - item: 1403  # Mystic water staff
+      minimum: 1
+      maximum: 1
+
+    - item: 1347  # Rune warhammer
+      minimum: 1
+      maximum: 1
+    - item: 1303  # Rune longsword
+      minimum: 1
+      maximum: 1
+    - item: 568   # Unpowered orb (wiki: 50 noted)
+      minimum: 1
+      maximum: 50
+    - item: 384   # Raw shark (wiki: 50 noted)
+      minimum: 1
+      maximum: 50
+    - item: 7945  # Raw monkfish (wiki: 100 noted)
+      minimum: 1
+      maximum: 100
+    - item: 3052  # Grimy snapdragon (wiki: 6 noted)
+      minimum: 1
+      maximum: 6
+    - item: 5953  # Antidote(p++) (wiki: 2 noted)
+      minimum: 1
+      maximum: 2
+
+    - item: 686   # Rusty sword
+      minimum: 1
+      maximum: 1
+
+    - item: 4091  # Mystic robe top
+      minimum: 1
+      maximum: 1
+    - item: 4093  # Mystic robe bottom
+      minimum: 1
+      maximum: 1
+    - item: 2363  # Runite bar (wiki: 2)
+      minimum: 1
+      maximum: 2
+    - item: 311   # Harpoon
+      minimum: 1
+      maximum: 1
+    - item: 1925  # Bucket
+      minimum: 1
+      maximum: 1
+    - item: 989   # Crystal key
+      minimum: 1
+      maximum: 1
+    - item: 1645  # Dragonstone ring
+      minimum: 1
+      maximum: 1
+    - item: 5304  # Torstol seed (wiki: 2)
+      minimum: 1
+      maximum: 2
+    - item: 5316  # Magic seed
+      minimum: 1
+      maximum: 1
+
+super_rare:
+  accessibility: 49
+  items:
+    - item: 23083 # Brimstone key
+      minimum: 1
+      maximum: 1
+
+# COLLECTION LOG ITEMS ONLY BELOW
+rare:
+  accessibility: 450
+  items:
+    - item: 12004 # Kraken tentacle
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 11907 # Trident of the seas
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  accessibility: 1000
+  items:
+    - item: 12007 # Jar of dirt
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  accessibility: 3000
+  items:
+    - item: 12655 # Pet kraken
+      collection_log: true
+      minimum: 1
+      maximum: 1

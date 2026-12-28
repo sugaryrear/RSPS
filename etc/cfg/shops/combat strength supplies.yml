@@ -1,0 +1,36 @@
+---
+id: 72
+name: "Combat Supplies"
+items:
+  - name: "Bronze battleaxe"
+    amount: 4
+  - name: "Iron battleaxe"
+    amount: 3
+  - name: "Steel battleaxe"
+    amount: 2
+  - name: "Black battleaxe"
+    amount: 1
+  - name: "Mithril battleaxe"
+    amount: 1
+  - name: "adamant battleaxe"
+    amount: 1
+  - name: "Bronze mace"
+    amount: 5
+  - name: "Iron mace"
+    amount: 4
+  - name: "steel mace"
+    amount: 4
+  - name: "mithril mace"
+    amount: 3
+  - name: "adamant mace"
+    amount: 2
+  - name: "Bronze scimitar"
+    amount: 10
+  - name: "Iron scimitar"
+    amount: 10
+  - name: "Steel scimitar"
+    amount: 8
+  - name: "Mithril scimitar"
+    amount: 6
+  - name: "Dragon scimitar"
+    amount: 4

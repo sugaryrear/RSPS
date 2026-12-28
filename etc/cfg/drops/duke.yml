@@ -1,0 +1,159 @@
+npc_id: 12191
+
+constant:
+  accessibility: 0
+  items:
+    - item: 28336 # Ancient blood ornament kit
+      minimum: 1
+      maximum: 1
+      collection_log: true
+common:
+  accessibility: 6
+  items:
+    - item: 2302 # Pineapple pizza
+      minimum: 3
+      maximum: 4
+    - item: 139 # Prayer potion(3)
+      minimum: 1
+      maximum: 1
+    - item: 12700 # Super combat potion(2)
+      minimum: 1
+      maximum: 1
+
+uncommon:
+  accessibility: 12
+  items:
+    - item: 454 # Coal noted
+      minimum: 216
+      maximum: 325
+    - item: 450 # Adamantite ore noted
+      minimum: 75
+      maximum: 112
+    - item: 44 # Rune arrowtips
+      minimum: 60
+      maximum: 90
+    - item: 23648 # Dragon javelin
+      minimum: 60
+      maximum: 90
+    - item: 562 # Chaos rune
+      minimum: 100
+      maximum: 150
+    - item: 4695 # Mist rune
+      minimum: 100
+      maximum: 150
+
+very_uncommon:
+  accessibility: 20
+  items:
+    - item: 1620 # Uncut ruby noted
+      minimum: 41
+      maximum: 62
+    - item: 1618 # Uncut diamond noted
+      minimum: 41
+      maximum: 62
+
+kinda_rare:
+  accessibility: 50
+  items:
+    - item: 452 # Runite ore noted
+      minimum: 30
+      maximum: 45
+    - item: 11237 # Dragon arrowtips
+      minimum: 166
+      maximum: 250
+    - item: 566 # Soul rune
+      minimum: 666
+      maximum: 1000
+
+super_rare:
+  accessibility: 100
+  items:
+    - item: 1104 # Bronze chainbody noted
+      minimum: 11
+      maximum: 17
+    - item: 1110 # Mithril chainbody noted
+      minimum: 5
+      maximum: 7
+    - item: 1112 # Adamant chainbody noted
+      minimum: 6
+      maximum: 10
+    - item: 4087 # Dragon platelegs
+      minimum: 5
+      maximum: 7
+    - item: 7937 # Pure essence noted
+      minimum: 200
+      maximum: 300
+    - item: 441 # Iron ore noted
+      minimum: 63
+      maximum: 95
+    - item: 448 # Mithril ore noted
+      minimum: 33
+      maximum: 50
+    - item: 1608 # Sapphire noted
+      minimum: 28
+      maximum: 42
+    - item: 6896 # Emerald noted
+      minimum: 28
+      maximum: 42
+    - item: 1604 # Ruby noted
+      minimum: 28
+      maximum: 42
+    - item: 2350 # Bronze bar noted
+      minimum: 63
+      maximum: 95
+    - item: 396 # Raw sea turtle noted
+      minimum: 200
+      maximum: 300
+    - item: 556 # Air rune
+      minimum: 200
+      maximum: 300
+
+rare:
+  accessibility: 49
+  items:
+    - item: 28334 # Awakener's orb
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - item: 28333 # Frozen tablet
+      minimum: 1
+      maximum: 1
+      collection_log: true
+very_rare:
+  accessibility: 720
+  items:
+    - item: 28276 # Chromium ingot
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - item: 28270 # Ice quartz
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - item: 28321 # Eye of the duke
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - item: 26241 # Virtus mask
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - item: 26243 # Virtus robe top
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - item: 26245 # Virtus robe bottom
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - item: 28281 # Magus vestige
+      minimum: 1
+      maximum: 1
+      collection_log: true
+extremely_rare:
+  accessibility: 2500
+  items:
+    - item: 28250 # Baron
+      minimum: 1
+      maximum: 1
+      collection_log: true

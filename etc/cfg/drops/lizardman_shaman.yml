@@ -1,0 +1,94 @@
+---
+npc_id: 8565
+constant:
+  accessibility: 0
+  items:
+    - name: "big bones"
+      minimum: 1
+      maximum: 1
+common:
+  accessibility: 12
+  items:
+    - name: "xerician fabric"
+      minimum: 2
+      maximum: 2
+uncommon:
+  accessibility: 20
+  items:
+    - name: "air rune"
+      minimum: 60
+      maximum: 80
+    - name: "chaos rune"
+      minimum: 40
+      maximum: 60
+    - name: "death rune"
+      minimum: 20
+      maximum: 30
+    - name: "fire rune"
+      minimum: 60
+      maximum: 80
+very_uncommon:
+  accessibility: 28
+  items:
+    - name: "coal"
+      minimum: 20
+      maximum: 25
+    - name: "iron ore"
+      minimum: 30
+      maximum: 35
+    - name: "rune med helm"
+      minimum: 1
+      maximum: 1
+    - name: "earth battlestaff"
+      minimum: 1
+      maximum: 1
+    - name: "mystic earth staff"
+      minimum: 1
+      maximum: 1
+    - name: "rune warhammer"
+      minimum: 1
+      maximum: 1
+not_that_rare:
+  accessibility: 46
+  items:
+    - name: "rune chainbody"
+      minimum: 1
+      maximum: 1
+    - name: "red dhide vamb"
+      minimum: 1
+      maximum: 1
+rare:
+  accessibility: 62
+  items:
+    - name: "runite ore"
+      minimum: 3
+      maximum: 5
+kinda_rare:
+  accessibility: 200
+  items:
+    - name: "clue scroll"
+      minimum: 1
+      maximum: 1
+    - name: "xerics talisman inert"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+super_rare:
+  accessibility: 400
+  items:
+    - name: "long bone"
+      minimum: 1
+      maximum: 1
+very_rare:
+  accessibility: 1200
+  items:
+    - name: "clue scroll"
+      minimum: 1
+      maximum: 1
+extremely_rare:
+  accessibility: 3000
+  items:
+    - name: "dragon warhammer"
+      minimum: 1
+      maximum: 1
+      collection_log: true

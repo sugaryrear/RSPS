@@ -1,0 +1,30 @@
+[
+
+  {
+    "name": "Cave Slime",
+    "id": 480,
+    "x": 3246,
+    "y": 9573,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Cave Slime",
+    "id": 480,
+    "x": 3250,
+    "y": 9573,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Cave Slime",
+    "id": 480,
+    "x": 3246,
+    "y": 9568,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

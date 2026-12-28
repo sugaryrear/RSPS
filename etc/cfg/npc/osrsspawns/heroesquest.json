@@ -1,0 +1,11 @@
+[
+  {"name":"Seth","id":4918,"x":2778,"y":3186,"z":0,"direction":"S","walkRange":0},
+  {"name":"Grip","id":4919,"x":2774,"y":3192,"z":0,"direction":"S","walkRange":0},
+  {"name":"Garv","id":4915,"x":2776,"y":3186,"z":0,"direction":"S","walkRange":0},
+  {"name":"Charlie the cook","id":4921,"x":2790,"y":3191,"z":0,"direction":"S","walkRange":0},
+  {"name":"Alfonse the waiter","id":4920,"x":2781,"y":3186,"z":0,"direction":"S","walkRange":0},
+  {"name":"Trobert","id":4917,"x":2809,"y":3169,"z":0,"direction":"S","walkRange":0},
+  {"name":"Grubor","id":4916,"x":2812,"y":3171,"z":0,"direction":"S","walkRange":0},
+  {"name":"Ice Queen","id":4922,"x":2866,"y":9956,"z":0,"direction":"S","walkRange":0},
+  {"name":"Lava eel fishing spot","id":4928,"x":2887,"y":9800,"z":0,"direction":"S","walkRange":0}
+]

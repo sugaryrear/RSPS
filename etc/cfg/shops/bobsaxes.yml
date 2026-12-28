@@ -1,0 +1,18 @@
+---
+id: 134
+name: "Bob's Brilliant Axes"
+items:
+  - name: "Bronze pickaxe"
+    amount: 5
+  - name: "Bronze axe"
+    amount: 10
+  - name: "Iron axe"
+    amount: 5
+  - name: "Steel axe"
+    amount: 3
+  - name: "Iron battleaxe"
+    amount: 5
+  - name: "Steel battleaxe"
+    amount: 2
+  - name: "Mithril battleaxe"
+    amount: 1

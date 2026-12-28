@@ -1,0 +1,19 @@
+id: 161
+name: "Void Knight Magic Store"
+items:
+  - id: 554 # Fire rune
+    amount: 1000
+  - id: 555 # Water rune
+    amount: 1000
+  - id: 556 # Air rune
+    amount: 1000
+  - id: 557 # Earth rune
+    amount: 1000
+  - id: 558 # Mind rune
+    amount: 1000
+  - id: 559 # Body rune
+    amount: 1000
+  - id: 562 # Chaos rune
+    amount: 300
+  - id: 560 # Death rune
+    amount: 300

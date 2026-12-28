@@ -1,0 +1,13 @@
+id: 83
+name: "Grocery"
+items:
+  - id: 1965 # Cabbage
+    amount: 10
+  - id: 1942 # Potato
+    amount: 10
+  - id: 1957 # Onion
+    amount: 10
+  - id: 1982 # Tomato
+    amount: 10
+  - id: 1550 # Garlic
+    amount: 2

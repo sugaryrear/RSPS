@@ -1,0 +1,172 @@
+---
+npc_id: 12223
+
+common:
+  # Average denominator: (5.3 + 5.3 + 5.3) / 3 = 5.3 -> 5
+  accessibility: 0
+  items:
+    - item: 7060 # Tuna potato
+      minimum: 3
+      maximum: 4
+    - item: 139 # Prayer potion(3)
+      minimum: 1
+      maximum: 1
+    - item: 12699 # Super combat potion(2)
+      minimum: 1
+      maximum: 1
+
+uncommon:
+  # Average denominator: six 1/12.5 drops -> 12.5 -> 13
+  accessibility: 13
+  items:
+    - item: 454 # Coal noted
+      minimum: 130
+      maximum: 195
+    - item: 450 # Adamantite ore noted
+      minimum: 45
+      maximum: 67
+    - item: 19580 # Rune javelin tips
+      minimum: 36
+      maximum: 54
+    - item: 19582 # Dragon javelin tips
+      minimum: 36
+      maximum: 54
+    - item: 4699 # Lava rune
+      minimum: 200
+      maximum: 300
+    - item: 565 # Blood rune
+      minimum: 200
+      maximum: 300
+
+very_uncommon:
+  # Average denominator: (20 + 20) / 2 = 20
+  accessibility: 20
+  items:
+    - item: 1620 # Uncut ruby noted
+      minimum: 25
+      maximum: 37
+    - item: 1618 # Uncut diamond noted
+      minimum: 25
+      maximum: 37
+
+kinda_rare:
+  # Average denominator: four 1/50 drops -> 50
+  accessibility: 50
+  items:
+    - item: 452 # Runite ore noted
+      minimum: 18
+      maximum: 27
+    - item: 11232 # Dragon dart tip
+      minimum: 100
+      maximum: 150
+    - item: 566 # Soul rune
+      minimum: 400
+      maximum: 600
+    - item: 23083 # Brimstone key
+      minimum: 1
+      maximum: 1
+
+super_rare:
+  # Average denominator: (14 * 100 + 4 * 160) / 18 = 113.33 -> 113
+  # Clues stay out of rare/very_rare/extremely_rare so they do not enter the Vardorvis collection log.
+  accessibility: 113
+  items:
+    - item: 7937 # Pure essence noted
+      minimum: 120
+      maximum: 180
+    - item: 441 # Iron ore noted
+      minimum: 38
+      maximum: 57
+    - item: 443 # Silver ore noted
+      minimum: 38
+      maximum: 57
+    - item: 448 # Mithril ore noted
+      minimum: 38
+      maximum: 57
+    - item: 1608 # Sapphire noted
+      minimum: 17
+      maximum: 25
+    - item: 1606 # Emerald noted
+      minimum: 17
+      maximum: 25
+    - item: 1604 # Ruby noted
+      minimum: 17
+      maximum: 25
+    - item: 384 # Raw shark noted
+      minimum: 200
+      maximum: 300
+    - item: 825 # Bronze javelin
+      minimum: 42
+      maximum: 63
+    - item: 828 # Mithril javelin
+      minimum: 42
+      maximum: 63
+    - item: 829 # Adamant javelin
+      minimum: 42
+      maximum: 63
+    - item: 9245 # Onyx bolts (e)
+      minimum: 60
+      maximum: 90
+    - item: 558 # Mind rune
+      minimum: 120
+      maximum: 180
+    - item: 554 # Fire rune
+      minimum: 120
+      maximum: 180
+
+# COLLECTION LOG ITEMS ONLY BELOW
+# Collection log only auto-counts non-constant drops in rare, very_rare, and extremely_rare.
+rare:
+  # Average denominator: (25.5 + 80.6 + 204 + 362.7) / 4 = 168.2 -> 168
+  accessibility: 168
+  items:
+    - item: 28330 # Strangled tablet
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 28334 # Awakener's orb
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 28268 # Blood quartz
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 28276 # Chromium ingot
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  # Average denominator: (1088 + 1088) / 2 = 1088
+  accessibility: 1088
+  items:
+    - item: 28285 # Ultor vestige
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 28319 # Executioner's axe head
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  # Average denominator: (3264 + 3264 + 3264 + 3000) / 4 = 3198
+  accessibility: 3198
+  items:
+    - item: 26241 # Virtus mask
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 26243 # Virtus robe top
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 26245 # Virtus robe bottom
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 28248 # Butch
+      collection_log: true
+      minimum: 1
+      maximum: 1

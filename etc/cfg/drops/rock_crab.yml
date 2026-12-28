@@ -1,0 +1,79 @@
+---
+npc_id:
+  - 100
+  - 5935
+constant:
+  accessibility: 0
+  items: []
+
+common:
+  accessibility: 1
+  items:
+    - name: "coins"
+      minimum: 4
+      maximum: 4
+    - name: "oyster"
+      minimum: 2
+      maximum: 2
+
+uncommon:
+  accessibility: 5
+  items:
+    - name: "oyster"
+      minimum: 1
+      maximum: 1
+    - name: "bronze pickaxe"
+      minimum: 1
+      maximum: 1
+    - name: "coins"
+      minimum: 8
+      maximum: 8
+    - name: "iron pickaxe"
+      minimum: 1
+      maximum: 1
+    - name: "seaweed"
+      minimum: 1
+      maximum: 2
+    - name: "tin ore"
+      minimum: 3
+      maximum: 3
+
+very_uncommon:
+  accessibility: 25
+  items:
+    - name: "empty oyster"
+      minimum: 1
+      maximum: 1
+    - name: "seaweed"
+      minimum: 5
+      maximum: 5
+    - name: "edible seaweed"
+      minimum: 2
+      maximum: 2
+    - name: "iron ore"
+      minimum: 1
+      maximum: 1
+    - name: "coal"
+      minimum: 2
+      maximum: 2
+    - name: "copper ore"
+      minimum: 3
+      maximum: 3
+    - name: "fishing bait"
+      minimum: 10
+      maximum: 10
+    - name: "opal bolt tips"
+      minimum: 5
+      maximum: 5
+    - name: "empty oyster"
+      minimum: 3
+      maximum: 3
+    - name: "oyster pearl"
+      minimum: 1
+      maximum: 1
+    - name: "spinach roll"
+      minimum: 1
+      maximum: 1
+    - name: "casket"
+      minimum: 1
+      maximum: 1

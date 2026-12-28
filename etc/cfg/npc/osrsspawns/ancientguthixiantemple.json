@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4136,
+    "y": 4372,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4117,
+    "y": 4385,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4135,
+    "y": 4399,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4148,
+    "y": 4381,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13600,
+    "x": 4123,
+    "y": 4381,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4146,
+    "y": 4366,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13600,
+    "x": 4131,
+    "y": 4363,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13600,
+    "x": 4140,
+    "y": 4392,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4149,
+    "y": 4430,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4134,
+    "y": 4466,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4147,
+    "y": 4452,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4112,
+    "y": 4466,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4104,
+    "y": 4467,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4139,
+    "y": 4450,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13600,
+    "x": 4151,
+    "y": 4425,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4141,
+    "y": 4464,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4088,
+    "y": 4379,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4038,
+    "y": 4379,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4039,
+    "y": 4391,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13600,
+    "x": 4083,
+    "y": 4373,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4088,
+    "y": 4367,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13600,
+    "x": 4041,
+    "y": 4385,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4040,
+    "y": 4419,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13599,
+    "x": 4038,
+    "y": 4449,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13600,
+    "x": 4071,
+    "y": 4426,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Tormented Demon",
+    "id": 13600,
+    "x": 4079,
+    "y": 4430,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

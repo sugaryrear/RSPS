@@ -1,0 +1,153 @@
+npc_id: 8060
+
+constant:
+  accessibility: 0
+  items:
+    - item: 22124 # Superior dragon bones
+      minimum: 2
+      maximum: 2
+    - item: 1751 # Blue dragonhide
+      minimum: 2
+      maximum: 2
+
+common:
+  accessibility: 10
+  items:
+    - item: 27897 # Scaly blue dragonhide
+      minimum: 1
+      maximum: 1
+
+uncommon:
+  accessibility: 20
+  items:
+    - item: 1752 # Blue dragonhide noted
+      minimum: 25
+      maximum: 30
+    - item: 1754 # Green dragonhide noted
+      minimum: 25
+      maximum: 30
+    - item: 1750 # Red dragonhide noted
+      minimum: 20
+      maximum: 25
+    - item: 1748 # Black dragonhide noted
+      minimum: 15
+      maximum: 25
+    - item: 21930 # Dragon bolts (unf)
+      minimum: 50
+      maximum: 100
+    - item: 450 # Adamantite ore noted
+      minimum: 10
+      maximum: 30
+
+very_uncommon:
+  accessibility: 25
+  items:
+    - item: 562 # Chaos rune
+      minimum: 250
+      maximum: 350
+    - item: 560 # Death rune
+      minimum: 200
+      maximum: 300
+    - item: 11232 # Dragon dart tip
+      minimum: 10
+      maximum: 50
+
+kinda_rare:
+  accessibility: 35
+  items:
+    - item: 1303 # Rune longsword
+      minimum: 2
+      maximum: 3
+    - item: 1201 # Rune kiteshield
+      minimum: 2
+      maximum: 3
+    - item: 1392 # Battlestaff noted
+      minimum: 5
+      maximum: 15
+    - item: 9193 # Dragon bolt tips
+      minimum: 11
+      maximum: 25
+    - item: 9194 # Onyx bolt tips
+      minimum: 5
+      maximum: 10
+    - item: 995 # Coins
+      minimum: 20000
+      maximum: 80000
+    - item: 1988 # Grapes noted
+      minimum: 250
+      maximum: 300
+    - item: 1514 # Magic logs noted
+      minimum: 50
+      maximum: 50
+    - item: 537 # Dragon bones noted
+      minimum: 15
+      maximum: 20
+    - item: 1602 # Diamond noted
+      minimum: 10
+      maximum: 20
+super_rare:
+  accessibility: 60
+  items:
+    - item: 21880 # Wrath rune
+      minimum: 30
+      maximum: 60
+    - item: 824 # Rune dart tip
+      minimum: 75
+      maximum: 100
+    - item: 11237 # Dragon arrowtips
+      minimum: 25
+      maximum: 50
+    - item: 1616 # Dragonstone noted
+      minimum: 2
+      maximum: 3
+    - item: 22118 # Wrath talisman
+      minimum: 1
+      maximum: 1
+    - item: 1377 # Dragon battleaxe
+      minimum: 1
+      maximum: 1
+    - item: 1305 # Dragon longsword
+      minimum: 1
+      maximum: 1
+    - item: 4087 # Dragon platelegs
+      minimum: 1
+      maximum: 1
+    - item: 4585 # Dragon plateskirt
+      minimum: 1
+      maximum: 1
+    - item: 21907 # Vorkath's head
+      minimum: 1
+      maximum: 1
+
+# COLLECTION LOG ITEMS ONLY BELOW
+rare:
+  accessibility: 1000
+  items:
+    - item: 22111 # Dragonbone necklace
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  accessibility: 4000
+  items:
+    - item: 22106 # Jar Of Decay
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 11286 # Draconic visage
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 22006 # Skeletal Visage
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  accessibility: 3000
+  items:
+    - item: 21992 # Vorki
+      collection_log: true
+      minimum: 1
+      maximum: 1

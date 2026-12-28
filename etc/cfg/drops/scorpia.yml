@@ -1,0 +1,137 @@
+npc_id: 6615
+
+constant:
+  accessibility: 0
+  items:
+    - item: 532 # Big bones
+      minimum: 1
+      maximum: 1
+
+common:
+  accessibility: 18
+  items:
+    - item: 13459 # Ensouled scorpion head
+      minimum: 1
+      maximum: 1
+
+uncommon:
+  accessibility: 3
+  items:
+    - item: 1392 # Battlestaff noted
+      minimum: 5
+      maximum: 8
+    - item: 560 # Death rune
+      minimum: 100
+      maximum: 150
+    - item: 565 # Blood rune
+      minimum: 100
+      maximum: 150
+    - item: 562 # Chaos rune
+      minimum: 150
+      maximum: 200
+    - item: 1620 # Uncut ruby noted
+      minimum: 15
+      maximum: 20
+    - item: 995 # Coins
+      minimum: 25002
+      maximum: 34962
+
+very_uncommon:
+  accessibility: 4
+  items:
+    - item: 1319 # Rune 2h sword
+      minimum: 1
+      maximum: 1
+    - item: 1275 # Rune pickaxe
+      minimum: 1
+      maximum: 1
+    - item: 1201 # Rune kiteshield
+      minimum: 1
+      maximum: 1
+    - item: 214 # Grimy kwuarm noted
+      minimum: 10
+      maximum: 15
+    - item: 218 # Grimy dwarf weed noted
+      minimum: 10
+      maximum: 15
+    - item: 220 # Torstol noted (wiki: grimy torstol)
+      minimum: 10
+      maximum: 15
+    - item: 24592 # Blighted Anglerfish
+      minimum: 15
+      maximum: 25
+
+kinda_rare:
+  accessibility: 4
+  items:
+    - item: 1113 # Rune chainbody
+      minimum: 1
+      maximum: 1
+    - item: 1079 # Rune platelegs
+      minimum: 1
+      maximum: 1
+    - item: 1333 # Rune scimitar
+      minimum: 1
+      maximum: 1
+    - item: 1347 # Rune warhammer
+      minimum: 1
+      maximum: 1
+    - item: 1407 # Mystic earth staff
+      minimum: 1
+      maximum: 1
+    - item: 3052 # Grimy snapdragon noted
+      minimum: 4
+      maximum: 7
+
+super_rare:
+  accessibility: 16
+  items:
+    - item: 1618 # Uncut diamond noted
+      minimum: 10
+      maximum: 15
+    - item: 452 # Runite ore noted
+      minimum: 1
+      maximum: 3
+    - item: 19582 # Dragon javelin heads (wiki: dragon javelin tips)
+      minimum: 30
+      maximum: 50
+    - item: 9194 # Onyx bolt tips
+      minimum: 6
+      maximum: 10
+    - item: 4091 # Mystic robe top
+      minimum: 1
+      maximum: 1
+    - item: 4093 # Mystic robe bottom
+      minimum: 1
+      maximum: 1
+    - item: 4587 # Dragon scimitar
+      minimum: 1
+      maximum: 1
+
+rare:
+  accessibility: 128
+  items:
+    - item: 7158 # Dragon 2h sword
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  accessibility: 256
+  items:
+    - item: 11930 # Odium shard 3
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 11933 # Malediction shard 3
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  accessibility: 2016
+  items:
+    - item: 13181 # Scorpia's offspring
+      collection_log: true
+      minimum: 1
+      maximum: 1

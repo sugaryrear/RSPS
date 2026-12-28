@@ -1,0 +1,132 @@
+---
+npc_id:
+  - 11278
+  - 11279
+  - 11280
+  - 11281
+  - 11282
+constant:
+  accessibility: 0
+  items:
+    - item: 532 # Big bones
+      minimum: 1
+      maximum: 1
+
+common:
+  accessibility: 2
+  items:
+    - item: 565 # Blood rune
+      minimum: 84
+      maximum: 876
+    - item: 560 # Death rune
+      minimum: 85
+      maximum: 986
+    - item: 566 # Soul rune
+      minimum: 86
+      maximum: 592
+    - item: 21930 # Dragon bolts (unf)
+      minimum: 12
+      maximum: 283
+    - item: 2 # Cannonball
+      minimum: 42
+      maximum: 2252
+    - item: 574 # Air orb noted
+      minimum: 6
+      maximum: 100
+    - item: 1620 # Uncut ruby noted
+      minimum: 3
+      maximum: 80
+    - item: 1618 # Uncut diamond noted
+      minimum: 3
+      maximum: 64
+    - item: 246 # Wine of zamorak noted
+      minimum: 4
+      maximum: 64
+    - item: 385 # Shark
+      minimum: 10
+      maximum: 10
+    - item: 2434 # Prayer potion(4)
+      minimum: 3
+      maximum: 3
+    - item: 6685 # Saradomin brew(4)
+      minimum: 1
+      maximum: 10
+    - item: 3024 # Super restore(4)
+      minimum: 1
+      maximum: 5
+    - item: 26231 # Nihil shard
+      minimum: 80
+      maximum: 95
+
+uncommon:
+  accessibility: 8
+  items:
+    - item: 556 # Air rune
+      minimum: 123
+      maximum: 10000
+    - item: 554 # Fire rune
+      minimum: 1
+      maximum: 10000
+    - item: 555 # Water rune
+      minimum: 193
+      maximum: 10000
+    - item: 9245 # Onyx bolts (e)
+      minimum: 11
+      maximum: 29
+    - item: 454 # Coal noted
+      minimum: 23
+      maximum: 2354
+    - item: 452 # Runite ore noted
+      minimum: 2
+      maximum: 30
+    - item: 995 # Coins
+      minimum: 8539
+      maximum: 26748
+
+very_uncommon:
+  accessibility: 82
+  items:
+    - item: 26390 # Blood essence
+      minimum: 1
+      maximum: 2
+
+kinda_rare:
+  accessibility: 209
+  items:
+    - item: 1289 # Rune sword
+      minimum: 1
+      maximum: 1
+
+# COLLECTION LOG ITEMS ONLY BELOW
+rare:
+  accessibility: 258
+  items:
+    - item: 26235 # Zaryte vambraces
+      minimum: 1
+      maximum: 1
+    - item: 26372 # Nihil horn
+      minimum: 1
+      maximum: 1
+    - item: 26376 # Torva full helm (damaged)
+      minimum: 1
+      maximum: 1
+    - item: 26378 # Torva platebody (damaged)
+      minimum: 1
+      maximum: 1
+    - item: 26380 # Torva platelegs (damaged)
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  accessibility: 516
+  items:
+    - item: 26370 # Ancient hilt
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  accessibility: 500
+  items:
+    - item: 26348 # Nexling
+      minimum: 1
+      maximum: 1

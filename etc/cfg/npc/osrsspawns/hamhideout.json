@@ -1,0 +1,49 @@
+[
+
+
+  {
+    "name": "H.A.M. Member",
+    "id": 2540,
+    "x": 3160,
+    "y": 9632,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "H.A.M. Member",
+    "id": 2541,
+    "x": 3168,
+    "y": 9636,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "H.A.M. Member",
+    "id": 2541,
+    "x": 3173,
+    "y": 9629,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "H.A.M. Member",
+    "id": 2541,
+    "x": 3173,
+    "y": 9628,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "H.A.M. Member",
+    "id": 2540,
+    "x": 3171,
+    "y": 9624,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

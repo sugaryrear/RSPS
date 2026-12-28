@@ -1,0 +1,128 @@
+---
+npc_id:
+  - 6611
+  - 6612
+constant:
+  accessibility: 0
+  items:
+    - item: 532 # Big bones
+      minimum: 1
+      maximum: 1
+
+common:
+  accessibility: 20
+  items:
+    - item: 1275 # Rune pickaxe
+      minimum: 1
+      maximum: 1
+    - item: 226 # Limpwurt root noted
+      minimum: 1
+      maximum: 25
+    - item: 1620 # Uncut ruby noted
+      minimum: 1
+      maximum: 20
+    - item: 1618 # Uncut diamond noted
+      minimum: 1
+      maximum: 10
+    - item: 11936 # Dark crab
+      minimum: 1
+      maximum: 8
+    - item: 3024 # Super restore(4)
+      minimum: 1
+      maximum: 3
+    - item: 995 # Coins
+      minimum: 15000
+      maximum: 20000
+    - item: 4851 # Ogre coffin key noted
+      minimum: 1
+      maximum: 10
+
+uncommon:
+  accessibility: 43
+  items:
+    - item: 4675 # Ancient staff
+      minimum: 1
+      maximum: 1
+    - item: 562 # Chaos rune
+      minimum: 1
+      maximum: 400
+    - item: 560 # Death rune
+      minimum: 1
+      maximum: 300
+    - item: 565 # Blood rune
+      minimum: 1
+      maximum: 200
+    - item: 1514 # Magic logs noted
+      minimum: 1
+      maximum: 100
+    - item: 445 # Gold ore noted
+      minimum: 1
+      maximum: 300
+    - item: 537 # Dragon bones noted
+      minimum: 1
+      maximum: 100
+    - item: 1631 # Uncut dragonstone
+      minimum: 1
+      maximum: 1
+    - item: 8779 # Oak plank noted
+      minimum: 1
+      maximum: 300
+    - item: 10926 # Sanfew serum(4) noted
+      minimum: 1
+      maximum: 10
+
+kinda_rare:
+  accessibility: 128
+  items:
+    - item: 2971 # Mort myre fungi noted
+      minimum: 1
+      maximum: 200
+    - item: 208 # Grimy ranarr noted
+      minimum: 1
+      maximum: 100
+    - item: 5289 # Palm tree seed
+      minimum: 1
+      maximum: 1
+    - item: 5315 # Yew seed
+      minimum: 1
+      maximum: 1
+    - item: 5316 # Magic seed
+      minimum: 1
+      maximum: 1
+    - item: 2 # Cannonball
+      minimum: 1
+      maximum: 250
+    - item: 11940 # Dark fishing bait
+      minimum: 1
+      maximum: 375
+
+# COLLECTION LOG ITEMS ONLY BELOW
+rare:
+  accessibility: 256
+  items:
+    - item: 11920 # Dragon pickaxe
+      minimum: 1
+      maximum: 1
+    - item: 7158 # Dragon 2h sword
+      minimum: 1
+      maximum: 1
+    - item: 27673 # Skull of Vet'ion
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  accessibility: 430
+  items:
+    - item: 12601 # Ring of the gods
+      minimum: 1
+      maximum: 1
+    - item: 27684 # Voidwaker blade
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  accessibility: 2000
+  items:
+    - item: 13179 # Vet'ion jr.
+      minimum: 1
+      maximum: 1

@@ -1,0 +1,39 @@
+id: 162
+name: "Trailblazer League Rewards"
+items:
+  - id: 25001
+    price: 15000
+  - id: 25004
+    price: 15000
+  - id: 25007
+    price: 15000
+  - id: 25010
+    price: 15000
+  - id: 25013
+    price: 1500
+  - id: 25016
+    price: 3000
+  - id: 25019
+    price: 3000
+  - id: 25022
+    price: 3000
+  - id: 25025
+    price: 3000
+  - id: 25028
+    price: 1000
+  - id: 25031
+    price: 1000
+  - id: 25034
+    price: 1000
+  - id: 25037
+    price: 1000
+  - id: 25087
+    price: 1000
+  - id: 25090
+    price: 1500
+  - id: 25093
+    price: 4000
+  - id: 25096
+    price: 5000
+  - id: 25099
+    price: 6000

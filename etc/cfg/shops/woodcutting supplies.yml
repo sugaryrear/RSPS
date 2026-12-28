@@ -1,0 +1,29 @@
+---
+id: 61
+name: "Woodcutting Supplies"
+items:
+  - name: "tinderbox"
+  - name: "bronze axe"
+  - name: "iron axe"
+  - name: "steel axe"
+  - name: "mithril axe"
+  - name: "adamant axe"
+    amount: 1000
+  - name: "rune axe"
+    amount: 0
+  - name: "dragon axe"
+    amount: 0
+  - name: "crystal axe"
+    amount: 0
+  - name: "logs"
+    amount: 0
+  - name: "oak logs"
+    amount: 0
+  - name: "willow logs"
+    amount: 0
+  - name: "maple logs"
+    amount: 0
+  - name: "yew logs"
+    amount: 0
+  - name: "magic logs"
+    amount: 0

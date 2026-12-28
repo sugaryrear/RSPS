@@ -1,0 +1,35 @@
+---
+id: 209
+name: "AFK Shop"
+items:
+  - id: 10933
+    price: 100
+  - id: 10939
+    price: 100
+  - id: 10940
+    price: 100
+  - id: 10941
+    price: 100
+  - id: 2528
+    price: 150
+  - id: 13241
+    price: 1000
+  - id: 13243
+    price: 1000
+  - id: 21031
+    price: 1000
+  - id: 30347
+    price: 2000
+  - id: 30345
+    price: 2000
+  - id: 30342
+    price: 2000
+  - id: 25066
+    price: 3000
+  - id: 25063
+    price: 3000
+  - id: 25059
+    price: 3000
+  - id: 11739
+    price: 200
+

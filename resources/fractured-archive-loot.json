@@ -1,0 +1,307 @@
+{
+  "loot": {
+    "$comment": "Wiki, Chest (The Fractured Archive) 15430150, with Jagex's own rates of 3 and 11 November 2026: three standard rolls when no unique, each roll 1/51 to give five times as much; tertiaries per chest. The standard table's weights (out of 330) are the Wiki's, from its Drop Rate Project; Jagex did not publish them. uniqueOneIn is the party's chance of one unique by its size (Wiki, The Fractured Archive 15434770), and the uniques' weights are out of 15. A folio does not drop while one is owned, and the one fragment roll gives an element the player does not have yet.",
+    "rolls": 3,
+    "bonusChance": 51,
+    "bonusFactor": 5,
+    "uniqueOneIn": {
+      "2": 17,
+      "3": 12.5,
+      "4": 10.5,
+      "5": 9.5,
+      "6": 8.5,
+      "7": 8,
+      "8": 7.5
+    },
+    "uniques": [
+      [
+        "rondache",
+        5
+      ],
+      [
+        "zoryas_tome_uncharged",
+        4
+      ],
+      [
+        "tfa_zeal_reward",
+        3
+      ],
+      [
+        "ascension_crossbows",
+        2
+      ],
+      [
+        "obligator_uncharged",
+        1
+      ]
+    ],
+    "standard": [
+      [
+        "battlestaff",
+        34,
+        38,
+        11
+      ],
+      [
+        "dragon_platelegs",
+        1,
+        1,
+        11
+      ],
+      [
+        "dragon_plateskirt",
+        1,
+        1,
+        11
+      ],
+      [
+        "rune_kiteshield",
+        5,
+        7,
+        11
+      ],
+      [
+        "naturerune",
+        301,
+        385,
+        11
+      ],
+      [
+        "astralrune",
+        301,
+        385,
+        11
+      ],
+      [
+        "bloodrune",
+        301,
+        385,
+        11
+      ],
+      [
+        "soulrune",
+        301,
+        380,
+        11
+      ],
+      [
+        "earthrune",
+        3009,
+        3719,
+        11
+      ],
+      [
+        "unidentified_harralander",
+        60,
+        66,
+        7
+      ],
+      [
+        "unidentified_ranarr",
+        18,
+        20,
+        7
+      ],
+      [
+        "unidentified_toadflax",
+        24,
+        28,
+        7
+      ],
+      [
+        "snapdragon_seed",
+        3,
+        4,
+        7
+      ],
+      [
+        "kwuarm_seed",
+        7,
+        8,
+        7
+      ],
+      [
+        "snape_grass_seed",
+        7,
+        8,
+        7
+      ],
+      [
+        "yew_seed",
+        4,
+        5,
+        7
+      ],
+      [
+        "sapphire",
+        24,
+        27,
+        11
+      ],
+      [
+        "emerald",
+        24,
+        26,
+        11
+      ],
+      [
+        "ruby",
+        23,
+        27,
+        11
+      ],
+      [
+        "diamond",
+        24,
+        26,
+        11
+      ],
+      [
+        "iron_ore",
+        851,
+        915,
+        6
+      ],
+      [
+        "adamantite_ore",
+        60,
+        72,
+        6
+      ],
+      [
+        "runite_ore",
+        25,
+        26,
+        6
+      ],
+      [
+        "ascension_shards",
+        91,
+        95,
+        55
+      ],
+      [
+        "xbows_bolt_tips_onyx",
+        50,
+        58,
+        11
+      ],
+      [
+        "earth_orb",
+        68,
+        75,
+        11
+      ],
+      [
+        "wine_of_zamorak",
+        32,
+        36,
+        7
+      ],
+      [
+        "desiccated_page",
+        30,
+        36,
+        6
+      ],
+      [
+        "cosmic_soul_catalyst",
+        180,
+        191,
+        6
+      ],
+      [
+        "blankrune_high",
+        1404,
+        1633,
+        6
+      ],
+      [
+        "mahogany_logs",
+        140,
+        152,
+        6
+      ],
+      [
+        "dragon_arrowheads",
+        350,
+        369,
+        6
+      ],
+      [
+        "raw_shark",
+        80,
+        92,
+        6
+      ]
+    ],
+    "clue": [
+      "CLUE_SCROLL_ELITE_",
+      10
+    ],
+    "folio": [
+      "ARCHIVISTS_FOLIO_INERT_",
+      15
+    ],
+    "fragments": {
+      "oneIn": 14,
+      "items": [
+        "tfa_mote_air",
+        "tfa_mote_water",
+        "tfa_mote_earth",
+        "tfa_mote_fire"
+      ]
+    },
+    "pet": [
+      "ocelluspet",
+      750
+    ]
+  },
+  "itemIds": {
+    "battlestaff": 1391,
+    "dragon_platelegs": 4087,
+    "dragon_plateskirt": 4585,
+    "rune_kiteshield": 1201,
+    "naturerune": 561,
+    "astralrune": 9075,
+    "bloodrune": 565,
+    "soulrune": 566,
+    "earthrune": 557,
+    "unidentified_harralander": 205,
+    "unidentified_ranarr": 0,
+    "unidentified_toadflax": 3049,
+    "snapdragon_seed": 5300,
+    "kwuarm_seed": 5299,
+    "snape_grass_seed": 22879,
+    "yew_seed": 5315,
+    "sapphire": 1607,
+    "emerald": 1605,
+    "ruby": 1603,
+    "diamond": 1601,
+    "iron_ore": 440,
+    "adamantite_ore": 449,
+    "runite_ore": 451,
+    "ascension_shards": 34669,
+    "xbows_bolt_tips_onyx": 9194,
+    "earth_orb": 575,
+    "wine_of_zamorak": 245,
+    "desiccated_page": 30640,
+    "cosmic_soul_catalyst": 0,
+    "blankrune_high": 0,
+    "mahogany_logs": 6332,
+    "dragon_arrowheads": 0,
+    "raw_shark": 383,
+    "rondache": 34719,
+    "zoryas_tome_uncharged": 34727,
+    "tfa_zeal_reward": 0,
+    "ascension_crossbows": 34681,
+    "obligator_uncharged": 34717,
+    "CLUE_SCROLL_ELITE_": 12073,
+    "ARCHIVISTS_FOLIO_INERT_": 34722,
+    "ocelluspet": 0,
+    "tfa_mote_air": 0,
+    "tfa_mote_water": 0,
+    "tfa_mote_earth": 0,
+    "tfa_mote_fire": 0
+  }
+}

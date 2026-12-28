@@ -1,0 +1,70 @@
+---
+npc_id: 14860
+constant:
+  accessibility: 0
+  items:
+    - name: "big bones"
+      minimum: 1
+      maximum: 1
+    - name: "gryphon feather"
+      minimum: 7
+      maximum: 10
+      collection_log: true
+common:
+  accessibility: 14
+  items:
+    - name: "raw swordfish"
+      minimum: 1
+      maximum: 1
+    - name: "gryphon feather"
+      minimum: 35
+      maximum: 50
+    - name: "rune claws"
+      minimum: 1
+      maximum: 1
+    - name: "sweetcorn"
+      minimum: 1
+      maximum: 1
+    - name: "watermelon"
+      minimum: 1
+      maximum: 1
+    - name: "rune scimitar"
+      minimum: 1
+      maximum: 1
+    - name: "adamant cannonball"
+      minimum: 35
+      maximum: 50
+    - name: "rune cannonball"
+      minimum: 20
+      maximum: 30
+uncommon:
+  accessibility: 41
+  items:
+    - name: "shark lure"
+      minimum: 3
+      maximum: 5
+    - name: "raw sea turtle"
+      minimum: 1
+      maximum: 1
+    - name: "basket"
+      minimum: 1
+      maximum: 1
+    - name: "belles folly tarnished"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+
+very_rare:
+  accessibility: 2000
+  items:
+    - name: "jar of feathers"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+extremely_rare:
+  accessibility: 3000
+  items:
+    - name: "gull"
+      minimum: 1
+      maximum: 1
+      collection_log: true

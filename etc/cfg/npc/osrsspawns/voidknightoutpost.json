@@ -1,0 +1,108 @@
+[
+  {
+    "name": "Void Knight",
+    "id": 1755,
+    "x": 2658,
+    "y": 2650,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },  {
+  "name": "Squire",
+  "id": 1767,
+  "x": 2659,
+  "y": 2654,
+  "z": 0,
+  "direction": "S",
+  "walkRange": 3
+},
+  {
+    "name": "Squire",
+    "id": 1765,
+    "x": 2665,
+    "y": 2660,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },  {
+  "name": "Squire",
+  "id": 1764,
+  "x": 2667,
+  "y": 2651,
+  "z": 0,
+  "direction": "N",
+  "walkRange": 0
+},
+  {
+    "name": "Dodgy Squire",
+    "id": 2060,
+    "x": 2666,
+    "y": 2657,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Squire",
+    "id": 1760,
+    "x": 2658,
+    "y": 2659,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Squire",
+    "id": 1766,
+    "x": 2650,
+    "y": 2659,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Squire",
+    "id": 1768,
+    "x": 2650,
+    "y": 2665,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Squire",
+    "id": 1769,
+    "x": 2659,
+    "y": 2676,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Squire (Novice)",
+    "id": 1771,
+    "x": 2657,
+    "y": 2637,
+    "z": 0,
+    "direction": "N",
+    "walkRange": 0
+  },
+  {
+    "name": "Squire",
+    "id": 1762,
+    "x": 2660,
+    "y": 2660,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Elite Void Knight",
+    "id": 5515,
+    "x": 2667,
+    "y": 2648,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

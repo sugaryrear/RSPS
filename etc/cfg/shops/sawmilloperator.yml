@@ -1,0 +1,20 @@
+---
+id: 188
+name: "Sawmill Operator"
+restockTicks: 100
+items:
+  - name: "saw"
+    amount: 1000
+    price: 13
+  - name: "bolt of cloth"
+    amount: 1000
+    price: 650
+  - name: "bronze nails"
+    amount: 1000
+    price: 2
+  - name: "iron nails"
+    amount: 1000
+    price: 5
+  - name: "steel nails"
+    amount: 1000
+    price: 3

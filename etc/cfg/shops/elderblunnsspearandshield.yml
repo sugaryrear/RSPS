@@ -1,0 +1,38 @@
+---
+id: 158
+name: "Elder Blunn's Spear and Shield shop"
+restockTicks: 100 # 1m (100t); some items unknown / 50t on wiki (shop-level only)
+items:
+  - name: "Bronze spear"
+    amount: 10
+    price: 26
+  - name: "Iron spear"
+    amount: 8
+    price: 91
+  - name: "Steel spear"
+    amount: 8
+    price: 325
+  - name: "Mithril spear"
+    amount: 6
+    price: 845
+  - name: "Adamant spear"
+    amount: 4
+    price: 2080
+  - name: "Bronze kiteshield"
+    amount: 5
+    price: 68
+  - name: "Iron kiteshield"
+    amount: 4
+    price: 238
+  - name: "Steel kiteshield"
+    amount: 4
+    price: 850
+  - name: "Mithril kiteshield"
+    amount: 3
+    price: 2210
+  - name: "Adamant kiteshield"
+    amount: 2
+    price: 5440
+  - name: "Tortugan shield"
+    amount: 10
+    price: 2500

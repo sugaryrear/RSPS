@@ -1,0 +1,94 @@
+npc_id: 415
+
+constant:
+  accessibility: 1
+  items:
+    - item: 1002 # Abyssal ashes
+      minimum: 1
+      maximum: 1
+
+common:
+  # Average denominator: (16 + 18.29 + 25.6 + 25 + 32 + 32 + 32) / 7 = 25.8 -> 26
+  accessibility: 26
+  items:
+    - item: 556 # Air rune
+      minimum: 50
+      maximum: 50
+    - item: 562 # Chaos rune
+      minimum: 10
+      maximum: 10
+    - item: 7937 # Pure essence (noted)
+      minimum: 60
+      maximum: 60
+    - item: 13480 # Ensouled abyssal head
+      minimum: 1
+      maximum: 1
+    - item: 565 # Blood rune
+      minimum: 7
+      maximum: 7
+    - item: 1297 # Black sword
+      minimum: 1
+      maximum: 1
+    - item: 1307 # Steel battleaxe
+      minimum: 1
+      maximum: 1
+
+uncommon:
+  # Average denominator: (42.67 + 64 + 64 + 64 + 64) / 5 = 59.7 -> 60
+  accessibility: 60
+  items:
+    - item: 1361 # Black axe
+      minimum: 1
+      maximum: 1
+    - item: 2361 # Adamantite bar
+      minimum: 1
+      maximum: 1
+    - item: 379 # Lobster
+      minimum: 1
+      maximum: 1
+    - item: 563 # Law rune
+      minimum: 3
+      maximum: 3
+    - item: 1195 # Mithril kiteshield
+      minimum: 1
+      maximum: 1
+
+very_uncommon:
+  # Average denominator: (128 + 128 + 128 + 128 + 128 + 128 + 128) / 7 = 128
+  accessibility: 128
+  items:
+    - item: 1113 # Rune chainbody
+      minimum: 1
+      maximum: 1
+    - item: 1147 # Rune med helm
+      minimum: 1
+      maximum: 1
+    - item: 1452 # Chaos talisman
+      minimum: 1
+      maximum: 1
+    - item: 1454 # Cosmic talisman
+      minimum: 1
+      maximum: 1
+    - item: 145 # Defence potion(3)
+      minimum: 1
+      maximum: 1
+
+    - item: 4151 # Abyssal whip
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  # Single item at 1/6000
+  accessibility: 6000
+  items:
+    - item: 4155 # Abyssal head
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  # Single item at 1/32000
+  accessibility: 32000
+  items:
+    - item: 13265 # Abyssal dagger
+      minimum: 1
+      maximum: 1

@@ -1,0 +1,48 @@
+[
+
+  {
+    "name": "Hamid",
+    "id": 3352,
+    "x": 3377,
+    "y": 3283,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Sabreen",
+    "id": 3342,
+    "x": 3369,
+    "y": 3277,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "A'abla",
+    "id": 3341,
+    "x": 3359,
+    "y": 3274,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Jaraah",
+    "id": 3344,
+    "x": 3356,
+    "y": 3277,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Surgeon General Tafani",
+    "id": 3343,
+    "x": 3372,
+    "y": 3274,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

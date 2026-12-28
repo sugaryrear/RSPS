@@ -1,0 +1,4521 @@
+[
+  //						case 13618://turael
+  //						case 13620://mazchna
+  //						case 403://vannaka
+  //						case 404://chaeldar
+  //						case 6797://nieve
+  //						case 13622://duradel
+  {
+    "id": 13618,
+    "levelRequired": 1,
+    "pointRewards": [
+      10
+    ],
+    "available": [
+      {
+        "names": [
+          "banshee",
+          "twisted banshee"
+        ],
+        "level": 15,
+        "experience": 23,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Slayer Tower (CKS)"
+        ]
+      },
+      {
+        "names": [
+          "bat",
+          "giant bat"
+        ],
+        "level": 1,
+        "experience": 6,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Silvarea, north of Digsite"
+        ]
+      },
+      {
+        "names": [
+          "chicken",
+          "duck",
+          "rooster",
+          "terrorbird",
+          "mounted terrorbird",
+          "undead chicken"
+        ],
+        "level": 1,
+        "experience": 1,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Lumbridge chicken farm"
+        ],"teleport": [
+        3239,3295,0
+      ]
+      },
+      {
+        "names": [
+          "bear cub",
+          "grizzly bear cub",
+          "bear",
+          "black bear",
+          "grizzly bear",
+          "callisto"
+        ],
+        "level": 1,
+        "experience": 15,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "South-west of Legends' Guild (BLR) (cannon)"
+        ]
+      },
+      {
+        "names": [
+          "cave bug"
+        ],
+        "level": 7,
+        "experience": 6,
+        "minimum": 10,
+        "maximum": 30,
+        "locations": [
+          "Dorgesh-Kaan South Dungeon (AJQ)"
+        ]
+      },
+      {
+        "names": [
+          "cave crawler"
+        ],
+        "level": 10,
+        "experience": 23,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Fremennik Slayer Dungeon (AJR)"
+        ]
+      },
+      {
+        "names": [
+          "cave slime"
+        ],
+        "level": 17,
+        "experience": 23,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Lumbridge Swamp Cave"
+        ],"teleport": [
+        3242,9573,0
+      ]
+      },
+      {
+        "names": [
+          "cow calf",
+          "cow"
+        ],
+        "level": 1,
+        "experience": 2,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "East of Lumbridge"
+        ]
+      },
+      {
+        "names": [
+          "crawling hand"
+        ],
+        "level": 5,
+        "experience": 7,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Slayer Tower (CKS)"
+        ]
+      },
+      {
+        "names": [
+          "jackal",
+          "guard dog",
+          "wild dog"
+        ],
+        "level": 1,
+        "experience": 21,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "East of Sophanem (Jaleustrophos)"
+        ]
+      },
+      {
+        "names": [
+          "dwarf",
+          "black guard",
+          "chaos dwarf"
+        ],
+        "level": 1,
+        "experience": 10,
+        "minimum": 10,
+        "maximum": 25,
+        "locations": [
+          "White Wolf Tunnel pub"
+        ]
+      },
+      {
+        "names": [
+          "ghost",
+          "tortured soul"
+        ],
+        "level": 1,
+        "experience": 19,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Catacombs of Kourend"
+        ],"teleport": [
+        1663,10021,0
+      ]
+      },
+      {
+        "names": [
+          "goblin",
+          "cave goblin guard"
+        ],
+        "level": 1,
+        "experience": 5,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "East of Lumbridge"
+        ]
+      },
+      {
+        "names": [
+          "icefiend"
+        ],
+        "level": 1,
+        "experience": 13,
+        "minimum": 15,
+        "maximum": 20,
+        "locations": [
+          "Ice Mountain"
+        ]
+      },
+      {
+        "names": [
+          "kalphite worker",
+          "kalphite soldier",
+          "kalphite guardian",
+          "kalphite queen"
+        ],
+        "level": 1,
+        "experience": 28,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Kalphite Cave"
+        ]
+      },
+      {
+        "names": [
+          "minotaur"
+        ],
+        "level": 1,
+        "experience": 12,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Stronghold of Security"
+        ],		"teleport": [1893,5238, 0]
+      },
+      {
+        "names": [
+          "monkey",
+          "monkey guard",
+          "monkey archer",
+          "zombie monkey"
+        ],
+        "level": 1,
+        "experience": 50,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Ardougne Zoo, Karamja north-west of glider, Kruk's Dungeon, north of Cairn Isle"
+        ]
+      },
+      {
+        "names": [
+          "rat",
+          "giant rat",
+          "dungeon rat",
+          "brine rat"
+        ],
+        "level": 1,
+        "experience": 1,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "All over the world"
+        ],"teleport": [
+        1787,3641,0
+      ]
+      },
+      {
+        "names": [
+          "scorpion",
+          "king scorpion",
+          "poison scorpion",
+          "pit scorpion",
+          "scorpia"
+        ],
+        "level": 1,
+        "experience": 14,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Al Kharid Mine, Dwarven Mine"
+        ]
+      },
+      {
+        "names": [
+          "skeleton",
+          "skeleton mage",
+          "vet'ion"
+        ],
+        "level": 1,
+        "experience": 22,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Digsite Dungeon, Catacombs of Kourend, Edgeville Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "spider",
+          "giant spider",
+          "shadow spider",
+          "crypt spider",
+          "venenatis"
+        ],
+        "level": 1,
+        "experience": 1,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Outside H.A.M. Hideout, Clock Tower dungeon (black square door)"
+        ]
+      },
+      {
+        "names": [
+          "white wolf",
+          "big wolf",
+          "dire wolf",
+          "jungle wolf",
+          "desert wolf",
+          "ice wolf"
+        ],
+        "level": 1,
+        "experience": 25,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "White Wolf Mountain, Stronghold of Security"
+        ]
+      },
+      {
+        "names": [
+          "zombie",
+          "armoured zombie",
+          "undead one",          "vorkath"
+        ],
+        "level": 1,
+        "experience": 13,
+        "minimum": 15,
+        "maximum": 30,
+        "locations": [
+          "Alice's Farm (west of the Ectofuntus)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13620,
+    "levelRequired": 20,
+    "pointRewards": [ 20 ],
+    "available": [
+      {
+        "names": [ "basilisk", "basilisk knight", "monstrous basilisk" ],
+        "level": 40,
+        "experience": 75,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Rellekka Slayer Dungeon" ],
+        "teleport": [2746, 10011, 0]
+      },
+      {
+        "names": [ "ice warrior" ],
+        "level": 1,
+        "experience": 55,
+        "minimum": 10,
+        "maximum": 50,
+        "locations": [ "Asgarnian Ice Dungeon" ],
+        "teleport": [3054, 9578, 0]
+      },
+      {
+        "names": [ "obor" ],
+        "level": 1,
+        "experience": 129,
+        "minimum": 10,
+        "maximum": 15,
+        "locations": [ "Edgeville dungeon" ],
+        "teleport": [3113,9836, 0]
+      },
+      {
+        "names": [ "ice giant" ],
+        "level": 1,
+        "experience": 60,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Asgarnian Ice Dungeon" ],
+        "teleport": [3054, 9578, 0]
+      },
+      {
+        "names": [ "baby blue dragon", "blue dragon", "brutal blue dragon", "vorkath" ],
+        "level": 1,
+        "experience": 50,
+        "minimum": 31,
+        "maximum": 60,
+        "locations": [ "Taverley Dungeon" ],
+        "teleport": [2908, 9802, 0]
+      },
+      {
+        "names": [ "bloodveld", "mutated bloodveld", "insatiable bloodveld" ],
+        "level": 50,
+        "experience": 120,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Slayer Tower, God Wars Dungeon" ],
+        "teleport": [3422, 3572, 1]
+      },
+      {
+        "names": [ "cyclops" ],
+        "level": 1,
+        "experience": 100,
+        "minimum": 15,
+        "maximum": 60,
+        "locations": [ "Warriors Guild" ],
+        "teleport": [2847, 3542, 0]
+      },
+      {
+        "names": [ "ankou" ],
+        "level": 1,
+        "experience": 60,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Catacombs" ],
+        "teleport": [1642, 9996, 0]
+      },
+      {
+        "names": [ "fire giant" ],
+        "level": 1,
+        "experience": 111,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Catacombs", "brimhaven dungeon", "stronghold slayer cave" ],
+        "teleport": [1632, 10062, 0]
+      },
+      {
+        "names": [ "infernal mage", "malevolent mage" ],
+        "level": 45,
+        "experience": 60,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Slayer Tower 2nd floor" ],
+        "teleport": [3435, 3570, 1]
+      },
+      {
+        "names": [ "jelly", "warped jelly", "vitreous jelly" ],
+        "level": 52,
+        "experience": 75,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Rellekka Slayer Dungeon", "Catacombs" ],
+        "teleport": [1687, 10000, 0]
+      },
+      {
+        "names": [ "lesser demon" ],
+        "level": 1,
+        "experience": 79,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Taverley Dungeon" ],
+        "teleport": [2932, 9808, 0]
+      },
+
+      {
+        "names": [ "pyrefiend", "flaming pyrelord" ],
+        "level": 30,
+        "experience": 45,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Fremennik Slayer Dungeon" ],
+        "teleport": [2761, 9997, 0]
+      },
+      {
+        "names": [ "cave horror" ],
+        "level": 58,
+        "experience": 45,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Fremennik Slayer Dungeon" ],
+        "teleport": [2761, 9997, 0]
+      },
+      {
+        "names": [ "dagannoth", "dagannoth rex", "dagannoth prime", "dagannoth supreme", "dagannoth mother" ],
+        "level": 1,
+        "experience": 90,
+        "minimum": 50,
+        "maximum": 100,
+        "locations": [ "dagannoth cave" ],
+        "teleport": [1908, 4364, 0]
+      },
+      {
+        "names": [ "turoth" ],
+        "level": 55,
+        "experience": 76,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Rellekka Slayer Dungeon" ],
+        "teleport": [2721, 10007, 0]
+      },
+      {
+        "names": [ "cave horror" ],
+        "level": 58,
+        "experience": 55,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Rellekka Slayer Dungeon" ],
+        "teleport": [2800, 10019, 0]
+      }
+    ]
+  },
+  {
+    "id": 403,
+    "levelRequired": 40,
+    "pointRewards": [
+      4
+    ],
+    "available": [
+      {
+        "names": [
+          "aberrant spectre",
+          "deviant spectre"
+        ],
+        "level": 60,
+        "experience": 96,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Slayer Tower, Stronghold Slayer Cave"
+        ]
+      },
+      {
+        "names": [ "obor" ],
+        "level": 1,
+        "experience": 129,
+        "minimum": 10,
+        "maximum": 15,
+        "locations": [ "Edgeville dungeon" ],
+        "teleport": [3113,9836, 0]
+      },
+      {
+        "names": [ "bryophyta" ],
+        "level": 1,
+        "experience": 129,
+        "minimum": 10,
+        "maximum": 15,
+        "locations": [ "Varrock sewers" ],
+        "teleport": [3237,9858, 0]
+      },
+      {
+        "names": [
+          "abyssal demon",
+          "abyssal sire"
+        ],
+        "level": 85,
+        "experience": 124,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Slayer Tower, Abyssal Area, Catacombs of Kourend"
+        ]
+      },
+      {
+        "names": [
+          "ankou"
+        ],
+        "level": 1,
+        "experience": 75,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Stronghold of Security, Forgotten Cemetery, Stronghold Slayer Cave, Catacombs of Kourend"
+        ]
+      },
+      {
+        "names": [
+          "banshee",
+          "twisted banshee"
+        ],
+        "level": 15,
+        "experience": 23,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Slayer Tower"
+        ]
+      },
+      {
+        "names": [
+          "basilisk"
+        ],
+        "level": 40,
+        "experience": 61,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Fremennik Slayer Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "blue dragon",          "vorkath",
+          "baby blue dragon"
+        ],
+        "level": 1,
+        "experience": 111,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [
+          "Taverley Dungeon, Ogre Enclave, Heroes' Guild"
+        ]
+      },
+      {
+        "names": [
+          "bloodveld",
+          "mutated bloodveld"
+        ],
+        "level": 50,
+        "experience": 76,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Slayer Tower, God Wars Dungeon, Stronghold Slayer Cave"
+        ]
+      },
+      {
+        "names": [
+          "brine rat"
+        ],
+        "level": 47,
+        "experience": 70,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Brine Rat Cavern"
+        ]
+      },
+      {
+        "names": [
+          "bronze dragon"
+        ],
+        "level": 1,
+        "experience": 131,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [
+          "Brimhaven Dungeon, Catacombs of Kourend"
+        ]
+      },
+      {
+        "names": [
+          "cave bug"
+        ],
+        "level": 7,
+        "experience": 6,
+        "minimum": 20,
+        "maximum": 40,
+        "locations": [
+          "Lumbridge Swamp Caves, Dorgesh-Kaan South Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "cave crawler"
+        ],
+        "level": 10,
+        "experience": 23,
+        "minimum": 40,
+        "maximum": 70,
+        "locations": [
+          "Fremennik Slayer Dungeon, Lumbridge Swamp Caves"
+        ]
+      },
+      {
+        "names": [
+          "cave slime"
+        ],
+        "level": 17,
+        "experience": 23,
+        "minimum": 20,
+        "maximum": 40,
+        "locations": [
+          "Lumbridge Swamp Caves, Dorgesh-Kaan South Dungeon"
+        ],"teleport": [
+        3242,9573,0
+      ]
+      },
+      {
+        "names": [
+          "cockatrice"
+        ],
+        "level": 25,
+        "experience": 37,
+        "minimum": 40,
+        "maximum": 70,
+        "locations": [
+          "Fremennik Slayer Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "crawling hand"
+        ],
+        "level": 5,
+        "experience": 7,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Slayer Tower"
+        ]
+      },
+      {
+        "names": [
+          "crocodile"
+        ],
+        "level": 1,
+        "experience": 63,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [
+          "Kharidian Desert"
+        ]
+      },
+      {
+        "names": [
+          "dagannoth",
+          "dagannoth fledgeling",
+          "dagannoth spawn",
+          "dagannoth prime",
+          "dagannoth rex",
+          "dagannoth supreme"
+        ],
+        "level": 1,
+        "experience": 74,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Waterbirth Island Dungeon, Lighthouse basement, Catacombs of Kourend"
+        ]
+      },
+
+      {
+        "names": [
+          "dust devil"
+        ],
+        "level": 65,
+        "experience": 93,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Smoke Dungeon, Catacombs of Kourend"
+        ]
+      },
+      {
+        "names": [
+          "earth warrior"
+        ],
+        "level": 1,
+        "experience": 51,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [
+          "Edgeville Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "elf warrior",
+          "iorwerth warrior",
+          "iorwerth archer",
+          "mourner"
+        ],
+        "level": 1,
+        "experience": 108,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Elf Camp, Lletya, Mourner Tunnels"
+        ]
+      },
+
+
+      {
+        "names": [
+          "fire giant"
+        ],
+        "level": 1,
+        "experience": 86,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Waterfall Dungeon, Brimhaven Dungeon, Smoke Dungeon, Deep Wilderness Dungeon, Stronghold Slayer Cave"
+        ],
+        "teleport": [2661,9483, 0]
+      },
+      {
+        "names": [
+          "gargoyle"
+        ],
+        "level": 75,
+        "experience": 111,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Slayer Tower"
+        ],"teleport": [3439,3542,2]
+      },
+      {
+        "names": [
+          "ghoul",
+          "ghoul champion"
+        ],
+        "level": 1,
+        "experience": 42,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "West of Canifis"
+        ]
+      },
+      {
+        "names": [
+          "green dragon",
+          "baby green dragon",
+          "brutal green dragon"
+        ],
+        "level": 1,
+        "experience": 79,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [
+          "Wilderness, Brimhaven Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "harpie bug swarm"
+        ],
+        "level": 33,
+        "experience": 46,
+        "minimum": 40,
+        "maximum": 70,
+        "locations": [
+          "North of Tai Bwo Wannai"
+        ]
+      },
+      {
+        "names": [
+          "hellhound",
+          "cerberus"
+        ],
+        "level": 1,
+        "experience": 122,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Taverley Dungeon, Witchaven Dungeon, God Wars Dungeon, Stronghold Slayer Cave, Catacombs of Kourend, Wilderness Resource Area"
+        ]
+      },
+      {
+        "names": [
+          "hill giant",
+          "cyclops"
+        ],
+        "level": 1,
+        "experience": 28,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Taverley Dungeon, Edgeville Dungeon, Catacombs of Kourend"
+        ]
+      },
+
+      {
+        "names": [
+          "ice giant"
+        ],
+        "level": 1,
+        "experience": 53,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Asgarnian Ice Dungeon, White Wolf Mountain"
+        ]
+      },
+      {
+        "names": [
+          "ice warrior"
+        ],
+        "level": 1,
+        "experience": 57,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Asgarnian Ice Dungeon, White Wolf Mountain"
+        ]
+      },
+      {
+        "names": [
+          "infernal mage"
+        ],
+        "level": 45,
+        "experience": 66,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Slayer Tower"
+        ]
+      },
+      {
+        "names": [
+          "jelly",
+          "warped jelly"
+        ],
+        "level": 52,
+        "experience": 78,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Fremennik Slayer Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "jungle horror"
+        ],
+        "level": 1,
+        "experience": 70,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Mos Le'Harmless"
+        ]
+      },
+      {
+        "names": [
+          "kalphite worker",
+          "kalphite soldier",
+          "kalphite guardian",
+          "kalphite queen"
+        ],
+        "level": 1,
+        "experience": 28,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Kalphite Lair, Kalphite Cave"
+        ]
+      },
+      {
+        "names": [
+          "killerwatt"
+        ],
+        "level": 37,
+        "experience": 55,
+        "minimum": 40,
+        "maximum": 70,
+        "locations": [
+          "Killerwatt plane"
+        ]
+      },
+      {
+        "names": [
+          "kurask"
+        ],
+        "level": 70,
+        "experience": 106,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Fremennik Slayer Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "lesser demon"
+        ],
+        "level": 1,
+        "experience": 82,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Wizards' Tower, Karamja Dungeon, Crandor, Melzar's Maze, Taverley Dungeon, Wilderness, Chasm of Fire"
+        ]
+      },
+
+
+      {
+        "names": [
+          "molanisk"
+        ],
+        "level": 39,
+        "experience": 51,
+        "minimum": 40,
+        "maximum": 70,
+        "locations": [
+          "Dorgesh-Kaan South Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "moss giant"
+        ],
+        "level": 1,
+        "experience": 42,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Moss Giant Island, Varrock Sewer, Brimhaven Dungeon, Catacombs of Kourend"
+        ]
+      },
+      {
+        "names": [
+          "nechryael"
+        ],
+        "level": 80,
+        "experience": 115,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Slayer Tower, Catacombs of Kourend"
+        ],"teleport": [
+        3445,3560,2
+      ]
+      },
+      {
+        "names": [
+          "ogre",
+          "ogre chieftain",
+          "enclave guard"
+        ],
+        "level": 1,
+        "experience": 53,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Gu'Tanoth, King Lathas's training ground, Feldip Hills"
+        ]
+      },
+
+      {
+        "names": [
+          "pyrefiend",
+          "pyrelord"
+        ],
+        "level": 30,
+        "experience": 43,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Fremennik Slayer Dungeon, Smoke Dungeon, God Wars Dungeon, Wilderness God Wars Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "rockslug"
+        ],
+        "level": 20,
+        "experience": 29,
+        "minimum": 40,
+        "maximum": 70,
+        "locations": [
+          "Fremennik Slayer Dungeon, Lumbridge Swamp Caves, Dorgesh-Kaan South Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "loar shade",
+          "phrin shade",
+          "riyl shade",
+          "asyn shade",
+          "fiyr shade"
+        ],
+        "level": 1,
+        "experience": 40,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Mort'ton, Shade Catacombs, Temple Trekking, Catacombs of Kourend"
+        ]
+      },
+
+      {
+        "names": [
+          "shadow warrior"
+        ],
+        "level": 1,
+        "experience": 48,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Legends' Guild basement"
+        ]
+      },
+      {
+        "names": [
+          "spiritual warrior",
+          "spiritual ranger",
+          "spiritual mage"
+        ],
+        "level": 63,
+        "experience": 115,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "God Wars Dungeon, Wilderness God Wars Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "terror dog"
+        ],
+        "level": 40,
+        "experience": 100,
+        "minimum": 40,
+        "maximum": 70,
+        "locations": [
+          "Tarn's Lair"
+        ]
+      },
+      {
+        "names": [
+          "mountain troll",
+          "ice troll grunt",
+          "ice troll runt",
+          "ice troll male",
+          "ice troll female",
+          "ice troll",
+          "river troll"
+        ],
+        "level": 1,
+        "experience": 69,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Death Plateau, Troll Country, Ice Path, Jatizso, Neitiznot"
+        ]
+      },
+      {
+        "names": [
+          "turoth"
+        ],
+        "level": 55,
+        "experience": 83,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Fremennik Slayer Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "feral vampyre",
+          "vampyre juvinate",
+          "vyrewatch",
+          "vyrewatch sentinel"
+        ],
+        "level": 1,
+        "experience": 25,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Haunted Woods, Abandoned Mine, Burgh de Rott, Meiyerditch"
+        ]
+      },
+      {
+        "names": [
+          "wall beast"
+        ],
+        "level": 35,
+        "experience": 49,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Lumbridge Swamp Caves"
+        ]
+      },
+      {
+        "names": [
+          "werewolf"
+        ],
+        "level": 1,
+        "experience": 88,
+        "minimum": 60,
+        "maximum": 120,
+        "locations": [
+          "Canifis, God Wars Dungeon, Wilderness God Wars Dungeon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 404,
+    "levelRequired": 70,
+    "pointRewards": [
+      10
+    ],
+    "available": [
+      {
+        "names": [
+          "aberrant spectre",
+          "deviant spectre"
+        ],
+        "level": 60,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Slayer Tower, Stronghold Slayer Cave"
+        ],
+        "experience": 96
+      },
+      {
+        "names": [
+          "abyssal demon",
+          "abyssal sire"
+        ],
+        "level": 85,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Abyssal Area, Slayer Tower, Catacombs of Kourend"
+        ],
+        "experience": 124
+      },
+      {
+        "names": [
+          "aviansie",
+          "kree'arra",
+          "flight kilisa",
+          "flockleader geerin",
+          "wingman skree"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "God Wars Dungeon, Wilderness God Wars Dungeon"
+        ],
+        "experience": 69
+      },
+      {
+        "names": [
+          "banshee",
+          "twisted banshee"
+        ],
+        "level": 15,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Slayer Tower, Catacombs of Kourend"
+        ],
+        "experience": 23
+      },
+      {
+        "names": [
+          "basilisk",
+          "basilisk knight"
+        ],
+        "level": 40,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Fremennik Slayer Dungeon, Jormungand's Prison"
+        ],
+        "experience": 61
+      },
+      {
+        "names": [
+          "black demon",
+          "demonic gorilla",
+          "tortured gorilla"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Brimhaven Dungeon, Edgeville Dungeon (Wilderness section), Taverley Dungeon, Catacombs of Kourend, Chasm of Fire, Crash Site Cavern"
+        ],
+        "experience": 172
+      },
+      {
+        "names": [
+          "bloodveld",
+          "mutated bloodveld"
+        ],
+        "level": 50,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Slayer Tower, Stronghold Slayer Cave, God Wars Dungeon, Meiyerditch Laboratories"
+        ],
+        "experience": 76
+      },
+      {
+        "names": [
+          "baby blue dragon",
+          "blue dragon",
+          "vorkath"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Taverley Dungeon, Ogre Enclave, Heroes' Guild, Ungael"
+        ],
+        "experience": 48
+      },
+      {
+        "names": [
+          "brine rat"
+        ],
+        "level": 47,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Brine Rat Cavern"
+        ],
+        "experience": 70
+      },
+      {
+        "names": [
+          "bronze dragon"
+        ],
+        "level": 1,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Brimhaven Dungeon, Catacombs of Kourend"
+        ],
+        "experience": 131
+      },
+      {
+        "names": [
+          "cave crawler"
+        ],
+        "level": 10,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Dorgesh-Kaan South Dungeon, Lumbridge Swamp Dungeon, Fremennik Slayer Dungeon"
+        ],
+        "experience": 23
+      },
+      {
+        "names": [
+          "cave horror"
+        ],
+        "level": 58,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Mos Le'Harmless Caves"
+        ],
+        "experience": 80
+      },
+      {
+        "names": [
+          "cave kraken",
+          "kraken"
+        ],
+        "level": 87,
+        "minimum": 30,
+        "maximum": 50,
+        "locations": [
+          "Kraken Cove"
+        ],
+        "experience": 127
+      },
+      {
+        "names": [
+          "cave slime"
+        ],
+        "level": 17,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Lumbridge Swamp Dungeon"
+        ],"teleport": [
+        3242,9573,0
+      ],
+        "experience": 23
+      },
+      {
+        "names": [
+          "cockatrice"
+        ],
+        "level": 25,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Fremennik Slayer Dungeon"
+        ],
+        "experience": 37
+      },
+      {
+        "names": [
+          "dagannoth",
+          "dagannoth spawn",
+          "dagannoth fledgeling",
+          "dagannoth prime",
+          "dagannoth rex",
+          "dagannoth supreme"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Lighthouse basement, Waterbirth Island Dungeon, Catacombs of Kourend"
+        ],
+        "experience": 74
+      },
+      {
+        "names": [
+          "dust devil"
+        ],
+        "level": 65,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Smoke Dungeon, Catacombs of Kourend"
+        ],
+        "experience": 93
+      },
+      {
+        "names": [
+          "elf warrior",
+          "mourner",
+          "iorwerth warrior",
+          "iorwerth archer",
+          "reanimated elf"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Lletya, Elf Camp, Mourner Tunnels"
+        ],
+        "experience": 108
+      },
+
+      {
+        "names": [
+          "fire giant"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Baxtorian Waterfall Dungeon, Brimhaven Dungeon, Smoke Dungeon, Deep Wilderness Dungeon, Stronghold Slayer Cave"
+        ],        "teleport": [2661,9483, 0],
+        "experience": 86
+      },
+      {
+        "names": [
+          "spitting wyvern",
+          "taloned wyvern",
+          "long-tailed wyvern",
+          "ancient wyvern"
+        ],
+        "level": 66,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Wyvern Cave, Ancient Cavern"
+        ],
+        "experience": 139
+      },
+      {
+        "names": [
+          "gargoyle",
+          "dusk",
+          "dawn"
+        ],
+        "level": 75,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Morytania Slayer Tower, Grotesque Guardians roof"
+        ],
+        "experience": 111
+      },
+      {
+        "names": [
+          "greater demon",
+          "k'ril tsutsaroth",
+          "tstanon karlak",
+          "skotizo"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Brimhaven Dungeon, Demonic Ruins, Lava Maze Dungeon, Entrana Dungeon, Ogre Enclave, Catacombs of Kourend, Chasm of Fire"
+        ],
+        "experience": 92
+      },
+      {
+        "names": [
+          "harpie bug swarm"
+        ],
+        "level": 33,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Karamja"
+        ],
+        "experience": 46
+      },
+      {
+        "names": [
+          "hellhound",
+          "cerberus",
+          "skeletal hellhound",
+          "greater skeletal hellhound"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Taverley Dungeon, Witchaven Dungeon, God Wars Dungeon, Stronghold Slayer Cave, Catacombs of Kourend, Wilderness Resource Area"
+        ],
+        "experience": 122
+      },
+      {
+        "names": [
+          "infernal mage"
+        ],
+        "level": 45,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Slayer Tower"
+        ],
+        "experience": 66
+      },
+      {
+        "names": [
+          "iron dragon"
+        ],
+        "level": 1,
+        "minimum": 25,
+        "maximum": 45,
+        "locations": [
+          "Brimhaven Dungeon, Catacombs of Kourend"
+        ],
+        "experience": 189
+      },
+      {
+        "names": [
+          "jelly",
+          "warped jelly"
+        ],
+        "level": 52,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Fremennik Slayer Dungeon, Catacombs of Kourend"
+        ],
+        "experience": 78
+      },
+      {
+        "names": [
+          "kalphite",
+          "kalphite worker",
+          "kalphite soldier",
+          "kalphite guardian",
+          "kalphite queen"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Kalphite Lair, Kalphite Cave"
+        ],
+        "experience": 28
+      },
+      {
+        "names": [
+          "kurask"
+        ],
+        "level": 70,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Fremennik Slayer Dungeon"
+        ],
+        "experience": 106
+      },
+      {
+        "names": [
+          "lesser demon",
+          "zakl'n gritch"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Crandor Island, Karamja Dungeon, Melzar's Maze, Taverley Dungeon, Wilderness, Wizards' Tower, Chasm of Fire"
+        ],
+        "experience": 39
+      },
+      {
+        "names": [
+          "lizardman",
+          "lizardman brute",
+          "lizardman shaman"
+        ],
+        "level": 1,
+        "minimum": 70,
+        "maximum": 90,
+        "locations": [
+          "Lizardman Canyon, Lizardman Settlement"
+        ],"teleport": [
+        1447,3698,0
+      ],
+        "experience": 53
+      },
+
+
+      {
+        "names": [
+          "molanisk"
+        ],
+        "level": 39,
+        "minimum": 39,
+        "maximum": 50,
+        "locations": [
+          "Dorgesh-Kaan South Dungeon"
+        ],
+        "experience": 51
+      },
+      {
+        "names": [
+          "mutated zygomite",
+          "ancient zygomite"
+        ],
+        "level": 57,
+        "minimum": 8,
+        "maximum": 15,
+        "locations": [
+          "Zanaris"
+        ],"teleport": [
+        2421,4370,0
+      ],
+        "experience": 109
+      },
+      {
+        "names": [
+          "nechryael",
+          "greater nechryael"
+        ],
+        "level": 80,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Slayer Tower, Catacombs of Kourend"
+        ],"teleport": [
+        3445,3560,2
+      ],
+        "experience": 115
+      },
+      {
+        "names": [
+          "pyrefiend"
+        ],
+        "level": 30,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Fremennik Slayer Dungeon"
+        ],
+        "experience": 43
+      },
+      {
+        "names": [
+          "rockslug"
+        ],
+        "level": 20,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Dorgesh-Kaan South Dungeon, Lumbridge Swamp Dungeon, Fremennik Slayer Dungeon"
+        ],
+        "experience": 29
+      },
+      {
+        "names": [
+          "shadow warrior"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Legends' Guild basement"
+        ],
+        "experience": 48
+      },
+      {
+        "names": [
+          "skeletal wyvern"
+        ],
+        "level": 72,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Asgarnian Ice Dungeon"
+        ],
+        "experience": 140
+      },
+      {
+        "names": [
+          "spiritual ranger",
+          "spiritual warrior",
+          "spiritual mage"
+        ],
+        "level": 63,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "God Wars Dungeon, Wilderness God Wars Dungeon"
+        ],
+        "experience": 115
+      },
+      {
+        "names": [
+          "steel dragon"
+        ],
+        "level": 1,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Brimhaven Dungeon, Catacombs of Kourend"
+        ],
+        "experience": 246
+      },
+      {
+        "names": [
+          "mountain troll",
+          "ice troll",
+          "troll general",
+          "troll"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Trollheim, Death Plateau, Jatizso, Neitiznot"
+        ],
+        "experience": 69
+      },
+      {
+        "names": [
+          "turoth"
+        ],
+        "level": 55,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Fremennik Slayer Dungeon"
+        ],
+        "experience": 83
+      },
+      {
+        "names": [
+          "tzhaar-ket",
+          "tzhaar-hur",
+          "tzhaar-xil",
+          "tzhaar-mej",
+          "tzhaar"
+        ],
+        "level": 1,
+        "minimum": 90,
+        "maximum": 150,
+        "locations": [
+          "Mor Ul Rek, TzHaar Fight Cave, Inferno"
+        ],
+        "experience": 74
+      },
+      {
+        "names": [
+          "wall beast"
+        ],
+        "level": 35,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Lumbridge Swamp Dungeon"
+        ],
+        "experience": 49
+      },
+      {
+        "names": [
+          "jungle horror"
+        ],
+        "level": 1,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Mos Le'Harmless"
+        ],
+        "experience": 70
+      }
+    ]
+  },
+  {
+    "id": 6797,
+    "levelRequired": 85,
+    "pointRewards": [
+      12
+    ],
+    "available": [
+      {
+        "names": [
+          "aberrant spectre",
+          "deviant spectre"
+        ],
+        "level": 60,
+        "experience": 96,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Slayer Tower, Catacombs of Kourend"
+        ]
+      },
+      {
+        "names": [
+          "gryphon",  "shellbane gryphon"
+        ],
+        "level": 51,
+        "experience": 400,
+        "minimum": 5,
+        "maximum": 10,
+        "locations": [
+          "shellbane gryphon cave"
+        ],
+        "teleport": [
+          3174,
+          2477,
+          0
+        ]
+      },
+      {
+        "names": [
+          "abyssal demon",
+          "abyssal sire",
+          "greater abyssal demon"
+        ],
+        "level": 85,
+        "experience": 124,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Slayer Tower, Catacombs of Kourend, Abyssal Nexus"
+        ]
+      },
+      {
+        "names": [
+          "ankou",
+          "dark ankou"
+        ],
+        "level": 1,
+        "experience": 75,
+        "minimum": 50,
+        "maximum": 90,
+        "locations": [
+          "Stronghold of Security, Catacombs of Kourend"
+        ]
+      },
+      {
+        "names": [
+          "araxyte",
+          "araxxor"
+        ],
+        "level": 92,
+        "experience": 96,
+        "minimum": 40,
+        "maximum": 60,
+        "locations": [
+          "Morytania spider cave"
+        ],
+        "teleport": [
+          3658,
+          3408,
+          0
+        ]
+      },
+      {
+        "names": [
+          "aviansie",
+          "kree'arra",
+          "flight kilisa",
+          "flockleader geerin",
+          "wingman skree",
+          "reanimated aviansie"
+        ],
+        "level": 1,
+        "experience": 69,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "God Wars Dungeon, Wilderness"
+        ]
+      },
+
+      {
+        "names": [
+          "basilisk",
+          "basilisk knight"
+        ],
+        "level": 40,
+        "experience": 61,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Fremennik Slayer Dungeon, Jormungand's Prison"
+        ]
+      },
+      {
+        "names": [
+          "black demon",
+          "demonic gorilla",
+          "balfrug kreeyath",
+          "porazdir",
+          "skotizo"
+        ],
+        "level": 1,
+        "experience": 172,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Taverley Dungeon, Catacombs of Kourend, Crash Site Cavern, God Wars Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "black dragon",
+          "baby black dragon",
+          "king black dragon",
+          "brutal black dragon"
+        ],
+        "level": 1,
+        "experience": 227,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Taverley Dungeon, Catacombs of Kourend, Wilderness, Karuulm Slayer Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "bloodveld",
+          "mutated bloodveld"
+        ],
+        "level": 50,
+        "experience": 76,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Slayer Tower, Catacombs of Kourend, Meiyerditch Laboratories"
+        ]
+      },
+      {
+        "names": [
+          "blue dragon",
+          "baby blue dragon",
+          "brutal blue dragon",
+          "vorkath"
+        ],
+        "level": 1,
+        "experience": 111,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Taverley Dungeon, Ogre Enclave, Catacombs of Kourend, Lithkren Vault"
+        ]
+      },
+      {
+        "names": [
+          "brine rat"
+        ],
+        "level": 47,
+        "experience": 70,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Brine Rat Cavern"
+        ]
+      },
+      {
+        "names": [
+          "cave horror"
+        ],
+        "level": 58,
+        "experience": 80,
+        "minimum": 120,
+        "maximum": 180,
+        "locations": [
+          "Mos Le'Harmless Cave"
+        ]
+      },
+      {
+        "names": [
+          "cave kraken",
+          "kraken"
+        ],
+        "level": 87,
+        "experience": 127,
+        "minimum": 100,
+        "maximum": 120,
+        "locations": [
+          "Kraken Cove"
+        ]
+      },
+      {
+        "names": [
+          "custodian stalker",
+          "juvenile custodian stalker",
+          "mature custodian stalker",
+          "elder custodian stalker"
+        ],
+        "level": 54,
+        "experience": 93,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Custodia"
+        ]
+      },
+      {
+        "names": [
+          "dagannoth",
+          "dagannoth spawn",
+          "dagannoth fledgeling",
+          "dagannoth rex",
+          "dagannoth prime",
+          "dagannoth supreme",
+          "dagannoth mother"
+        ],
+        "level": 1,
+        "experience": 74,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Lighthouse basement, Waterbirth Island"
+        ]
+      },
+      {
+        "names": [
+          "dark beast"
+        ],
+        "level": 90,
+        "experience": 182,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [
+          "Mourner Tunnels, Iorwerth Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "drake"
+        ],
+        "level": 84,
+        "experience": 192,
+        "minimum": 30,
+        "maximum": 95,
+        "locations": [
+          "Karuulm Slayer Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "dust devil"
+        ],
+        "level": 65,
+        "experience": 93,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Smoke Dungeon, Catacombs of Kourend"
+        ]
+      },
+      {
+        "names": [
+          "elf",
+          "elf warrior",
+          "mourner",
+          "iorwerth warrior",
+          "iorwerth archer",
+          "reanimated elf"
+        ],
+        "level": 1,
+        "experience": 108,
+        "minimum": 60,
+        "maximum": 90,
+        "locations": [
+          "Isafdar, Lletya, Prifddinas"
+        ]
+      },
+      {
+        "names": [
+          "fire giant",
+          "branda the fire queen"
+        ],
+        "level": 1,
+        "experience": 86,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Brimhaven Dungeon, Waterfall Dungeon, Catacombs of Kourend"
+        ],        "teleport": [2661,9483, 0]
+      },
+      {
+        "names": [
+          "fossil island wyvern",
+          "spitting wyvern",
+          "taloned wyvern",
+          "long-tailed wyvern",
+          "ancient wyvern"
+        ],
+        "level": 66,
+        "experience": 139,
+        "minimum": 5,
+        "maximum": 25,
+        "locations": [
+          "Wyvern Cave on Fossil Island"
+        ],"teleport": [
+        3632,10252,0
+      ]
+      },
+
+      {
+        "names": [
+          "gargoyle",
+          "grotesque guardian",
+          "dusk",
+          "dawn"
+        ],
+        "level": 75,
+        "experience": 111,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Slayer Tower rooftop, Slayer Tower"
+        ]
+      },
+      {
+        "names": [
+          "greater demon",
+          "k'ril tsutsaroth",
+          "tstanon karlak",
+          "skotizo",
+          "tormented demon"
+        ],
+        "level": 1,
+        "experience": 92,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Brimhaven Dungeon, Catacombs of Kourend, God Wars Dungeon"
+        ]
+      },
+
+      {
+        "names": [
+          "hellhound",
+          "cerberus",
+          "skeleton hellhound",
+          "greater skeleton hellhound"
+        ],
+        "level": 1,
+        "experience": 122,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Taverley Dungeon, Witchaven Dungeon, Cerberus Lair"
+        ]
+      },
+      {
+        "names": [
+          "kalphite",
+          "kalphite worker",
+          "kalphite soldier",
+          "kalphite guardian",
+          "kalphite queen"
+        ],
+        "level": 1,
+        "experience": 28,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Kalphite Cave"
+        ]
+      },
+      {
+        "names": [
+          "kurask"
+        ],
+        "level": 70,
+        "experience": 106,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Fremennik Slayer Dungeon, Iorwerth Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "lizardman",
+          "lizardman brute",
+          "lizardman shaman"
+        ],
+        "level": 1,
+        "experience": 53,
+        "minimum": 90,
+        "maximum": 120,
+        "locations": [
+          "Lizardman Canyon, Lizardman Settlement"
+        ],"teleport": [
+        1447,3698,0
+      ]
+      },
+      {
+        "names": [
+          "metal dragon",
+          "bronze dragon",
+          "iron dragon",
+          "steel dragon",
+          "mithril dragon",
+          "adamant dragon",
+          "rune dragon"
+        ],
+        "level": 1,
+        "experience": 131,
+        "minimum": 30,
+        "maximum": 40,
+        "locations": [
+          "Brimhaven Dungeon, Catacombs of Kourend, Lithkren Vault"
+        ]
+      },
+      {
+        "names": [
+          "mutated zygomite",
+          "ancient zygomite"
+        ],
+        "level": 57,
+        "experience": 109,
+        "minimum": 10,
+        "maximum": 25,
+        "locations": [
+          "Zanaris, Ancient Cavern"
+        ],"teleport": [
+        2421,4370,0
+      ]
+      },
+      {
+        "names": [
+          "nechryael",
+          "greater nechryael"
+        ],
+        "level": 80,
+        "experience": 115,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Slayer Tower, Catacombs of Kourend"
+        ],"teleport": [
+        3445,3560,2
+      ]
+      },
+      {
+        "names": [
+          "red dragon",
+          "baby red dragon",
+          "brutal red dragon"
+        ],
+        "level": 1,
+        "experience": 106,
+        "minimum": 30,
+        "maximum": 80,
+        "locations": [
+          "Brimhaven Dungeon, Catacombs of Kourend, Karuulm Slayer Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "scabarite",
+          "scarab",
+          "scarab swarm",
+          "locust rider",
+          "scarab mage"
+        ],
+        "level": 1,
+        "experience": 56,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [
+          "Sophanem Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "skeletal wyvern"
+        ],
+        "level": 72,
+        "experience": 140,
+        "minimum": 5,
+        "maximum": 15,
+        "locations": [
+          "Asgarnian Ice Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "smoke devil",
+          "thermonuclear smoke devil"
+        ],
+        "level": 93,
+        "experience": 160,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Smoke Devil Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "spiritual creature",
+          "spiritual ranger",
+          "spiritual warrior",
+          "spiritual mage"
+        ],
+        "level": 63,
+        "experience": 115,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "God Wars Dungeon"
+        ]
+      },
+
+      {
+        "names": [
+          "troll",
+          "mountain troll",
+          "ice troll",
+          "troll general"
+        ],
+        "level": 1,
+        "experience": 91,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Trollheim, Weiss, Troll Stronghold"
+        ]
+      },
+      {
+        "names": [
+          "turoth"
+        ],
+        "level": 55,
+        "experience": 83,
+        "minimum": 120,
+        "maximum": 185,
+        "locations": [
+          "Fremennik Slayer Dungeon, Iorwerth Dungeon"
+        ]
+      },
+      {
+        "names": [
+          "tzhaar",
+          "tzhaar-ket",
+          "tzhaar-xil",
+          "tzhaar-hur",
+          "tzhaar-mej",
+          "tztok-jad",
+          "tzkal-zuk"
+        ],
+        "level": 1,
+        "experience": 149,
+        "minimum": 110,
+        "maximum": 180,
+        "locations": [
+          "Mor Ul Rek, TzHaar Fight Cave, Inferno"
+        ]
+      },
+      {
+        "names": [
+          "vampyre",
+          "feral vampyre",
+          "vampyre juvinate",
+          "vyrewatch",
+          "vyrewatch sentinel"
+        ],
+        "level": 1,
+        "experience": 25,
+        "minimum": 110,
+        "maximum": 170,
+        "locations": [
+          "Morytania, Burgh de Rott, Meiyerditch"
+        ]
+      },
+
+      {
+        "names": [
+          "wyrm",
+          "lava strykewyrm",
+          "wyrmling"
+        ],
+        "level": 62,
+        "experience": 97,
+        "minimum": 80,
+        "maximum": 145,
+        "locations": [
+          "Karuulm Slayer Dungeon, Wilderness"
+        ]
+      },
+      {
+        "names": [
+          "sarachnis"
+        ],
+        "level": 1,
+        "experience": 400,
+        "minimum": 15,
+        "maximum": 45,
+        "locations": [
+          "Boss Teleport"
+        ],
+        "teleport": [
+          1842,
+          9928,
+          0
+        ]
+      },
+      {
+        "names": [
+          "vorkath"
+        ],
+        "level": 1,
+        "experience": 350,
+        "minimum": 15,
+        "maximum": 45,
+        "locations": [
+          "Boss Teleport"
+        ],
+        "teleport": [
+          2272,
+          4050,
+          0
+        ]
+      },
+      {
+        "names": [
+          "the nightmare"
+        ],
+        "level": 1,
+        "experience": 1000,
+        "minimum": 1,
+        "maximum": 5,
+        "locations": [
+          "nightmare teleport"
+        ],
+        "teleport": [
+          3808,
+          9747,
+          1
+        ]
+      },
+      {
+        "names": [
+          "kree'arra"
+        ],
+        "level": 1,
+        "experience": 357,
+        "minimum": 9,
+        "maximum": 20,
+        "locations": [
+          "godwars dungeon"
+        ],
+        "teleport": [
+          2839,
+          5293,
+          2
+        ]
+      },
+      {
+        "names": [
+          "corporeal beast"
+        ],
+        "level": 1,
+        "experience": 2000,
+        "minimum": 9,
+        "maximum": 20,
+        "locations": [
+          "corporeal beast"
+        ],
+        "teleport": [
+          2968,
+          4384,
+          2
+        ]
+      },
+      {
+        "names": [
+          "general graardor"
+        ],
+        "level": 1,
+        "experience": 338,
+        "minimum": 9,
+        "maximum": 20,
+        "locations": [
+          "godwars dungeon"
+        ],
+        "teleport": [
+          2860,
+          5354,
+          2
+        ]
+      },
+      {
+        "names": [
+          "k'ril tsutsaroth"
+        ],
+        "level": 1,
+        "experience": 350,
+        "minimum": 9,
+        "maximum": 20,
+        "locations": [
+          "godwars dungeon"
+        ],
+        "teleport": [
+          2925,
+          5335,
+          2
+        ]
+      },
+      {
+        "names": [
+          "commander zilyana"
+        ],
+        "level": 1,
+        "experience": 350,
+        "minimum": 9,
+        "maximum": 20,
+        "locations": [
+          "wilderness"
+        ],
+        "teleport": [
+          2919,
+          5281,
+          1
+        ]
+      },
+      {
+        "names": [
+          "venenatis"
+        ],
+        "level": 1,
+        "experience": 956,
+        "minimum": 9,
+        "maximum": 20,
+        "locations": [
+          "wilderness"
+        ],
+        "teleport": [
+          3345,
+          3754,
+          0
+        ]
+      },
+      {
+        "names": [
+          "thermonuclear smoke devil"
+        ],
+        "level": 93,
+        "experience": 240,
+        "minimum": 9,
+        "maximum": 20,
+        "locations": [
+          "Smoke Devil Teleport[Bosses]"
+        ],
+        "teleport": [
+          2404,
+          9417,
+          0
+        ]
+      },
+      {
+        "names": [
+          "king black dragon"
+        ],
+        "level": 1,
+        "experience": 250,
+        "minimum": 5,
+        "maximum": 10,
+        "locations": [
+          "wilderness"
+        ],
+        "teleport": [
+          3005,
+          3849,
+          0
+        ]
+      },
+      {
+        "names": [
+          "barrelchest"
+        ],
+        "level": 1,
+        "experience": 250,
+        "minimum": 5,
+        "maximum": 10,
+        "locations": [
+          "bosses"
+        ],
+        "teleport": [
+          2903,
+          3612,
+          0
+        ]
+      },
+      {
+        "names": [
+          "giant mole"
+        ],
+        "level": 1,
+        "experience": 215,
+        "minimum": 5,
+        "maximum": 10,
+        "locations": [
+          "fally park"
+        ],
+        "teleport": [
+          2996,
+          3376,
+          0
+        ]
+      },
+      {
+        "names": [
+          "alchemical hydra",
+          "hydra"
+        ],
+        "level": 95,
+        "experience": 350,
+        "minimum": 20,
+        "maximum": 50,
+        "locations": [
+          "Hydra Teleport"
+        ],
+        "teleport": [
+          1311,
+          10225,
+          0
+        ]
+      },
+      {
+        "names": [
+          "zulrah"
+        ],
+        "level": 1,
+        "experience": 500,
+        "minimum": 5,
+        "maximum": 10,
+        "locations": [
+          "Zul-Areth"
+        ],
+        "teleport": [
+          2203,
+          3056,
+          0
+        ]
+      },
+      {
+        "names": [
+          "cerberus"
+        ],
+        "level": 91,
+        "experience": 450,
+        "minimum": 5,
+        "maximum": 10,
+        "locations": [
+          "cerberus lair"
+        ],
+        "teleport": [
+          1310,
+          1248,
+          0
+        ]
+      },
+      {
+        "names": [
+          "lizardman shaman"
+        ],
+        "level": 1,
+        "experience": 250,
+        "minimum": 5,
+        "maximum": 10,
+        "locations": [
+          "lizardman canyon"
+        ],
+        "teleport": [
+          1759,
+          5490,
+          0
+        ]
+      },
+      {
+        "names": [
+          "demonic gorilla"
+        ],
+        "level": 1,
+        "experience": 250,
+        "minimum": 20,
+        "maximum": 70,
+        "locations": [
+          "demonic gorilla dungeon"
+        ],
+        "teleport": [
+          2119,
+          5660,
+          0
+        ]
+      },
+      {
+        "names": [
+          "kalphite queen"
+        ],
+        "level": 1,
+        "experience": 280,
+        "minimum": 5,
+        "maximum": 10,
+        "locations": [
+          "desert kalphite hive"
+        ],
+        "teleport": [
+          3507,
+          9494,
+          0
+        ]
+      },
+      {
+        "names": [
+          "dagannoth kings",
+          "dagannoth rex",
+          "dagannoth prime",
+          "dagannoth supreme",
+          "dagannoth mother"
+        ],
+        "level": 1,
+        "experience": 225,
+        "minimum": 7,
+        "maximum": 20,
+        "locations": [
+          "dagannoth cave"
+        ],
+        "teleport": [
+          1908,
+          4364,
+          0
+        ]
+      },
+      {
+        "names": [
+          "abyssal sire"
+        ],
+        "level": 1,
+        "experience": 450,
+        "minimum": 1,
+        "maximum": 3,
+        "locations": [
+          "Abyss dungeon"
+        ],
+        "teleport": [
+          3106,
+          4832,
+          0
+        ]
+      }
+    ]
+  },{
+  "id": 13622,
+  "levelRequired": 100,
+  "pointRewards": [
+    15
+  ],
+  "available": [
+    {
+      "names": [
+        "aberrant spectre",
+        "deviant spectre"
+      ],
+      "level": 60,
+      "experience": 96,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Slayer Tower, Catacombs of Kourend"
+      ]
+    },
+
+    {
+      "names": [
+        "abyssal demon",
+        "abyssal sire",
+        "greater abyssal demon"
+      ],
+      "level": 85,
+      "experience": 124,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Slayer Tower, Catacombs of Kourend, Abyssal Nexus"
+      ]
+    },
+    {
+      "names": [
+        "ankou",
+        "dark ankou"
+      ],
+      "level": 1,
+      "experience": 75,
+      "minimum": 50,
+      "maximum": 80,
+      "locations": [
+        "Stronghold of Security, Catacombs of Kourend"
+      ]
+    },
+
+    {
+      "names": [
+        "araxyte",
+        "araxxor"
+      ],
+      "level": 92,
+      "experience": 96,
+      "minimum": 20,
+      "maximum": 30,
+      "locations": [
+        "Morytania"
+      ]
+    },
+    {
+      "names": [
+        "aviansie",
+        "kree'arra",
+        "flight kilisa",
+        "flockleader geerin",
+        "wingman skree",
+        "reanimated aviansie"
+      ],
+      "level": 1,
+      "experience": 69,
+      "minimum": 120,
+      "maximum": 200,
+      "locations": [
+        "God Wars Dungeon, Wilderness"
+      ]
+    },
+    {
+      "names": [
+        "basilisk",
+        "basilisk knight"
+      ],
+      "level": 40,
+      "experience": 61,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Fremennik Slayer Dungeon, Jormungand's Prison"
+      ]
+    },
+    {
+      "names": [
+        "black demon",
+        "demonic gorilla",
+        "balfrug kreeyath",
+        "porazdir",
+        "skotizo"
+      ],
+      "level": 1,
+      "experience": 172,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Taverley Dungeon, Catacombs of Kourend, Crash Site Cavern, God Wars Dungeon"
+      ]
+    },
+    {
+      "names": [
+        "black dragon",
+        "baby black dragon",
+        "king black dragon",
+        "brutal black dragon"
+      ],
+      "level": 1,
+      "experience": 227,
+      "minimum": 10,
+      "maximum": 20,
+      "locations": [
+        "Taverley Dungeon, Catacombs of Kourend, Wilderness, Karuulm Slayer Dungeon"
+      ]
+    },
+    {
+      "names": [
+        "bloodveld",
+        "mutated bloodveld"
+      ],
+      "level": 50,
+      "experience": 76,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Slayer Tower, Catacombs of Kourend, Meiyerditch Laboratories"
+      ]
+    },
+    {
+      "names": [
+        "blue dragon",
+        "baby blue dragon",
+        "brutal blue dragon",
+        "vorkath"
+      ],
+      "level": 1,
+      "experience": 111,
+      "minimum": 110,
+      "maximum": 170,
+      "locations": [
+        "Taverley Dungeon, Ogre Enclave, Catacombs of Kourend, Lithkren Vault"
+      ]
+    },
+    {
+      "names": [
+        "cave horror"
+      ],
+      "level": 58,
+      "experience": 80,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Mos Le'Harmless Cave"
+      ]
+    },
+    {
+      "names": [
+        "cave kraken",
+        "kraken"
+      ],
+      "level": 87,
+      "experience": 127,
+      "minimum": 100,
+      "maximum": 120,
+      "locations": [
+        "Kraken Cove"
+      ]
+    },
+    {
+      "names": [
+        "dagannoth",
+        "dagannoth spawn",
+        "dagannoth fledgeling",
+        "dagannoth rex",
+        "dagannoth prime",
+        "dagannoth supreme",
+        "dagannoth mother"
+      ],
+      "level": 1,
+      "experience": 74,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Lighthouse basement, Waterbirth Island"
+      ]
+    },
+    {
+      "names": [
+        "dark beast"
+      ],
+      "level": 90,
+      "experience": 182,
+      "minimum": 10,
+      "maximum": 20,
+      "locations": [
+        "Mourner Tunnels, Iorwerth Dungeon"
+      ]
+    },
+    {
+      "names": [
+        "drake"
+      ],
+      "level": 84,
+      "experience": 192,
+      "minimum": 50,
+      "maximum": 110,
+      "locations": [
+        "Karuulm Slayer Dungeon"
+      ]
+    },
+    {
+      "names": [
+        "dust devil"
+      ],
+      "level": 65,
+      "experience": 93,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Smoke Dungeon, Catacombs of Kourend"
+      ]
+    },
+    {
+      "names": [
+        "elf",
+        "elf warrior",
+        "mourner",
+        "iorwerth warrior",
+        "iorwerth archer",
+        "reanimated elf"
+      ],
+      "level": 1,
+      "experience": 108,
+      "minimum": 110,
+      "maximum": 170,
+      "locations": [
+        "Isafdar, Lletya, Prifddinas"
+      ]
+    },
+    {
+      "names": [
+        "fire giant",
+        "branda the fire queen"
+      ],
+      "level": 1,
+      "experience": 86,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Brimhaven Dungeon, Waterfall Dungeon, Catacombs of Kourend"
+      ],        "teleport": [2661,9483, 0]
+    },
+    {
+      "names": [
+        "fossil island wyvern",
+        "spitting wyvern",
+        "taloned wyvern",
+        "long-tailed wyvern",
+        "ancient wyvern"
+      ],
+      "level": 66,
+      "experience": 139,
+      "minimum": 20,
+      "maximum": 50,
+      "locations": [
+        "Wyvern Cave on Fossil Island"
+      ],"teleport": [
+      3632,10252,0
+    ]
+    },
+    {
+      "names": [
+        "frost dragon"
+      ],
+      "level": 1,
+      "experience": 50,
+      "minimum": 70,
+      "maximum": 120,
+      "locations": [
+        "Isle of Souls Dungeon"
+      ]
+    },
+    {
+      "names": [
+        "gargoyle",
+        "grotesque guardian",
+        "dusk",
+        "dawn"
+      ],
+      "level": 75,
+      "experience": 111,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Slayer Tower rooftop, Slayer Tower"
+      ]
+    },
+    {
+      "names": [
+        "greater demon",
+        "k'ril tsutsaroth",
+        "tstanon karlak",
+        "skotizo",
+        "tormented demon"
+      ],
+      "level": 1,
+      "experience": 92,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Brimhaven Dungeon, Catacombs of Kourend, God Wars Dungeon"
+      ]
+    },
+
+    {
+      "names": [
+        "hellhound",
+        "cerberus",
+        "skeleton hellhound",
+        "greater skeleton hellhound"
+      ],
+      "level": 1,
+      "experience": 122,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Taverley Dungeon, Witchaven Dungeon, Cerberus Lair"
+      ]
+    },
+    {
+      "names": [
+        "kalphite",
+        "kalphite worker",
+        "kalphite soldier",
+        "kalphite guardian",
+        "kalphite queen"
+      ],
+      "level": 1,
+      "experience": 28,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Kalphite Cave"
+      ]
+    },
+    {
+      "names": [
+        "kurask"
+      ],
+      "level": 70,
+      "experience": 106,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Fremennik Slayer Dungeon, Iorwerth Dungeon"
+      ]
+    },
+    {
+      "names": [
+        "lizardman",
+        "lizardman brute",
+        "lizardman shaman"
+      ],
+      "level": 1,
+      "experience": 53,
+      "minimum": 130,
+      "maximum": 210,
+      "locations": [
+        "Lizardman Canyon, Lizardman Settlement"
+      ],"teleport": [
+      1447,3698,0
+    ]
+    },
+    {
+      "names": [
+        "metal dragon",
+        "bronze dragon",
+        "iron dragon",
+        "steel dragon",
+        "mithril dragon",
+        "adamant dragon",
+        "rune dragon"
+      ],
+      "level": 1,
+      "experience": 131,
+      "minimum": 35,
+      "maximum": 45,
+      "locations": [
+        "Brimhaven Dungeon, Catacombs of Kourend, Lithkren Vault"
+      ]
+    },
+    {
+      "names": [
+        "mutated zygomite",
+        "ancient zygomite"
+      ],
+      "level": 57,
+      "experience": 109,
+      "minimum": 20,
+      "maximum": 30,
+      "locations": [
+        "Zanaris, Ancient Cavern"
+      ],"teleport": [
+      2421,4370,0
+    ]
+    },
+    {
+      "names": [
+        "nechryael",
+        "greater nechryael"
+      ],
+      "level": 80,
+      "experience": 115,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Slayer Tower, Catacombs of Kourend"
+      ],"teleport": [
+      3445,3560,2
+    ]
+    },
+    {
+      "names": [
+        "red dragon",
+        "baby red dragon",
+        "brutal red dragon"
+      ],
+      "level": 1,
+      "experience": 106,
+      "minimum": 30,
+      "maximum": 65,
+      "locations": [
+        "Brimhaven Dungeon, Catacombs of Kourend, Karuulm Slayer Dungeon"
+      ]
+    },
+    {
+      "names": [
+        "skeletal wyvern"
+      ],
+      "level": 72,
+      "experience": 140,
+      "minimum": 20,
+      "maximum": 40,
+      "locations": [
+        "Asgarnian Ice Dungeon"
+      ]
+    },
+    {
+      "names": [
+        "smoke devil",
+        "thermonuclear smoke devil"
+      ],
+      "level": 93,
+      "experience": 160,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Smoke Devil Dungeon"
+      ]
+    },
+    {
+      "names": [
+        "spiritual creature",
+        "spiritual ranger",
+        "spiritual warrior",
+        "spiritual mage"
+      ],
+      "level": 63,
+      "experience": 115,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "God Wars Dungeon"
+      ]
+    },
+
+    {
+      "names": [
+        "troll",
+        "mountain troll",
+        "ice troll",
+        "troll general"
+      ],
+      "level": 1,
+      "experience": 91,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Trollheim, Weiss, Troll Stronghold"
+      ]
+    },
+    {
+      "names": [
+        "tzhaar",
+        "tzhaar-ket",
+        "tzhaar-xil",
+        "tzhaar-hur",
+        "tzhaar-mej",
+        "tztok-jad",
+        "tzkal-zuk"
+      ],
+      "level": 1,
+      "experience": 149,
+      "minimum": 130,
+      "maximum": 199,
+      "locations": [
+        "Mor Ul Rek, TzHaar Fight Cave, Inferno"
+      ]
+    },
+    {
+      "names": [
+        "vampyre",
+        "feral vampyre",
+        "vampyre juvinate",
+        "vyrewatch",
+        "vyrewatch sentinel"
+      ],
+      "level": 1,
+      "experience": 25,
+      "minimum": 100,
+      "maximum": 210,
+      "locations": [
+        "Morytania, Burgh de Rott, Meiyerditch"
+      ]
+    },
+
+    {
+      "names": [
+        "waterfiend"
+      ],
+      "level": 1,
+      "experience": 115,
+      "minimum": 130,
+      "maximum": 200,
+      "locations": [
+        "Ancient Cavern, Kraken Cove"
+      ]
+    },
+    {
+      "names": [
+        "wyrm",
+        "lava strykewyrm",
+        "wyrmling"
+      ],
+      "level": 62,
+      "experience": 97,
+      "minimum": 100,
+      "maximum": 160,
+      "locations": [
+        "Karuulm Slayer Dungeon, Wilderness"
+      ]
+    },
+    {
+      "names": [
+        "sarachnis"
+      ],
+      "level": 1,
+      "experience": 400,
+      "minimum": 15,
+      "maximum": 45,
+      "locations": [
+        "Boss Teleport"
+      ],
+      "teleport": [
+        1842,
+        9928,
+        0
+      ]
+    },
+    {
+      "names": [
+        "vorkath"
+      ],
+      "level": 1,
+      "experience": 350,
+      "minimum": 15,
+      "maximum": 45,
+      "locations": [
+        "Boss Teleport"
+      ],
+      "teleport": [
+        2272,
+        4050,
+        0
+      ]
+    },
+    {
+      "names": [
+        "the nightmare"
+      ],
+      "level": 1,
+      "experience": 1000,
+      "minimum": 1,
+      "maximum": 5,
+      "locations": [
+        "nightmare teleport"
+      ],
+      "teleport": [
+        3808,
+        9747,
+        1
+      ]
+    },
+    {
+      "names": [
+        "kree'arra"
+      ],
+      "level": 1,
+      "experience": 357,
+      "minimum": 9,
+      "maximum": 20,
+      "locations": [
+        "godwars dungeon"
+      ],
+      "teleport": [
+        2839,
+        5293,
+        2
+      ]
+    },
+    {
+      "names": [
+        "corporeal beast"
+      ],
+      "level": 1,
+      "experience": 2000,
+      "minimum": 9,
+      "maximum": 20,
+      "locations": [
+        "corporeal beast"
+      ],
+      "teleport": [
+        2968,
+        4384,
+        2
+      ]
+    },
+    {
+      "names": [
+        "general graardor"
+      ],
+      "level": 1,
+      "experience": 338,
+      "minimum": 9,
+      "maximum": 20,
+      "locations": [
+        "godwars dungeon"
+      ],
+      "teleport": [
+        2860,
+        5354,
+        2
+      ]
+    },
+    {
+      "names": [
+        "k'ril tsutsaroth"
+      ],
+      "level": 1,
+      "experience": 350,
+      "minimum": 9,
+      "maximum": 20,
+      "locations": [
+        "godwars dungeon"
+      ],
+      "teleport": [
+        2925,
+        5335,
+        2
+      ]
+    },
+    {
+      "names": [
+        "commander zilyana"
+      ],
+      "level": 1,
+      "experience": 350,
+      "minimum": 9,
+      "maximum": 20,
+      "locations": [
+        "wilderness"
+      ],
+      "teleport": [
+        2919,
+        5281,
+        1
+      ]
+    },
+    {
+      "names": [
+        "venenatis"
+      ],
+      "level": 1,
+      "experience": 956,
+      "minimum": 9,
+      "maximum": 20,
+      "locations": [
+        "wilderness"
+      ],
+      "teleport": [
+        3345,
+        3754,
+        0
+      ]
+    },
+    {
+      "names": [
+        "thermonuclear smoke devil"
+      ],
+      "level": 93,
+      "experience": 240,
+      "minimum": 9,
+      "maximum": 20,
+      "locations": [
+        "Smoke Devil Teleport[Bosses]"
+      ],
+      "teleport": [
+        2404,
+        9417,
+        0
+      ]
+    },
+    {
+      "names": [
+        "king black dragon"
+      ],
+      "level": 1,
+      "experience": 250,
+      "minimum": 5,
+      "maximum": 10,
+      "locations": [
+        "wilderness"
+      ],
+      "teleport": [
+        3005,
+        3849,
+        0
+      ]
+    },
+    {
+      "names": [
+        "barrelchest"
+      ],
+      "level": 1,
+      "experience": 250,
+      "minimum": 5,
+      "maximum": 10,
+      "locations": [
+        "bosses"
+      ],
+      "teleport": [
+        2903,
+        3612,
+        0
+      ]
+    },
+    {
+      "names": [
+        "giant mole"
+      ],
+      "level": 1,
+      "experience": 200,
+      "minimum": 5,
+      "maximum": 10,
+      "locations": [
+        "fally park"
+      ],
+      "teleport": [
+        2996,
+        3376,
+        0
+      ]
+    },
+    {
+      "names": [
+        "alchemical hydra",
+        "hydra"
+      ],
+      "level": 95,
+      "experience": 350,
+      "minimum": 20,
+      "maximum": 50,
+      "locations": [
+        "Hydra Teleport"
+      ],
+      "teleport": [
+        1311,
+        10225,
+        0
+      ]
+    },
+    {
+      "names": [
+        "zulrah"
+      ],
+      "level": 1,
+      "experience": 500,
+      "minimum": 5,
+      "maximum": 10,
+      "locations": [
+        "Zul-Areth"
+      ],
+      "teleport": [
+        2203,
+        3056,
+        0
+      ]
+    },
+    {
+      "names": [
+        "cerberus"
+      ],
+      "level": 91,
+      "experience": 450,
+      "minimum": 5,
+      "maximum": 10,
+      "locations": [
+        "cerberus lair"
+      ],
+      "teleport": [
+        1310,
+        1248,
+        0
+      ]
+    },
+    {
+      "names": [
+        "lizardman shaman"
+      ],
+      "level": 1,
+      "experience": 250,
+      "minimum": 5,
+      "maximum": 10,
+      "locations": [
+        "lizardman canyon"
+      ],
+      "teleport": [
+        1759,
+        5490,
+        0
+      ]
+    },
+    {
+      "names": [
+        "demonic gorilla"
+      ],
+      "level": 1,
+      "experience": 250,
+      "minimum": 20,
+      "maximum": 70,
+      "locations": [
+        "demonic gorilla dungeon"
+      ],
+      "teleport": [
+        2119,
+        5660,
+        0
+      ]
+    },
+    {
+      "names": [
+        "kalphite queen"
+      ],
+      "level": 1,
+      "experience": 280,
+      "minimum": 5,
+      "maximum": 10,
+      "locations": [
+        "desert kalphite hive"
+      ],
+      "teleport": [
+        3507,
+        9494,
+        0
+      ]
+    },
+    {
+      "names": [
+        "gryphon",  "shellbane gryphon"
+      ],
+      "level": 51,
+      "experience": 400,
+      "minimum": 5,
+      "maximum": 10,
+      "locations": [
+        "shellbane gryphon cave"
+      ],
+      "teleport": [
+        3174,
+        2477,
+        0
+      ]
+    },
+    {
+      "names": [
+        "dagannoth kings",
+        "dagannoth rex",
+        "dagannoth prime",
+        "dagannoth supreme",
+        "dagannoth mother"
+      ],
+      "level": 1,
+      "experience": 225,
+      "minimum": 7,
+      "maximum": 20,
+      "locations": [
+        "dagannoth cave"
+      ],
+      "teleport": [
+        1908,
+        4364,
+        0
+      ]
+    },
+    {
+      "names": [
+        "abyssal sire"
+      ],
+      "level": 1,
+      "experience": 450,
+      "minimum": 1,
+      "maximum": 3,
+      "locations": [
+        "Abyss dungeon"
+      ],
+      "teleport": [
+        3106,
+        4832,
+        0
+      ]
+    }
+  ]
+},
+  {
+    "id": 7663,
+    "levelRequired": 100,
+    "pointRewards": [ 50],
+    "available": [
+      {
+        "names": [ "lava dragon" ],
+        "level": 1,
+        "experience": 228,
+        "minimum": 15,
+        "maximum": 45,
+        "locations": [ "Lava Dragon Teleport" ],
+        "teleport": [3202, 3859, 0]
+      },
+      {
+        "names": [ "vet'ion" ],
+        "level": 1,
+        "experience": 312,
+        "minimum": 7,
+        "maximum": 12,
+        "locations": [ "Vet'ion Wilderness Teleport" ],
+        "teleport": [3197, 3791, 0]
+      },
+      {
+        "names": [ "elder chaos druid" ],
+        "level": 1,
+        "experience": 150,
+        "minimum": 15,
+        "maximum": 29,
+        "locations": [ "Elder Chaos Druids Wilderness Teleport" ],
+        "teleport": [3236, 3630, 0]
+      },
+      {
+        "names": [ "callisto" ],
+        "level": 1,
+        "experience": 312,
+        "minimum": 6,
+        "maximum": 23,
+        "locations": [ "Callisto Wilderness Teleport" ],
+        "teleport": [3325, 3845, 0]
+      },
+      {
+        "names": [ "scorpia" ],
+        "level": 1,
+        "experience": 260,
+        "minimum": 6,
+        "maximum": 23,
+        "locations": [ "Scorpia Wilderness Teleport" ],
+        "teleport": [3233, 3948, 0]
+      },
+      {
+        "names": [ "venenatis" ],
+        "level": 1,
+        "experience": 956,
+        "minimum": 9,
+        "maximum": 20,
+        "locations": [ "Venenatis Wilderness Teleport" ],
+        "teleport": [3345, 3754, 0]
+      },
+      {
+        "names": [ "chaos elemental" ],
+        "level": 1,
+        "experience": 250,
+        "minimum": 11,
+        "maximum": 23,
+        "locations": [ "Chaos Elemental Wilderness Teleport" ],
+        "teleport": [3285, 3922, 0]
+      },
+      {
+        "names": [ "chaos fanatic" ],
+        "level": 1,
+        "experience": 253,
+        "minimum": 13,
+        "maximum": 28,
+        "locations": [ "Chaos Fanatic Wilderness Teleport" ],
+        "teleport": [2978, 3833, 0]
+      },
+      {
+        "names": [ "crazy archaeologist" ],
+        "level": 1,
+        "experience": 275,
+        "minimum": 13,
+        "maximum": 28,
+        "locations": [ "Crazy Archaeologist Wilderness Teleport" ],
+        "teleport": [2980, 3712, 0]
+      },
+      {
+        "names": [ "crazy archaeologist" ],
+        "level": 1,
+        "experience": 275,
+        "minimum": 13,
+        "maximum": 28,
+        "locations": [ "Crazy Archaeologist Wilderness Teleport" ],
+        "teleport": [2980, 3712, 0]
+      },
+      {
+        "names": [ "revenant", "revenant ork", "revenant knight", "revenant dragon", "revenant demon", "revenant cyclops", "revenant dark beast", "revenant pyrefiend", "revenant goblin" ],
+        "level": 1,
+        "experience": 115,
+        "minimum": 13,
+        "maximum": 28,
+        "locations": [ "Revenant Cave Teleport" ],
+        "teleport": [3249, 10142, 0]
+      },
+      {
+        "names": [ "green dragon", "brutal green dragon" ],
+        "level": 1,
+        "experience": 65,
+        "minimum": 35,
+        "maximum": 65,
+        "locations": [ "East and West Teleports" ],
+        "teleport": [2966, 3615, 0]
+      },
+      {
+        "names": [ "skeleton" ],
+        "level": 1,
+        "experience": 67,
+        "minimum": 35,
+        "maximum": 75,
+        "locations": [ "Edgeville" ],
+        "teleport": [3103, 3543, 0]
+      },
+      {
+        "names": [ "lesser demon" ],
+        "level": 1,
+        "experience": 69,
+        "minimum": 35,
+        "maximum": 65,
+        "locations": [ "Demonic Ruins" ],
+        "teleport": [3288, 3884, 0]
+      },
+      {
+        "names": [ "ice warrior" ],
+        "level": 1,
+        "experience": 49,
+        "minimum": 45,
+        "maximum": 75,
+        "locations": [ "South West of Wildy Agility" ],
+        "teleport": [2957, 3895, 0]
+      },
+      {
+        "names": [ "ankou" ],
+        "level": 1,
+        "experience": 50,
+        "minimum": 45,
+        "maximum": 75,
+        "locations": [ "Forgotten Cemetary" ],
+        "teleport": [2968, 3748, 0]
+      },
+      {
+        "names": [ "ent" ],
+        "level": 1,
+        "experience": 55,
+        "minimum": 35,
+        "maximum": 55,
+        "locations": [ "East of Chaos Altar" ],
+        "teleport": [3231, 3692, 0]
+      },
+      {
+        "names": [ "hellhound" ],
+        "level": 1,
+        "experience": 96,
+        "minimum": 55,
+        "maximum": 95,
+        "locations": [ "North East of Wildy Resource" ],
+        "teleport": [3178, 3950, 0]
+      },
+      {
+        "names": [ "mammoth" ],
+        "level": 1,
+        "experience": 120,
+        "minimum": 25,
+        "maximum": 55,
+        "locations": [ "East of Wildy Agility Bridge" ],
+        "teleport": [3163, 3620, 0]
+      },
+      {
+        "names": [ "dark warrior" ],
+        "level": 1,
+        "experience": 162,
+        "minimum": 35,
+        "maximum": 65,
+        "locations": [ "Dark Warriors Fortress" ],
+        "teleport": [3011, 3632, 0]
+      },
+      {
+        "names": [ "greater nechryael" ],
+        "level": 80,
+        "experience": 105,
+        "minimum": 40,
+        "maximum": 150,
+        "locations": [ "Wilderness Slayer Cave" ],
+        "teleport": [3406, 10145, 0]
+      },
+      {
+        "names": [ "dust devil" ],
+        "level": 65,
+        "experience": 105,
+        "minimum": 40,
+        "maximum": 110,
+        "locations": [ "Wilderness Slayer Cave" ],
+        "teleport": [3406, 10145, 0]
+      },
+      {
+        "names": [ "jelly" ],
+        "level": 52,
+        "experience": 140,
+        "minimum": 45,
+        "maximum": 90,
+        "locations": [ "Wilderness Slayer Cave" ],
+        "teleport": [3406, 10145, 0]
+      },
+      {
+        "names": [ "abyssal demon" ],
+        "level": 85,
+        "experience": 150,
+        "minimum": 100,
+        "maximum": 248,
+        "locations": [ "Wilderness Slayer Cave" ],
+        "teleport": [3406, 10145, 0]
+      }
+    ]
+  },
+  {
+    "id": 603,
+    "levelRequired": 80,
+    "pointRewards": [ 50 ],
+    "available": [
+      {
+        "names": [ "cave kraken", "kraken" ],
+        "level": 87,
+        "experience": 125,
+        "minimum": 5,
+        "maximum": 20,
+        "locations": [ "Kraken cave" ],
+        "teleport": [2288, 10008, 0]
+      }
+    ]
+  },
+  {
+    "id": 8761,
+    "levelRequired": 90,
+    "pointRewards": [ 50 ],
+    "available": [
+      {
+        "names": ["crystalline rat"],
+        "level": 10,
+        "experience": 50,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "Crystalline dungeon" ],
+        "teleport": [3225, 12439, 0]
+
+      },
+      {
+        "names": ["crystalline spider"],
+        "level": 30,
+        "experience": 50,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "Crystalline dungeon" ],
+        "teleport": [3225, 12439, 0]
+
+      },
+      {
+        "names": ["crystalline bat"],
+        "level": 40,
+        "experience": 50,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "Crystalline dungeon" ],
+        "teleport": [3225, 12439, 0]
+
+      },
+      {
+        "names": ["crystalline unicorn"],
+        "level": 50,
+        "experience": 50,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "Crystalline dungeon" ],
+        "teleport": [3225, 12439, 0]
+
+      },
+      {
+        "names": ["crystalline scorpion"],
+        "level": 60,
+        "experience": 50,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "Crystalline dungeon" ],
+        "teleport": [3225, 12439, 0]
+
+      },
+      {
+        "names": ["crystalline wolf"],
+        "level": 70,
+        "experience": 50,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "Crystalline dungeon" ],
+        "teleport": [3225, 12439, 0]
+
+      },
+      {
+        "names": ["crystalline bear"],
+        "level": 85,
+        "experience": 95,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "Crystalline dungeon" ],
+        "teleport": [3225, 12439, 0]
+      },
+      {
+        "names": ["crystalline dragon"],
+        "level": 88,
+        "experience": 95,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "Crystalline dungeon" ],
+        "teleport": [3225, 12439, 0]
+      },
+      {
+        "names": ["crystalline dark beast"],
+        "level": 90,
+        "experience": 95,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "Crystalline dungeon" ],
+        "teleport": [3225, 12439, 0]
+      }
+    ]
+  },
+  {
+    "id": 5870,
+    "levelRequired": 90,
+    "pointRewards": [ 50 ],
+    "available": [
+      {
+        "names": [ "cerberus" ],
+        "level": 91,
+        "experience": 450,
+        "minimum": 10,
+        "maximum": 20,
+        "locations": [ "cerberus lair" ],
+        "teleport": [1310, 1248, 0]
+      }
+    ]
+  },
+  {
+    "id": 8605,
+    "levelRequired": 90,
+    "pointRewards": [ 50 ],
+    "available": [
+      {
+        "names": [ "alchemical hydra", "hydra" ],
+        "level": 95,
+        "experience": 350,
+        "minimum": 45,
+        "maximum": 90,
+        "locations": [ "Hydra Teleport" ],
+        "teleport": [1311, 10225, 0]
+      }
+    ]
+  },
+  {
+    "id": 8623,
+    "levelRequired": 75,
+    "pointRewards": [ 30 ],
+    "available": [
+      {
+        "names": [ "abyssal demon", "abyssal sire", "greater abyssal demon" ],
+        "level": 85,
+        "experience": 150,
+        "minimum": 100,
+        "maximum": 248,
+        "locations": [ "slayer tower", "stronghold slayer cave", "donator zone" ],
+        "teleport": [3420, 3568, 2]
+      },
+      {
+        "names": [ "adamant dragon" ],
+        "level": 70,
+        "experience": 295,
+        "minimum": 45,
+        "maximum": 90,
+        "locations": [ "Konar Teleport" ],
+        "teleport": [1567, 5074, 0]
+      },
+      {
+        "names": [ "undead druid" ],
+        "level": 1,
+        "experience": 140,
+        "minimum": 45,
+        "maximum": 90,
+        "locations": [ "Forthos Dungeon" ],
+        "teleport": [1800, 9948, 0]
+      },
+      {
+        "names": [ "ankou" ],
+        "level": 1,
+        "experience": 60,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Catacombs" ],
+        "teleport": [1664, 10050, 0]
+      },
+      {
+        "names": [ "aviansie", "kree'arra" ],
+        "level": 1,
+        "experience": 139,
+        "minimum": 40,
+        "maximum": 70,
+        "locations": [ "god wars dungeon" ],
+        "teleport": [2865, 5313, 2]
+      },
+      {
+        "names": [ "basilisk", "basilisk knight", "monstrous basilisk" ],
+        "level": 40,
+        "experience": 75,
+        "minimum": 30,
+        "maximum": 60,
+        "locations": [ "Rellekka Slayer Dungeon" ],
+        "teleport": [2746, 10011, 0]
+      },
+      {
+        "names": [ "black demon", "demonic gorilla" ],
+        "level": 1,
+        "experience": 175,
+        "minimum": 30,
+        "maximum": 50,
+        "locations": [ "taverley dungeon", "edgeville dungeon", "brimhaven dungeon" ],
+        "teleport": [2871,9783,0]
+      },
+      {
+        "names": [ "black dragon", "king black dragon", "brutal black dragon" ],
+        "level": 1,
+        "experience": 227,
+        "minimum": 10,
+        "maximum": 40,
+        "locations": [ "taverley dungeon" ],
+        "teleport": [2835, 9821, 0]
+      },
+      {
+        "names": [ "bloodveld", "mutated bloodveld", "insatiable bloodveld" ],
+        "level": 50,
+        "experience": 134,
+        "minimum": 40,
+        "maximum": 120,
+        "locations": [ "slayer tower", "god wars dungeon", "stronghold slayer cave" ],
+        "teleport": [3422, 3572, 1]
+      },
+      {
+        "names": [ "blue dragon", "baby blue dragon", "brutal blue dragon", "vorkath" ],
+        "level": 1,
+        "experience": 50,
+        "minimum": 31,
+        "maximum": 60,
+        "locations": [ "Taverley Dungeon" ],
+        "teleport": [2908, 9802, 0]
+      },
+      {
+        "names": [ "brine rat" ],
+        "level": 1,
+        "experience": 50,
+        "minimum": 71,
+        "maximum": 110,
+        "locations": [ "Brine rat cave" ],
+        "teleport": [2696, 10121, 0]
+      },
+      {
+        "names": [ "bronze dragon" ],
+        "level": 1,
+        "experience": 122,
+        "minimum": 20,
+        "maximum": 40,
+        "locations": [ "brimhaven dungeon"],
+        "teleport": [1648, 10098, 0]
+      },
+      {
+        "names": [ "cave kraken", "kraken" ],
+        "level": 87,
+        "experience": 125,
+        "minimum": 80,
+        "maximum": 129,
+        "locations": [ "Stronghold slayer dungeon" ],
+        "teleport": [2288, 10008, 0]
+      },
+      {
+        "names": [ "dagannoth", "dagannoth rex", "dagannoth prime", "dagannoth supreme", "dagannoth mother" ],
+        "level": 1,
+        "experience": 90,
+        "minimum": 50,
+        "maximum": 100,
+        "locations": [ "dagannoth cave" ],
+        "teleport": [1908, 4364, 0]
+      },
+      {
+        "names": [ "dark beast", "night beast" ],
+        "level": 90,
+        "experience": 220,
+        "minimum": 10,
+        "maximum": 50,
+        "locations": [ "catacombs", "taverley dungeon", "donator zone" ],
+        "teleport": [1621, 10060, 0]
+      },
+      {
+        "names": [ "drake" ],
+        "level": 84,
+        "experience": 250,
+        "minimum": 45,
+        "maximum": 90,
+        "locations": [ "Konar Teleport" ],
+        "teleport": [1312, 10227, 1]
+      },
+      {
+        "names": [ "dust devil", "choke devil" ],
+        "level": 65,
+        "experience": 105,
+        "minimum": 40,
+        "maximum": 110,
+        "locations": [ "slayer tower","Catacombs" ],
+        "teleport": [1715, 10025, 0]
+      },
+      {
+        "names": [ "fire giant" ],
+        "level": 1,
+        "experience": 111,
+        "minimum": 40,
+        "maximum": 70,
+        "locations": [ "Catacombs", "brimhaven dungeon", "stronghold slayer cave" ],
+        "teleport": [1632, 10062, 0]
+      },
+      {
+        "names": [ "gargoyle", "marble gargoyle" ],
+        "level": 75,
+        "experience": 105,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "slayer tower" ],
+        "teleport": [3442, 3545, 2]
+      },
+      {
+        "names": [ "greater demon", "k'ril tsutsaroth" ],
+        "level": 1,
+        "experience": 87,
+        "minimum": 40,
+        "maximum": 100,
+        "locations": [ "brimhaven dungeon", "greater demon zone (wildy)", "stronghold slayer cave" ],
+        "teleport": [2634, 9503, 2]
+      },
+      {
+        "names": [ "hellhound" ],
+        "level": 1,
+        "experience": 116,
+        "minimum": 69,
+        "maximum": 120,
+        "locations": [ "taverley dungeon", "stronghold slayer cave" ],
+        "teleport": [2429, 9777, 0]
+      },
+      {
+        "names": [ "hydra", "alchemical hydra" ],
+        "level": 95,
+        "experience": 350,
+        "minimum": 45,
+        "maximum": 90,
+        "locations": [ "Hydra Teleport" ],
+        "teleport": [1311, 10225, 0]
+      },
+      {
+        "names": [ "iron dragon" ],
+        "level": 1,
+        "experience": 173,
+        "minimum": 10,
+        "maximum": 30,
+        "locations": [ "brimhaven dungeon", "stronghold slayer cave" ],
+        "teleport": [1661,10086,0]
+      },
+      {
+        "names": [ "jelly", "warped jelly", "vitreous warped jelly" ],
+        "level": 52,
+        "experience": 140,
+        "minimum": 65,
+        "maximum": 90,
+        "locations": [ "Rellekka Slayer Dungeon", "Catacombs" ],
+        "teleport": [1687, 10000, 0]
+      },
+      {
+        "names": [ "kurask", "king kurask" ],
+        "level": 70,
+        "experience": 97,
+        "minimum": 40,
+        "maximum": 100,
+        "locations": [ "freminnik slayer dungeon", "donator zone" ],
+        "teleport": [2699, 9999, 0]
+      },
+      {
+        "names": [ "lizardman shaman" ],
+        "level": 1,
+        "experience": 250,
+        "minimum": 5,
+        "maximum": 10,
+        "locations": [ "lizardman canyon" ],
+        "teleport": [1759,5490, 0]
+      },
+      {
+        "names": [ "bloodveld", "mutated bloodveld", "insatiable bloodveld" ],
+        "level": 50,
+        "experience": 134,
+        "minimum": 40,
+        "maximum": 120,
+        "locations": [ "slayer tower", "god wars dungeon", "stronghold slayer cave" ],
+        "teleport": [3422, 3572, 1]
+      },
+      {
+        "names": [ "cave kraken", "kraken" ],
+        "level": 87,
+        "experience": 125,
+        "minimum": 80,
+        "maximum": 129,
+        "locations": [ "Stronghold slayer dungeon" ],
+        "teleport": [2288, 10008, 0]
+      },
+      {
+        "names": [ "dagannoth", "dagannoth rex", "dagannoth prime", "dagannoth supreme", "dagannoth mother" ],
+        "level": 1,
+        "experience": 90,
+        "minimum": 50,
+        "maximum": 100,
+        "locations": [ "dagannoth cave" ],
+        "teleport": [1908, 4364, 0]
+      },
+      {
+        "names": [ "dark beast", "night beast" ],
+        "level": 90,
+        "experience": 220,
+        "minimum": 10,
+        "maximum": 50,
+        "locations": [ "catacombs", "taverley dungeon", "donator zone" ],
+        "teleport": [1621, 10060, 0]
+      },
+      {
+        "names": [ "dust devil", "choke devil" ],
+        "level": 65,
+        "experience": 105,
+        "minimum": 40,
+        "maximum": 110,
+        "locations": [ "slayer tower","Catacombs" ],
+        "teleport": [1715, 10025, 0]
+      },
+      {
+        "names": [ "fire giant" ],
+        "level": 1,
+        "experience": 111,
+        "minimum": 40,
+        "maximum": 70,
+        "locations": [ "Catacombs", "brimhaven dungeon", "stronghold slayer cave" ],
+        "teleport": [1632, 10062, 0]
+      },
+      {
+        "names": [ "gargoyle", "marble gargoyle" ],
+        "level": 75,
+        "experience": 105,
+        "minimum": 40,
+        "maximum": 90,
+        "locations": [ "slayer tower" ],
+        "teleport": [3442, 3545, 2]
+      },
+      {
+        "names": [ "greater demon", "k'ril tsutsaroth" ],
+        "level": 1,
+        "experience": 87,
+        "minimum": 40,
+        "maximum": 100,
+        "locations": [ "brimhaven dungeon", "greater demon zone (wildy)", "stronghold slayer cave" ],
+        "teleport": [2634, 9503, 2]
+      },
+      {
+        "names": [ "hellhound", "cerberus" ],
+        "level": 1,
+        "experience": 116,
+        "minimum": 69,
+        "maximum": 120,
+        "locations": [ "taverley dungeon", "stronghold slayer cave" ],
+        "teleport": [2429, 9777, 0]
+      },
+      {
+        "names": [ "iron dragon" ],
+        "level": 1,
+        "experience": 173,
+        "minimum": 10,
+        "maximum": 30,
+        "locations": [ "brimhaven dungeon", "stronghold slayer cave" ],
+        "teleport": [2742, 9431, 0]
+      },
+      {
+        "names": [ "jelly", "warped jelly", "vitreous warped jelly" ],
+        "level": 52,
+        "experience": 140,
+        "minimum": 65,
+        "maximum": 90,
+        "locations": [ "Rellekka Slayer Dungeon", "Catacombs" ],
+        "teleport": [1687, 10000, 0]
+      },
+      {
+        "names": [ "kurask", "king kurask" ],
+        "level": 70,
+        "experience": 97,
+        "minimum": 40,
+        "maximum": 100,
+        "locations": [ "freminnik slayer dungeon", "donator zone" ],
+        "teleport": [2699, 9999, 0]
+      },
+      {
+        "names": [ "lizardman shaman" ],
+        "level": 1,
+        "experience": 250,
+        "minimum": 5,
+        "maximum": 10,
+        "locations": [ "lizardman canyon" ],
+        "teleport": [1759,5490, 0]
+      },
+      {
+        "names": [ "mithril dragon" ],
+        "level": 1,
+        "experience": 273,
+        "minimum": 5,
+        "maximum": 30,
+        "locations": [ "ancient cavern" ],
+        "teleport": [1745, 5339, 0]
+      },
+      {
+        "names": [ "nechryael", "greater nechryael" ],
+        "level": 80,
+        "experience": 105,
+        "minimum": 40,
+        "maximum": 150,
+        "locations": [ "slayer tower", "stronghold slayer cave", "donator zone" ],
+        "teleport": [3442, 3565, 2]
+      },
+      {
+        "names": [ "red dragon", "brutal red dragon" ],
+        "level": 1,
+        "experience": 140,
+        "minimum": 45,
+        "maximum": 90,
+        "locations": [ "Konar Teleport" ],
+        "teleport": [1614, 10074, 0]
+      },
+      {
+        "names": [ "rune dragon" ],
+        "level": 70,
+        "experience": 330,
+        "minimum": 45,
+        "maximum": 90,
+        "locations": [ "Konar Teleport" ],
+        "teleport": [1567, 5074, 0]
+      },
+      {
+        "names": [ "smoke devil", "thermonuclear smoke devil", "nuclear smoke devil" ],
+        "level": 93,
+        "experience": 160,
+        "minimum": 45,
+        "maximum": 120,
+        "locations": [ "Smoke Devil Teleport" ],
+        "teleport": [2404, 9415, 0]
+      },
+      {
+        "names": [ "steel dragon" ],
+        "level": 1,
+        "experience": 220,
+        "minimum": 7,
+        "maximum": 27,
+        "locations": [ "brimhaven dungeon" ],
+        "teleport": [2711, 9432, 0]
+      },
+      {
+        "names": [ "mountain troll" ],
+        "level": 1,
+        "experience": 90,
+        "minimum": 65,
+        "maximum": 90,
+        "locations": [ "Death Plateau" ],
+        "teleport": [2867, 3594, 0]
+      },
+      {
+        "names": [ "turoth" ],
+        "level": 55,
+        "experience": 76,
+        "minimum": 60,
+        "maximum": 90,
+        "locations": [ "Rellekka Slayer Dungeon" ],
+        "teleport": [2721, 10007, 0]
+      },
+      {
+        "names": [ "wyrm" ],
+        "level": 62,
+        "experience": 130,
+        "minimum": 65,
+        "maximum": 90,
+        "locations": [ "Catacombs" ],
+        "teleport": [1281, 10191, 0]
+      }
+    ]
+  }
+]

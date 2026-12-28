@@ -1,0 +1,646 @@
+[
+  {
+    "name": "Outlaw",
+    "id": 4171,
+    "x": 3118,
+    "y": 3472,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Outlaw",
+    "id": 4169,
+    "x": 3119,
+    "y": 3476,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Estate Agent",
+    "id": 3097,
+    "x": 3111,
+    "y": 3500,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "Outlaw",
+    "id": 4171,
+    "x": 3125,
+    "y": 3477,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Outlaw",
+    "id": 4169,
+    "x": 3126,
+    "y": 3472,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Outlaw",
+    "id": 4171,
+    "x": 3124,
+    "y": 3468,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Lesser Fanatic",
+    "id": 5514,
+    "x": 3121,
+    "y": 3517,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Guard",
+    "id": 3254,
+    "x": 3115,
+    "y": 3512,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Lesser demon",
+    "id": 2006,
+    "x": 3108,
+    "y": 3516,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "boss point shop",
+    "id": 7056,
+    "x": 3093,
+    "y": 3513,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },  {
+  "name": "Wheel of fortune",
+  "id": 155,
+  "x": 3082,
+  "y": 3480,
+  "z": 0,
+  "direction": "W",
+  "walkRange": 0
+},
+  {
+    "name": "Oziach",
+    "id": 822,
+    "x": 3069,
+    "y": 3517,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+
+  {
+    "name": "Makeover mage",
+    "id": 1306,
+    "x": 3074,
+    "y": 3488,
+    "z": 0,
+    "direction": "E",
+    "walkRange": 0
+  },
+  {
+    "name": "Turael",
+    "id": 13618,
+    "x": 3108,
+    "y": 3511,
+    "z": 0,
+    "direction": "N",
+    "walkRange": 0
+  },
+  {
+    "name": "Mazchna",
+    "id": 13620,
+    "x": 3107,
+    "y": 3511,
+    "z": 0,
+    "direction": "N",
+    "walkRange": 0
+  },
+  {
+    "name": "Vannaka",
+    "id": 403,
+    "x": 3106,
+    "y": 3511,
+    "z": 0,
+    "direction": "N",
+    "walkRange": 0
+  },
+  {
+    "name": "Chaeldar",
+    "id": 404,
+    "x": 3105,
+    "y": 3512,
+    "z": 0,
+    "direction": "E",
+    "walkRange": 0
+  },
+  {
+    "name": "Konar Quo Maten",
+    "id": 8623,
+    "x": 3111,
+    "y": 3513,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "Nieve",
+    "id": 6797,
+    "x": 3105,
+    "y": 3513,
+    "z": 0,
+    "direction": "E",
+    "walkRange": 0
+  },
+  {
+    "name": "Duradel",
+    "id": 13622,
+    "x": 3105,
+    "y": 3514,
+    "z": 0,
+    "direction": "E",
+    "walkRange": 0
+  },
+  {
+    "name": "Krystilia",
+    "id": 7663,
+    "x": 3107,
+    "y": 3516,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Bob Barter",
+    "id": 5449,
+    "x": 3080,
+    "y": 3489,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 4
+  },
+
+  {
+    "name": "League Tutor",
+    "id": 315,
+    "x": 3094,
+    "y": 3513,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+
+
+  {
+    "name": "Adam - ironman tutor",
+    "id": 311,
+    "x": 3099,
+    "y": 3484,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "Recruiter",
+    "id": 8973,
+    "x": 3098,
+    "y": 3487,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "<col=00ffff>Undead Combat Dummy</col>",
+    "id": 7413,
+    "x": 3097,
+    "y": 3480,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "<col=00ffff>Undead Combat Dummy</col>",
+    "id": 7413,
+    "x": 3097,
+    "y": 3478,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "<col=00ffff>Undead Combat Dummy</col>",
+    "id": 7413,
+    "x": 3097,
+    "y": 3476,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "Richard",
+    "id": 2200,
+    "x": 3105,
+    "y": 3518,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Man",
+    "id": 3107,
+    "x": 3096,
+    "y": 3506,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Man",
+    "id": 3106,
+    "x": 3087,
+    "y": 3508,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 8
+  },
+  {
+    "name": "Banker",
+    "id": 1613,
+    "x": 3096,
+    "y": 3489,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "Banker",
+    "id": 1618,
+    "x": 3096,
+    "y": 3491,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "Banker",
+    "id": 1618,
+    "x": 3096,
+    "y": 3492,
+    "z": 0,
+    "direction": "N",
+    "walkRange": 0
+  },
+  {
+    "name": "Banker",
+    "id": 1613,
+    "x": 3098,
+    "y": 3492,
+    "z": 0,
+    "direction": "N",
+    "walkRange": 0
+  },
+
+  {
+    "name": "Imp",
+    "id": 5007,
+    "x": 3077,
+    "y": 3499,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Imp",
+    "id": 5007,
+    "x": 3075,
+    "y": 3502,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Shop Keeper",
+    "id": 2821,
+    "x": 3082,
+    "y": 3508,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Shop Assistant",
+    "id": 2822,
+    "x": 3079,
+    "y": 3511,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Perdu",
+    "id": 7456,
+    "x": 3079,
+    "y": 3513,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 0
+  },
+
+  {
+    "name": "Man",
+    "id": 3108,
+    "x": 3098,
+    "y": 3505,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Emblem Trader",
+    "id": 308,
+    "x": 3087,
+    "y": 3515,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+
+  {
+    "name": "Outlaw",
+    "id": 4169,
+    "x": 3118,
+    "y": 3474,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Outlaw",
+    "id": 4171,
+    "x": 3116,
+    "y": 3477,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Outlaw",
+    "id": 4171,
+    "x": 3119,
+    "y": 3478,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+
+  {
+    "name": "Grand Exchange Clerk",
+    "id": 2149,
+    "x": 3077,
+    "y": 3492,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Grand Exchange Clerk",
+    "id": 2148,
+    "x": 3078,
+    "y": 3492,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Grand Exchange Clerk",
+    "id": 2150,
+    "x": 3079,
+    "y": 3493,
+    "z": 0,
+    "direction": "E",
+    "walkRange": 0
+  },
+  {
+    "name": "Grand Exchange Clerk",
+    "id": 2151,
+    "x": 3079,
+    "y": 3494,
+    "z": 0,
+    "direction": "E",
+    "walkRange": 0
+  },
+  {
+    "name": "Grand Exchange Clerk",
+    "id": 2148,
+    "x": 3078,
+    "y": 3495,
+    "z": 0,
+    "direction": "N",
+    "walkRange": 0
+  },
+  {
+    "name": "Grand Exchange Clerk",
+    "id": 2148,
+    "x": 3077,
+    "y": 3495,
+    "z": 0,
+    "direction": "N",
+    "walkRange": 0
+  },
+  {
+    "name": "Grand Exchange Clerk",
+    "id": 2150,
+    "x": 3076,
+    "y": 3493,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "Grand Exchange Clerk",
+    "id": 2151,
+    "x": 3076,
+    "y": 3494,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "Mage Of Zamorak",
+    "id": 2581,
+    "x": 3106,
+    "y": 3558,
+    "z": 0,
+    "direction": "N",
+    "walkRange": 4
+  },
+
+
+  {
+  "name": "gambling manager",
+  "id": 6074,
+  "x": 3081,
+  "y": 3477,
+  "z": 0,
+  "direction": "S",
+  "walkRange": 5
+},  {
+  "name": "Discord",
+  "id": 2309,
+  "x": 3090,
+  "y": 3495,
+  "z": 0,
+  "direction": "E",
+  "walkRange": 0
+},  {
+  "name": "Daily Rewards",
+  "id": 6517,
+  "x": 3090,
+  "y": 3494,
+  "z": 0,
+  "direction": "E",
+  "walkRange": 0
+},
+  {
+    "name": "RSPS Guide",
+    "id": 306,
+    "x": 3086,
+    "y": 3494,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 8
+  },
+
+  {
+    "name": "Fairy Godfather AKA referrals",
+    "id": 5837,
+    "x": 3090,
+    "y": 3496,
+    "z": 0,
+    "direction": "E",
+    "walkRange": 0
+  },
+
+  {
+  "name": "Guard",
+  "id": 3269,
+  "x": 3087,
+  "y": 3518,
+  "z": 0,
+  "direction": "S",
+  "walkRange": 3
+},
+
+
+  {
+    "name": "Guard",
+    "id": 3269,
+    "x": 3115,
+    "y": 3519,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+
+  {
+    "name": "Guard",
+    "id": 3270,
+    "x": 3096,
+    "y": 3519,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+
+  {
+    "name": "Fishing Spot",
+    "id": 7155,
+    "x": 3130,
+    "y": 3512,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Fishing Spot",
+    "id": 3913,
+    "x": 3130,
+    "y": 3511,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Fishing spot - mackarel",
+    "id": 7466,
+    "x": 3127,
+    "y": 3506,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+
+  {
+    "name": "Rod Fishing Spot",
+    "id": 3417,
+    "x": 3127,
+    "y": 3505,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Fishing Spot",
+    "id": 7200,
+    "x": 3126,
+    "y": 3503,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 0
+  },
+  {
+    "name": "Gerrant",
+    "id": 1790,
+    "x": 3125,
+    "y": 3513,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Justine",
+    "id": 8721,
+    "x": 3106,
+    "y": 3491,
+    "z": 0,
+    "direction": "W",
+    "walkRange": 0
+  },
+  {
+    "name": "Lisa",
+    "id": 7317,
+    "x": 3104,
+    "y": 3492,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 6
+  }
+]

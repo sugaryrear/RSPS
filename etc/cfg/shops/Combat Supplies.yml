@@ -1,0 +1,60 @@
+---
+id: 8
+name: "Combat Supplies"
+items:
+  - name: "Bronze med helm"
+    amount: -1
+  - name: "Iron med helm"
+    amount: 3
+  - name: "Steel med helm"
+    amount: 3
+  - name: "Mithril med helm"
+    amount: 1
+  - name: "Bronze full helm"
+    amount: 4
+  - name: "Iron full helm"
+    amount: 3
+  - name: "steel full helm"
+    amount: 2
+  - name: "mithril full helm"
+    amount: 1
+  - name: "adamant full helm"
+    amount: 1
+  - name: "Bronze platelegs"
+    amount: 5
+  - name: "Iron platelegs"
+    amount: 3
+  - name: "steel platelegs"
+    amount: 2
+  - name: "black platelegs"
+    amount: 1
+  - name: "mithril platelegs"
+    amount: 1
+  - name: "adamant platelegs"
+    amount: 1
+  - name: "rune platelegs"
+    amount: 1
+  - name: "anti dragon shield"
+    amount: 1
+  - name: "Wooden shield"
+    amount: 5
+  - name: "Bronze sq shield"
+    amount: 3
+  - name: "Bronze kiteshield"
+    amount: 3
+  - name: "Iron sq shield"
+    amount: 2
+  - name: "Iron kiteshield"
+    amount: 0
+  - name: "Bronze chainbody"
+    amount: 3
+  - name: "Iron chainbody"
+    amount: 2
+  - name: "Steel chainbody"
+    amount: 1
+  - name: "Black chainbody"
+    amount: 1
+  - name: "Mithril chainbody"
+    amount: 1
+  - name: "Adamant chainbody"
+    amount: 1

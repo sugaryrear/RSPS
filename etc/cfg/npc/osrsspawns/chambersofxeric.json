@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Captain Rimor",
+    "id": 7595,
+    "x": 1234,
+    "y": 3563,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 5
+  }
+  ]

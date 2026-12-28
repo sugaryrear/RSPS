@@ -1,0 +1,23 @@
+---
+id: 30
+name: "Normof's Pickaxe Shop"
+restockTicks: 100 # 1m (100t); bronze is 50t on wiki (shop-level only)
+items:
+  - name: "Bronze pickaxe"
+    amount: 6
+    price: 1
+  - name: "Iron pickaxe"
+    amount: 5
+    price: 140
+  - name: "Steel pickaxe"
+    amount: 4
+    price: 500
+  - name: "Mithril pickaxe"
+    amount: 3
+    price: 1300
+  - name: "Adamant pickaxe"
+    amount: 2
+    price: 3200
+  - name: "Rune pickaxe"
+    amount: 1
+    price: 32000

@@ -1,0 +1,11 @@
+---
+npc_id: 2805
+constant:
+  accessibility: 0
+  items:
+  - name: "bones"
+    minimum: 1
+    maximum: 1
+  - name: "feather"
+    minimum: 2
+    maximum: 9

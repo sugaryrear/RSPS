@@ -1,0 +1,15 @@
+---
+id: 213
+name: "Keldagrim Stonemason"
+restockTicks: 100
+items:
+  - name: "limestone brick"
+    amount: 1000
+  - name: "marble block"
+    amount: 20
+  - id: 8784
+    amount: 20
+  - id: 8788
+    amount: 10
+  - name: "condensed gold"
+    amount: 10

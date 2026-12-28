@@ -1,0 +1,44 @@
+[
+  {
+    "item": {
+      "id": 13346,
+      "amount": 1
+    },
+    "price": 25
+  },
+  {
+    "item": {
+      "id": 13346,
+      "amount": 2
+    },
+    "price": 50
+  },
+  {
+    "item": {
+      "id": 13346,
+      "amount": 5
+    },
+    "price": 100
+  },
+  {
+    "item": {
+      "id": 2403,
+      "amount": 1
+    },
+    "price": 200
+  },
+  {
+    "item": {
+      "id": 2396,
+      "amount": 1
+    },
+    "price": 350
+  },
+  {
+    "item": {
+      "id": 786,
+      "amount": 1
+    },
+    "price": 500
+  }
+]

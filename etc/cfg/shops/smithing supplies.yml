@@ -1,0 +1,36 @@
+---
+id: 50
+name: "Smithing Supplies"
+items:
+  - name: "dwarven stout"
+  - name: "hammer"
+  - name: "copper ore"
+    amount: 100
+  - name: "tin ore"
+    amount: 100
+  - name: "iron ore"
+    amount: 10
+  - name: "coal"
+    amount: 5
+  - name: "silver ore"
+    amount: 2
+  - name: "gold ore"
+    amount: 0
+  - name: "mithril ore"
+    amount: 0
+  - name: "adamantite ore"
+    amount: 0
+  - name: "runite ore"
+    amount: 0
+  - name: "bronze bar"
+    amount: 0
+  - name: "iron bar"
+    amount: 0
+  - name: "steel bar"
+    amount: 0
+  - name: "mithril bar"
+    amount: 0
+  - name: "adamantite bar"
+    amount: 0
+  - name: "runite bar"
+    amount: 0

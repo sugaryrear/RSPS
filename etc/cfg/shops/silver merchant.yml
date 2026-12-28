@@ -1,0 +1,9 @@
+id: 86
+name: "Silver Merchant"
+items:
+  - id: 1714 # Unstrung symbol
+    amount: 2
+  - id: 442 # Silver ore
+    amount: 1
+  - id: 2355 # Silver bar
+    amount: 1

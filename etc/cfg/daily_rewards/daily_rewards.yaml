@@ -1,0 +1,42 @@
+---
+identifier: "6_2026"
+date: [2026,6, 1]
+rewards:
+  - id: 995 #coins
+    amount: 100
+  - id: 995 #coins
+    amount: 500
+  - id: 21046 #Chest rate bonus
+    amount: 1
+  - id: 995
+    amount: 3000
+  - id: 6679 #mini mystery
+    amount: 1
+  - id: 22093 #Vote keys
+    amount: 1
+  - id: 6792 #Seren keys
+    amount: 3
+  - id: 692 #25k Nomad
+    amount: 1
+  - id: 4151 #whip
+    amount: 1
+  - id: 995 #coins
+    amount: 50000
+  - id: 6677 #mini Smb
+    amount: 1
+  - id: 2528 #lamps
+    amount: 1
+  - id: 20790 #Row (i1)
+    amount: 1
+  - id: 693 #50k Nomad
+    amount: 1
+  - id: 6678 #mini Umb
+    amount: 1
+  - id: 13302 #Wildyman chest keys
+    amount: 1
+  - id: 696 #250k Nomad
+    amount: 1
+  - id: 995 #coins
+    amount: 100000
+  - id: 6805 #Fortune spin
+    amount: 1

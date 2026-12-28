@@ -1,0 +1,88 @@
+---
+id: 48
+name: "Range Supplies"
+items:
+- name: "leather cowl"
+- name: "snakeskin bandana"
+  amount: 10
+- name: "archer helm"
+  amount: 5
+- name: "leather body"
+- name: "green dhide body"
+  amount: 10
+- name: "blue dhide body"
+  amount: 5
+- name: "red dhide body"
+  amount: 1
+- name: "black dhide body"
+  amount: 0
+- name: "leather chaps"
+- name: "snakeskin chaps"
+  amount: 10
+- name: "green dhide chaps"
+  amount: 10
+- name: "blue dhide chaps"
+  amount: 5
+- name: "red dhide chaps"
+  amount: 1
+- name: "black dhide chaps"
+  amount: 0
+- name: "leather vambraces"
+- name: "green dhide vamb"
+  amount: 10
+- name: "blue dhide vamb"
+  amount: 5
+- name: "red dhide vamb"
+  amount: 1
+- name: "black dhide vamb"
+  amount: 0
+- name: "snakeskin boots"
+  amount: 10
+- name: "snakeskin shield"
+  amount: 10
+- name: "green dhide shield"
+  amount: 10
+- name: "iron arrow"
+  amount: 1000
+- name: "steel arrow"
+  amount: 700
+- name: "mithril arrow"
+  amount: 400
+- name: "adamant arrow"
+  amount: 100
+- name: "shortbow"
+- name: "longbow"
+- name: "oak shortbow"
+  amount: 100
+- name: "oak longbow"
+  amount: 100
+- name: "willow shortbow"
+  amount: 50
+- name: "willow longbow"
+  amount: 50
+- name: "maple shortbow"
+  amount: 20
+- name: "maple longbow"
+  amount: 20
+- name: "yew shortbow"
+  amount: 10
+- name: "magic shortbow"
+  amount: 1
+- name: "magic longbow"
+  amount: 0
+- name: "iron bolts"
+  amount: 1000
+- name: "steel bolts"
+  amount: 700
+- name: "mithril bolts"
+  amount: 400
+- name: "adamant bolts"
+  amount: 1000
+- name: "iron knife"
+  amount: 1000
+- name: "mithril knife"
+  amount: 700
+- name: "adamant knife"
+  amount: 300
+- id: 11212
+  amount: 5000

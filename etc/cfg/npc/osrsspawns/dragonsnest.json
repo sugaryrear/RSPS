@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Red dragon",
+    "id": 247,
+    "x": 1260,
+    "y": 9505,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Red dragon",
+    "id": 247,
+    "x": 1253,
+    "y": 9500,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Red dragon",
+    "id": 247,
+    "x": 1258,
+    "y": 9495,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Red dragon",
+    "id": 247,
+    "x": 1255,
+    "y": 9490,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Red dragon",
+    "id": 247,
+    "x": 1260,
+    "y": 9500,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Baby blue dragon",
+    "id": 241,
+    "x": 1229,
+    "y": 9486,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Baby blue dragon",
+    "id": 241,
+    "x": 1235,
+    "y": 9485,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Blue dragon",
+    "id": 265,
+    "x": 1230,
+    "y": 9491,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Blue dragon",
+    "id": 265,
+    "x": 1233,
+    "y": 9497,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Blue dragon",
+    "id": 265,
+    "x": 1236,
+    "y": 9489,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Blue dragon",
+    "id": 265,
+    "x": 1238,
+    "y": 9500,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Blue dragon",
+    "id": 265,
+    "x": 1239,
+    "y": 9494,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Baby blue dragon",
+    "id": 241,
+    "x": 1229,
+    "y": 9486,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Baby blue dragon",
+    "id": 241,
+    "x": 1235,
+    "y": 9485,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

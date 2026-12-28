@@ -1,0 +1,108 @@
+npc_id: 6619
+
+constant:
+  accessibility: 0
+  items:
+    - item: 526 # Bones
+      minimum: 1
+      maximum: 1
+
+common:
+  accessibility: 16
+  items:
+    - item: 4697 # Smoke rune
+      minimum: 1
+      maximum: 30
+    - item: 2298 # Anchovy pizza noted
+      minimum: 1
+      maximum: 8
+    - item: 7946 # Monkfish
+      minimum: 1
+      maximum: 3
+    - item: 385 # Shark
+      minimum: 1
+      maximum: 1
+    - item: 2434 # Prayer potion(4)
+      minimum: 1
+      maximum: 1
+    - item: 995 # Coins
+      minimum: 600
+      maximum: 4000
+    - item: 1624 # Uncut sapphire noted
+      minimum: 1
+      maximum: 4
+    - item: 1622 # Uncut emerald noted
+      minimum: 1
+      maximum: 6
+    - item: 1452 # Chaos talisman
+      minimum: 1
+      maximum: 1
+    - item: 1462 # Nature talisman
+      minimum: 1
+      maximum: 1
+    - item: 7937 # Pure essence noted
+      minimum: 1
+      maximum: 250
+    - item: 246 # Wine of zamorak noted
+      minimum: 1
+      maximum: 10
+
+uncommon:
+  accessibility: 32
+  items:
+    - item: 10460 # Zamorak robe top
+      minimum: 1
+      maximum: 1
+    - item: 10468 # Zamorak robe legs
+      minimum: 1
+      maximum: 1
+    - item: 1392 # Battlestaff noted
+      minimum: 1
+      maximum: 5
+    - item: 2570 # Ring of life
+      minimum: 1
+      maximum: 1
+    - item: 3387 # Splitbark body
+      minimum: 1
+      maximum: 1
+    - item: 3389 # Splitbark legs
+      minimum: 1
+      maximum: 1
+    - item: 554 # Fire rune
+      minimum: 1
+      maximum: 250
+    - item: 562 # Chaos rune
+      minimum: 1
+      maximum: 175
+    - item: 565 # Blood rune
+      minimum: 1
+      maximum: 50
+    - item: 2486 # Grimy lantadyme noted
+      minimum: 1
+      maximum: 4
+
+
+super_rare:
+  accessibility: 128
+  items:
+    - item: 4675 # Ancient staff
+      minimum: 1
+      maximum: 1
+
+kinda_rare:
+  accessibility: 256
+  items:
+    - item: 11928 # Odium shard 1
+      minimum: 1
+      maximum: 1
+    - item: 11931 # Malediction shard 1
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  accessibility: 1000
+  items:
+    - item: 11995 # Pet chaos elemental
+      collection_log: true
+      minimum: 1
+      maximum: 1

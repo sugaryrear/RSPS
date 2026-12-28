@@ -1,0 +1,18 @@
+---
+id: 95
+name: "Ore Seller"
+items:
+  - name: "Copper ore"
+    amount: 100
+  - name: "Tin ore"
+    amount: 100
+  - name: "Iron ore"
+    amount: 100
+  - name: "Mithril ore"
+    amount: 100
+  - name: "Silver ore"
+    amount: 100
+  - name: "Gold ore"
+    amount: 100
+  - name: "Coal"
+    amount: 100

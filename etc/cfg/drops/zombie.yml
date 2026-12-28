@@ -1,0 +1,80 @@
+---
+npc_id:
+- 6462
+- 6465
+- 26
+- 27
+- 28
+- 29
+- 30
+- 31
+- 32
+- 33
+- 34
+- 35
+- 36
+- 37
+- 38
+- 39
+- 40
+- 41
+- 42
+- 64
+- 66
+
+constant:
+  accessibility: 0
+  items:
+    - name: "bones"
+      minimum: 1
+      maximum: 1
+
+common:
+  accessibility: 4
+  items:
+    - name: "bronze axe"
+      minimum: 1
+      maximum: 1
+    - name: "air rune"
+      minimum: 13
+      maximum: 13
+    - name: "bronze arrow"
+      minimum: 8
+      maximum: 8
+    - name: "fishing bait"
+      minimum: 5
+      maximum: 5
+    - name: "coins"
+      minimum: 18
+      maximum: 28
+
+uncommon:
+  accessibility: 32
+  items:
+    - name: "bronze med helm"
+      minimum: 1
+      maximum: 1
+    - name: "bronze longsword"
+      minimum: 1
+      maximum: 1
+    - name: "iron axe"
+      minimum: 1
+      maximum: 1
+    - name: "nature rune"
+      minimum: 6
+      maximum: 6
+
+kinda_rare:
+  accessibility: 4
+  items:
+    - name: "zombie bone"
+      minimum: 1
+      maximum: 1
+
+super_rare:
+  accessibility: 5000
+  items:
+    - name: "zombie champion scroll"
+      minimum: 1
+      maximum: 1
+

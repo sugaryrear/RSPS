@@ -1,0 +1,181 @@
+---
+npc_id:
+- 2042
+- 2043
+- 2044
+
+constant:
+  accessibility: 0
+  items:
+    - item: 12934 # Zulrah's scales
+      minimum: 100
+      maximum: 299
+      collection_log: true
+common:
+  accessibility: 12
+  items:
+    - item: 560 # Death rune
+      minimum: 250
+      maximum: 250
+    - item: 563 # Law rune
+      minimum: 200
+      maximum: 200
+    - item: 562 # Chaos rune
+      minimum: 400
+      maximum: 400
+    - item: 6290 # Snakeskin noted
+      minimum: 35
+      maximum: 35
+    - item: 452 # Runite ore noted
+      minimum: 2
+      maximum: 2
+
+uncommon:
+  accessibility: 25
+  items:
+    - item: 1392 # Battlestaff noted
+      minimum: 10
+      maximum: 10
+    - item: 1780 # Flax noted
+      minimum: 1000
+      maximum: 1000
+    - item: 7937 # Pure essence noted
+      minimum: 1500
+      maximum: 1500
+    - item: 1516 # Yew logs noted
+      minimum: 35
+      maximum: 35
+    - item: 12938 # Zul-andra teleport
+      minimum: 1
+      maximum: 4
+    - item: 12934 # Zulrah's scales
+      minimum: 500
+      maximum: 500
+
+very_uncommon:
+  accessibility: 31
+  items:
+    - item: 5953 # Antidote(p++) noted
+      minimum: 10
+      maximum: 10
+    - item: 9193 # Dragon bolt tips
+      minimum: 12
+      maximum: 12
+    - item: 2362 # Adamantite bar noted
+      minimum: 20
+      maximum: 20
+    - item: 454 # Coal noted
+      minimum: 200
+      maximum: 200
+    - item: 537 # Dragon bones noted
+      minimum: 12
+      maximum: 12
+    - item: 8836 # Mahogany logs noted
+      minimum: 50
+      maximum: 50
+
+kinda_rare:
+  accessibility: 42
+  items:
+    - item: 5289 # Palm tree seed
+      minimum: 1
+      maximum: 1
+    - item: 5288 # Papaya tree seed
+      minimum: 3
+      maximum: 3
+    - item: 5290 # Calquat tree seed
+      minimum: 2
+      maximum: 2
+    - item: 1988 # Grapes noted
+      minimum: 250
+      maximum: 250
+    - item: 5975 # Coconut noted
+      minimum: 20
+      maximum: 20
+super_rare:
+  accessibility: 100
+  items:
+    - item: 1149 # Dragon med helm
+      minimum: 1
+      maximum: 1
+    - item: 3204 # Dragon halberd
+      minimum: 1
+      maximum: 1
+    - item: 3001 # Clean snapdragon noted
+      minimum: 10
+      maximum: 10
+    - item: 268 # Clean dwarf weed noted
+      minimum: 30
+      maximum: 30
+    - item: 2999 # Clean toadflax noted
+      minimum: 25
+      maximum: 25
+    - item: 220 # Torstol noted
+      minimum: 10
+      maximum: 10
+    - item: 5316 # Magic seed
+      minimum: 1
+      maximum: 1
+    - item: 5296 # Toadflax seed
+      minimum: 2
+      maximum: 2
+    - item: 5300 # Snapdragon seed
+      minimum: 1
+      maximum: 1
+    - item: 5303 # Dwarf weed seed
+      minimum: 2
+      maximum: 2
+    - item: 5304 # Torstol seed
+      minimum: 1
+      maximum: 1
+    - item: 5317 # Spirit seed
+      minimum: 1
+      maximum: 1
+    - item: 384 # Raw shark noted
+      minimum: 35
+      maximum: 35
+    - item: 392 # Manta ray noted
+      minimum: 35
+      maximum: 35
+    - item: 1939 # Swamp tar
+      minimum: 1000
+      maximum: 1000
+
+# COLLECTION LOG ITEMS ONLY BELOW
+# Mirrored scales + teleport here so they live in log-enabled policies too.
+rare:
+  accessibility: 600
+  items:
+    - item: 12922 # Tanzanite fang
+      minimum: 1
+      maximum: 1
+    - item: 12932 # Magic fang
+      minimum: 1
+      maximum: 1
+    - item: 12927 # Serpentine visage
+      minimum: 1
+      maximum: 1
+    - item: 6571 # Uncut onyx
+      minimum: 1
+      maximum: 1
+      collection_log: true
+very_rare:
+  accessibility: 1500
+  items:
+    - item: 12936 # Jar of swamp
+      minimum: 1
+      maximum: 1
+    - item: 13200 # Tanzanite mutagen
+      minimum: 1
+      maximum: 1
+    - item: 13201 # Magma mutagen
+      minimum: 1
+      maximum: 1
+      collection_log: true
+extremely_rare:
+  accessibility: 4000
+  items:
+    - item: 12921 # Pet snakeling
+      minimum: 1
+      maximum: 1
+      collection_log: true

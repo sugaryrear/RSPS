@@ -1,0 +1,59 @@
+---
+npc_id:
+- 3428
+- 3429
+constant:
+  # True Always drops
+  accessibility: 0
+  items:
+    - item: 526  # Bones
+      minimum: 1
+      maximum: 1
+
+common:
+  # avg denom 33.2 / 6 items → accessibility 6  (each item ≈ 1/33.2)
+  accessibility: 6
+  items:
+    - item: 555  # Water rune
+      minimum: 70
+      maximum: 70
+    - item: 561  # Nature rune
+      minimum: 12
+      maximum: 12
+    - item: 1135  # Green d'hide body
+      minimum: 1
+      maximum: 1
+    - item: 13480  # Ensouled elf head
+      minimum: 1
+      maximum: 1
+    - item: 1099  # Green d'hide chaps
+      minimum: 1
+      maximum: 1
+    - item: 563  # Law rune
+      minimum: 2
+      maximum: 2
+
+uncommon:
+  # avg denom 64.0 / 1 items → accessibility 64  (each item ≈ 1/64.0)
+  accessibility: 64
+  items:
+    - item: 1285  # Mithril spear
+      minimum: 1
+      maximum: 1
+
+very_uncommon:
+  # avg denom 128.0 / 5 items → accessibility 26  (each item ≈ 1/128.0)
+  accessibility: 26
+  items:
+    - item: 1197  # Mithril kiteshield
+      minimum: 1
+      maximum: 1
+    - item: 1161  # Adamant full helm
+      minimum: 1
+      maximum: 1
+    - item: 1213  # Rune dagger
+      minimum: 1
+      maximum: 1
+    - item: 554  # Fire rune
+      minimum: 37
+      maximum: 37

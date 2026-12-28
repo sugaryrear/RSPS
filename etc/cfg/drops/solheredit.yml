@@ -1,0 +1,86 @@
+---
+npc_id: 12821
+constant:
+  accessibility: 0
+  items:
+    - name: "sunfire splinters"
+      minimum: 1
+      maximum: 100
+common:
+  accessibility: 1
+  items:
+    - name: "monkfish"
+      minimum: 3
+      maximum: 3
+    - name: "anchovy pizza noted"
+      minimum: 8
+      maximum: 18
+    - name: "shark"
+      minimum: 1
+      maximum: 1
+    - name: "coins"
+      minimum: 600
+      maximum: 150000
+    - name: "pure essence noted"
+      minimum: 250
+      maximum: 550
+    - name: "uncut sapphire noted"
+      minimum: 4
+      maximum: 25
+    - name: "uncut emerald noted"
+      minimum: 6
+      maximum: 45
+uncommon:
+  accessibility: 5
+  items:
+    - name: "zamorak monk bottom"
+      minimum: 1
+      maximum: 1
+    - name: "zamorak monk top"
+      minimum: 1
+      maximum: 1
+    - name: "splitbark body"
+      minimum: 1
+      maximum: 1
+    - name: "splitbark legs"
+      minimum: 1
+      maximum: 1
+    - name: "fire rune"
+      minimum: 250
+      maximum: 500
+    - name: "chaos rune"
+      minimum: 175
+      maximum: 475
+    - name: "blood rune"
+      minimum: 50
+      maximum: 300
+    - name: "grimy lantadyme noted"
+      minimum: 4
+      maximum: 15
+very_rare:
+  accessibility: 100
+  items:
+    - name: "dizanas quiver"
+      minimum: 1
+      maximum: 1
+    - name: "echo crystal"
+      maximum: 1
+      minimum: 1
+    - name: "tonalztics of ralos"
+      maximum: 1
+      minimum: 1
+    - name: "sunfire fanatic helm"
+      maximum: 1
+      minimum: 1
+    - name: "sunfire fanatic chausses"
+      maximum: 1
+      minimum: 1
+    - name: "sunfire fanatic cuirass"
+      maximum: 1
+      minimum: 1
+extremely_rare:
+  accessibility: 10000
+  items:
+    - name: "smol heredit"
+      minimum: 1
+      maximum: 1

@@ -1,0 +1,178 @@
+---
+npc_id: 12214
+
+constant:
+  # OSRS table lists this as Always. If this NPC file is for normal Leviathan only and you only want
+  # this from awakened kills, remove this constant block or move it to the awakened Leviathan npc id.
+  accessibility: 0
+  items:
+    - item: 28336 # Ancient blood ornament kit
+      minimum: 1
+      maximum: 1
+
+common:
+  # Supplies: three 1/5.4 drops => average denominator = 5.4 -> 5.
+  accessibility: 5
+  items:
+    - item: 139 # Prayer potion(3)
+      minimum: 1
+      maximum: 1
+    - item: 171 # Ranging potion(2)
+      minimum: 1
+      maximum: 1
+    - item: 397 # Sea turtle
+      minimum: 3
+      maximum: 4
+
+uncommon:
+  # Six 1/12.5 drops => average denominator = 12.5 -> 13.
+  accessibility: 13
+  items:
+    - item: 454 # Coal noted
+      minimum: 195
+      maximum: 292
+    - item: 445 # Gold ore noted
+      minimum: 67
+      maximum: 101
+    - item: 19582 # Dragon javelin tips
+      minimum: 54
+      maximum: 81
+    - item: 13441 # Anglerfish
+      minimum: 4
+      maximum: 6
+    - item: 892 # Rune arrow
+      minimum: 54
+      maximum: 81
+    - item: 4697 # Smoke rune
+      minimum: 300
+      maximum: 450
+
+very_uncommon:
+  # Two 1/20 drops => average denominator = 20.
+  accessibility: 20
+  items:
+    - item: 1620 # Uncut ruby noted
+      minimum: 37
+      maximum: 56
+    - item: 1618 # Uncut diamond noted
+      minimum: 37
+      maximum: 56
+
+kinda_rare:
+  # Three 1/50 drops. Brimstone key intentionally ignored.
+  accessibility: 50
+  items:
+    - item: 452 # Runite ore noted
+      minimum: 27
+      maximum: 40
+    - item: 21930 # Dragon bolts (unf)
+      minimum: 150
+      maximum: 225
+    - item: 566 # Soul rune
+      minimum: 600
+      maximum: 900
+
+super_rare:
+  # Fourteen 1/100 drops => average denominator = 100.
+  # Clue scrolls and Brimstone key intentionally ignored.
+  accessibility: 100
+  items:
+    - item: 30771 # Aether catalyst
+      minimum: 1500
+      maximum: 2250
+    - item: 441 # Iron ore noted
+      minimum: 57
+      maximum: 85
+    - item: 443 # Silver ore noted
+      minimum: 57
+      maximum: 85
+    - item: 450 # Adamantite ore noted
+      minimum: 57
+      maximum: 85
+    - item: 1608 # Sapphire noted
+      minimum: 25
+      maximum: 38
+    - item: 1606 # Emerald noted
+      minimum: 25
+      maximum: 38
+    - item: 1604 # Ruby noted
+      minimum: 25
+      maximum: 38
+    - item: 9194 # Onyx bolt tips
+      minimum: 90
+      maximum: 135
+    - item: 390 # Raw manta ray noted
+      minimum: 180
+      maximum: 270
+    - item: 882 # Bronze arrow
+      minimum: 63
+      maximum: 94
+    - item: 888 # Mithril arrow
+      minimum: 63
+      maximum: 94
+    - item: 890 # Adamant arrow
+      minimum: 63
+      maximum: 94
+    - item: 559 # Body rune
+      minimum: 180
+      maximum: 270
+    - item: 557 # Earth rune
+      minimum: 180
+      maximum: 270
+
+# COLLECTION LOG ITEMS ONLY BELOW
+# Collection log only auto-counts non-constant drops in rare, very_rare, and extremely_rare.
+rare:
+  # Average denominator: (25.8 + 53.6 + 206 + 256) / 4 = 135.35 -> 135.
+  accessibility: 135
+  items:
+    - item: 28332 # Scarred tablet
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 28334 # Awakener's orb
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 28274 # Smoke quartz
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 28276 # Chromium ingot
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  # Average denominator: (768 + 768) / 2 = 768.
+  accessibility: 768
+  items:
+    - item: 28283 # Venator vestige
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 28325 # Leviathan's lure
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  # Average denominator: (2304 + 2304 + 2304 + 2500) / 4 = 2353.
+  accessibility: 2353
+  items:
+    - item: 26241 # Virtus mask
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 26243 # Virtus robe top
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 26245 # Virtus robe bottom
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 28252 # Lil'viathan
+      collection_log: true
+      minimum: 1
+      maximum: 1

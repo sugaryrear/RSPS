@@ -1,0 +1,21 @@
+id: 44
+name: "Slayer Point Rewards"
+items:
+  - name: "slayer ring 8"
+    price: 75
+  - name: "broad bolts"
+    price: 35
+  - name: "broad arrows"
+    price: 35
+  - name: "herb sack"
+    price: 750
+  - name: "rune pouch"
+    price: 750
+  - name: "looting bag"
+    price: 10
+  - name: "salve amulet"
+    price: 800
+  - name: "scroll of imbuing"
+    price: 50
+  - name: "bonecrusher necklace"
+    price: 500

@@ -1,0 +1,159 @@
+npc_id: 6610
+
+constant:
+  accessibility: 0
+  items:
+    - item: 532 # Big bones
+      minimum: 1
+      maximum: 1
+
+uncommon:
+  accessibility: 13
+  items:
+    - item: 995 # Coins
+      minimum: 50000
+      maximum: 50000
+
+very_uncommon:
+  accessibility: 18
+  items:
+    - item: 1276 # Rune pickaxe noted
+      minimum: 1
+      maximum: 5
+    - item: 562 # Chaos rune
+      minimum: 1
+      maximum: 500
+    - item: 560 # Death rune
+      minimum: 1
+      maximum: 700
+    - item: 565 # Blood rune
+      minimum: 1
+      maximum: 900
+    - item: 1618 # Uncut diamond noted
+      minimum: 1
+      maximum: 35
+    - item: 24595 # Blighted Karambwan
+      minimum: 5
+      maximum: 6
+    - item: 171 # Ranging potion(2)
+      minimum: 2
+      maximum: 3
+    - item: 12699 # Super combat potion(2)
+      minimum: 2
+      maximum: 3
+
+kinda_rare:
+  accessibility: 32
+  items:
+    - item: 445 # Gold ore noted
+      minimum: 1
+      maximum: 675
+    - item: 11937 # Dark crab noted
+      minimum: 1
+      maximum: 50
+    - item: 9243 # Diamond bolts (e)
+      minimum: 1
+      maximum: 300
+    - item: 868 # Rune knife
+      minimum: 1
+      maximum: 150
+    - item: 9194 # Onyx bolt tips
+      minimum: 1
+      maximum: 150
+    - item: 226 # Limpwurt root noted
+      minimum: 1
+      maximum: 100
+    - item: 3025 # Super restore(4) noted
+      minimum: 1
+      maximum: 10
+    - item: 2 # Cannonball
+      minimum: 1
+      maximum: 600
+    - item: 6035 # Super compost noted
+      minimum: 1
+      maximum: 225
+    - item: 811 # Rune dart
+      minimum: 1
+      maximum: 150
+    - item: 224 # Red spiders' eggs noted
+      minimum: 1
+      maximum: 500
+    - item: 1216 # Dragon dagger noted
+      minimum: 1
+      maximum: 6
+    - item: 1406 # Mystic air staff noted
+      minimum: 1
+      maximum: 4
+    - item: 1080 # Rune platelegs noted
+      minimum: 1
+      maximum: 4
+    - item: 1186 # Rune sq shield noted
+      minimum: 1
+      maximum: 4
+    - item: 1632 # Uncut dragonstone noted
+      minimum: 1
+      maximum: 5
+
+super_rare:
+  accessibility: 126
+  items:
+    - item: 208 # Grimy ranarr noted
+      minimum: 1
+      maximum: 45
+    - item: 3050 # Grimy toadflax noted
+      minimum: 1
+      maximum: 45
+    - item: 3052 # Grimy snapdragon noted
+      minimum: 1
+      maximum: 150
+    - item: 1620 # Uncut ruby noted
+      minimum: 1
+      maximum: 75
+    - item: 24592 # Blighted Anglerfish
+      minimum: 1
+      maximum: 100
+    - item: 5315 # Yew seed
+      minimum: 1
+      maximum: 1
+    - item: 5316 # Magic seed
+      minimum: 1
+      maximum: 1
+    - item: 5289 # Palm tree seed
+      minimum: 1
+      maximum: 1
+# COLLECTION LOG ITEMS ONLY BELOW
+rare:
+  accessibility: 236
+  items:
+    - item: 12797 # Dragon pickaxe
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 7158 # Dragon 2h sword
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 27670 # Fangs of venenatis
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  accessibility: 436
+  items:
+    - item: 27687 # Voidwaker gem
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 12605 # Treasonous ring
+      collection_log: true
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  accessibility: 1500
+  items:
+    - item: 13177 # Venenatis spiderling
+      collection_log: true
+      minimum: 1
+      maximum: 1

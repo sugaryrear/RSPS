@@ -1,0 +1,58 @@
+[
+
+  {
+    "name": "Rewards Guardian",
+    "id": 5984,
+    "x": 3363,
+    "y": 3317,
+    "z": 1,
+    "direction": "S",
+    "walkRange": 3
+  },
+
+  {
+    "name": "Entrance Guardian",
+    "id": 5978,
+    "x": 3363,
+    "y": 3303,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Charmed Warrior",
+    "id": 5985,
+    "x": 3362,
+    "y": 3304,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Flying Book",
+    "id": 5976,
+    "x": 3365,
+    "y": 3307,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Flying Book",
+    "id": 5975,
+    "x": 3368,
+    "y": 3305,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  },
+  {
+    "name": "Charmed Warrior",
+    "id": 5988,
+    "x": 3363,
+    "y": 3318,
+    "z": 0,
+    "direction": "S",
+    "walkRange": 3
+  }
+]

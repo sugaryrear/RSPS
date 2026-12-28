@@ -1,0 +1,10 @@
+---
+id: 200
+name: "Warrior Guild Potion Shop"
+items:
+  - name: "strength potion3"
+    amount: 10
+  - name: "attack potion3"
+    amount: 10
+  - name: "defence potion3"
+    amount: 10

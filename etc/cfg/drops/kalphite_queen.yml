@@ -1,0 +1,134 @@
+---
+npc_id:
+  - 965
+constant:
+  accessibility: 0
+  items: []
+
+common:
+  accessibility: 1
+  items:
+    - name: "wine of zamorak"
+      minimum: 60
+      maximum: 60
+    - name: "potato cactus"
+      minimum: 100
+      maximum: 100
+    - name: "death rune"
+      minimum: 150
+      maximum: 150
+    - name: "blood rune"
+      minimum: 100
+      maximum: 100
+    - name: "ensouled kalphite head"
+      minimum: 1
+      maximum: 1
+
+uncommon:
+  accessibility: 29
+  items:
+    - name: "battlestaff"
+      minimum: 10
+      maximum: 10
+    - name: "coins"
+      minimum: 15000
+      maximum: 20000
+    - name: "grapes"
+      minimum: 100
+      maximum: 100
+    - name: "weapon poison 2"
+      minimum: 5
+      maximum: 5
+    - name: "runite bar"
+      minimum: 3
+      maximum: 3
+    - name: "mithril arrow"
+      minimum: 500
+      maximum: 500
+    - name: "rune chainbody"
+      minimum: 1
+      maximum: 1
+    - name: "red dhide body"
+      minimum: 1
+      maximum: 1
+    - name: "RUNE_KNIFEPPLUS"
+      minimum: 25
+      maximum: 25
+    - name: "torstol seed"
+      minimum: 2
+      maximum: 2
+    - name: "bucket of sand"
+      minimum: 100
+      maximum: 100
+    - name: "gold ore"
+      minimum: 250
+      maximum: 250
+    - name: "magic logs"
+      minimum: 60
+      maximum: 60
+    - name: "lava battlestaff"
+      minimum: 1
+      maximum: 1
+    - name: "rune arrow"
+      minimum: 250
+      maximum: 250
+    - name: "grimy toadflax"
+      minimum: 25
+      maximum: 25
+    - name: "grimy ranarr weed"
+      minimum: 25
+      maximum: 25
+    - name: "grimy snapdragon"
+      minimum: 25
+      maximum: 25
+    - name: "grimy torstol"
+      minimum: 25
+      maximum: 25
+    - name: "watermelon seed"
+      minimum: 25
+      maximum: 25
+    - name: "papaya tree seed"
+      minimum: 2
+      maximum: 2
+    - name: "palm tree seed"
+      minimum: 2
+      maximum: 2
+    - name: "magic seed"
+      minimum: 2
+      maximum: 2
+    - name: "uncut emerald"
+      minimum: 25
+      maximum: 25
+    - name: "uncut ruby"
+      minimum: 25
+      maximum: 25
+    - name: "uncut diamond"
+      minimum: 25
+      maximum: 25
+    - name: "cactus spine"
+      minimum: 10
+      maximum: 10
+kinda_rare:
+  accessibility: 100
+  items:
+    - item: 25979
+      minimum: 1
+      maximum: 1
+very_rare:
+  accessibility: 192
+  items:
+    - name: "dragon chainbody"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "dragon 2h sword"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+extremely_rare:
+  accessibility: 3000
+  items:
+    - item: 12647
+      minimum: 1
+      maximum: 1
+      collection_log: true

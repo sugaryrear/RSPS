@@ -1,0 +1,43 @@
+---
+id: 122
+name: "Walmart"
+items:
+  - name: "enchanted gem"
+  - name: "chronicle"
+    amount: 2000000000
+  - name: "pot"
+    amount: 5
+  - name: "jug"
+    amount: 2
+  - name: "empty jug pack"
+    amount: 5
+  - name: "shears"
+    amount: 2
+  - name: "knife"
+    amount: 5
+  - name: "bucket"
+    amount: 3
+  - name: "bowl"
+    amount: 2
+  - name: "cake tin"
+    amount: 2
+  - name: "tinderbox"
+    amount: 2
+  - name: "chisel"
+    amount: 2
+  - name: "spade"
+    amount: 2
+  - name: "hammer"
+    amount: 2
+  - name: "mith grapple"
+    amount: 1
+  - name: "rope"
+    amount: 5
+  - name: "steel nails"
+    amount: 100
+  - name: "molten glass"
+    amount: 100
+  - name: "swamp tar"
+    amount: 100
+  - name: "plank"
+    amount: 100

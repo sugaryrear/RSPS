@@ -1,0 +1,205 @@
+---
+npc_id: 7940
+constant:
+  accessibility: 0
+  items:
+    - name: "revenant ether"
+      minimum: 2
+      maximum: 24
+      collection_log: true
+
+common:
+  accessibility: 6
+  items:
+    - name: "bracelet of ethereum uncharged"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "blighted entangle sack"
+      minimum: 1
+      maximum: 10
+    - name: "blighted manta ray"
+      minimum: 1
+      maximum: 2
+    - name: "blighted anglerfish"
+      minimum: 1
+      maximum: 2
+    - name: "blighted ancient ice sack"
+      minimum: 1
+      maximum: 10
+    - name: "blighted teleport spell sack"
+      minimum: 1
+      maximum: 10
+    - name: "blighted vengeance sack"
+      minimum: 1
+      maximum: 10
+    - name: "blighted karambwan"
+      minimum: 1
+      maximum: 2
+
+uncommon:
+  accessibility: 17
+  items:
+    - name: "revenant cave teleport"
+      minimum: 1
+      maximum: 5
+      collection_log: true
+    - name: "battlestaff"
+      minimum: 4
+      maximum: 4
+    - name: "law rune"
+      minimum: 20
+      maximum: 45
+    - name: "death rune"
+      minimum: 30
+      maximum: 60
+    - name: "blood rune"
+      minimum: 50
+      maximum: 100
+    - name: "coal"
+      minimum: 30
+      maximum: 60
+    - name: "adamantite bar"
+      minimum: 4
+      maximum: 6
+    - name: "blighted manta ray"
+      minimum: 10
+      maximum: 15
+    - name: "runite ore"
+      minimum: 2
+      maximum: 4
+    - name: "black dragonhide"
+      minimum: 4
+      maximum: 4
+    - name: "yew logs"
+      minimum: 20
+      maximum: 40
+    - name: "blighted super restore4"
+      minimum: 1
+      maximum: 3
+    - name: "runite bar"
+      minimum: 2
+      maximum: 3
+    - name: "mahogany plank"
+      minimum: 8
+      maximum: 16
+    - name: "dragonstone bolt tips"
+      minimum: 20
+      maximum: 40
+    - name: "onyx bolt tips"
+      minimum: 3
+      maximum: 6
+
+very_uncommon:
+  accessibility: 50
+  items:
+    - name: "rune full helm"
+      minimum: 2
+      maximum: 2
+    - name: "rune platebody"
+      minimum: 2
+      maximum: 2
+    - name: "rune platelegs"
+      minimum: 2
+      maximum: 2
+    - name: "rune kiteshield"
+      minimum: 2
+      maximum: 2
+    - name: "rune warhammer"
+      minimum: 2
+      maximum: 2
+    - name: "magic logs"
+      minimum: 8
+      maximum: 16
+
+not_that_rare:
+  accessibility: 100
+  items:
+    - name: "dragon dagger"
+      minimum: 2
+      maximum: 2
+    - name: "dragon longsword"
+      minimum: 2
+      maximum: 2
+    - name: "uncut dragonstone"
+      minimum: 2
+      maximum: 5
+
+rare:
+  accessibility: 200
+  items:
+    - name: "dragon platelegs"
+      minimum: 1
+      maximum: 2
+    - name: "dragon plateskirt"
+      minimum: 1
+      maximum: 2
+    - name: "ancient emblem"
+      minimum: 1
+      maximum: 1
+      collection_log: true    # 1/4400 unskulled, 1/1133 skulled
+
+kinda_rare:
+  accessibility: 615
+  items:
+    - name: "dragon med helm"
+      minimum: 1
+      maximum: 1
+    - name: "ancient totem"
+      minimum: 1
+      maximum: 1
+      collection_log: true    # 1/2000 unskulled, 1/1100 skulled
+
+super_rare:
+  accessibility: 2000
+  items:
+    - name: "yew seed"
+      minimum: 2
+      maximum: 6
+    - name: "magic seed"
+      minimum: 2
+      maximum: 6
+    - name: "ancient crystal"
+      minimum: 1
+      maximum: 1
+      collection_log: true    # 1/2667 unskulled, 1/1467 skulled
+    - name: "ancient statuette"
+      minimum: 1
+      maximum: 1
+      collection_log: true    # 1/4000 unskulled, 1/2200 skulled
+
+very_rare:
+  accessibility: 5333
+  items:
+    - name: "amulet of avarice"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "craws bow u"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "thammarons sceptre u"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "viggoras chainmace u"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+    - name: "ancient medallion"
+      minimum: 1
+      maximum: 1
+      collection_log: true    # 1/8000 unskulled, 1/4400 skulled
+    - name: "ancient effigy"
+      minimum: 1
+      maximum: 1
+      collection_log: true    # 1/8000 unskulled, 1/4400 skulled
+
+extremely_rare:
+  accessibility: 16000
+  items:
+    - name: "ancient relic"
+      minimum: 1
+      maximum: 1
+      collection_log: true    # 1/16000 unskulled, 1/8800 skulled (adjusted for your system)

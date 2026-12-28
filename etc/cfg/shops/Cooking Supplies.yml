@@ -1,0 +1,22 @@
+---
+id: 52
+name: "Cooking Supplies"
+items:
+  - name: "bowl"
+  - name: "pot"
+  - name: "bread dough"
+  - name: "knife"
+  - name: "pie dish"
+  - name: "cake tin"
+  - name: "jug"
+  - name: "empty bucket"
+  - name: "pot of flour"
+    amount: 5
+  - name: "bucket of water"
+    amount: 0
+  - name: "bucket of milk"
+    amount: 0
+  - name: "cheese"
+    amount: 5
+  - name: "bread"
+    amount: 5

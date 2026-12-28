@@ -1,0 +1,27 @@
+id: 63
+name: "Horvik's Armour Shop"
+items:
+  - id: 1103 # Bronze chainbody
+    amount: 5
+  - id: 1117 # Bronze platebody
+    amount: 3
+  - id: 1101 # Iron chainbody
+    amount: 3
+  - id: 1067 # Iron platelegs
+    amount: 1
+  - id: 1115 # Iron platebody
+    amount: 1
+  - id: 1105 # Steel chainbody
+    amount: 3
+  - id: 1097 # Studded chaps
+    amount: 1
+  - id: 1133 # Studded body
+    amount: 1
+  - id: 1109 # Mithril chainbody
+    amount: 1
+  - id: 1119 # Steel platebody
+    amount: 1
+  - id: 1125 # Black platebody
+    amount: 1
+  - id: 1121 # Mithril platebody
+    amount: 1

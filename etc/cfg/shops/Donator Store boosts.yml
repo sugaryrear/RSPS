@@ -1,0 +1,14 @@
+---
+id: 212
+name: "Donator Store"
+items:
+  - id: 33256 #Coin flip!
+    price: 5
+  - id: 29631 #Inf overload
+    price: 5
+  - id: 30137 #rage potion
+    price: 5
+  - id: 21034 #scroll of rigour
+    price: 5
+  - id: 21079 #scroll of augury
+    price: 5

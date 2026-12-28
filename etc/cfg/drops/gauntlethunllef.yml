@@ -1,0 +1,113 @@
+---
+npc_id:
+  - 9024
+  - 9021
+  - 9023
+  - 9022
+constant:
+  accessibility: 0
+  items:
+    - item: 23866 # Crystal shards
+      minimum: 5
+      maximum: 9
+
+common:
+  accessibility: 12
+  items:
+    - item: 1164 # Rune full helm noted
+      minimum: 2
+      maximum: 4
+    - item: 1114 # Rune chainbody noted
+      minimum: 1
+      maximum: 2
+    - item: 1128 # Rune platebody noted
+      minimum: 1
+      maximum: 2
+    - item: 1080 # Rune platelegs noted
+      minimum: 1
+      maximum: 2
+    - item: 1094 # Rune plateskirt noted
+      minimum: 1
+      maximum: 2
+    - item: 3203 # Rune halberd noted
+      minimum: 1
+      maximum: 2
+    - item: 1276 # Rune pickaxe noted
+      minimum: 1
+      maximum: 2
+    - item: 3205 # Dragon halberd noted
+      minimum: 1
+      maximum: 1
+    - item: 564 # Cosmic rune
+      minimum: 160
+      maximum: 240
+    - item: 561 # Nature rune
+      minimum: 100
+      maximum: 140
+    - item: 563 # Law rune
+      minimum: 80
+      maximum: 140
+    - item: 562 # Chaos rune
+      minimum: 180
+      maximum: 300
+    - item: 560 # Death rune
+      minimum: 100
+      maximum: 160
+    - item: 565 # Blood rune
+      minimum: 80
+      maximum: 140
+    - item: 888 # Mithril arrow
+      minimum: 800
+      maximum: 1200
+    - item: 890 # Adamant arrow
+      minimum: 400
+      maximum: 600
+    - item: 892 # Rune arrow
+      minimum: 200
+      maximum: 300
+    - item: 11212 # Dragon arrow
+      minimum: 30
+      maximum: 85
+    - item: 1624 # Uncut sapphire noted
+      minimum: 20
+      maximum: 60
+    - item: 1622 # Uncut emerald noted
+      minimum: 10
+      maximum: 50
+    - item: 1620 # Uncut ruby noted
+      minimum: 5
+      maximum: 30
+    - item: 1618 # Uncut diamond noted
+      minimum: 3
+      maximum: 7
+    - item: 1392 # Battlestaff noted
+      minimum: 4
+      maximum: 8
+    - item: 995 # Coins
+      minimum: 20000
+      maximum: 80000
+
+# COLLECTION LOG ITEMS ONLY BELOW
+rare:
+  accessibility: 120
+  items:
+    - item: 4207 # Crystal weapon seed
+      minimum: 1
+      maximum: 1
+    - item: 23956 # Crystal armour seed
+      minimum: 1
+      maximum: 1
+
+very_rare:
+  accessibility: 2000
+  items:
+    - item: 25859 # Enhanced crystal weapon seed
+      minimum: 1
+      maximum: 1
+
+extremely_rare:
+  accessibility: 2000
+  items:
+    - item: 23757 # Youngllef
+      minimum: 1
+      maximum: 1

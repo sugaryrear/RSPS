@@ -1,0 +1,120 @@
+---
+npc_id: 8031
+constant:
+  accessibility: 0
+  items:
+    - name: "dragon bones"
+      minimum: 1
+      maximum: 1
+    - name: "runite bar"
+      minimum: 1
+      maximum: 1
+common:
+  # Average denominator: (8.467 + 11.55) / 2 = 10 -> 10
+  accessibility: 10
+  items:
+    - name: "rune javelin heads"
+      minimum: 20
+      maximum: 30
+    - name: "runite bolts unf"
+      minimum: 20
+      maximum: 30
+uncommon:
+  # Average denominator: (14.11 + 15.88 + 15.88 + 15.88) / 4 = 15.4 -> 15
+  accessibility: 15
+  items:
+    - name: "rune platebody"
+      minimum: 1
+      maximum: 1
+    - name: "rune longsword"
+      minimum: 1
+      maximum: 1
+    - name: "rune arrow"
+      minimum: 30
+      maximum: 40
+    - name: "wrath rune"
+      minimum: 30
+      maximum: 50
+very_uncommon:
+  # Average denominator: (18.14 + 18.14 + 18.14 + 18.14 + 18.14 + 18.14) / 6 = 18.14 -> 18
+  accessibility: 18
+  items:
+    - name: "rune mace"
+      minimum: 1
+      maximum: 1
+    - name: "rune scimitar"
+      minimum: 1
+      maximum: 1
+    - name: "rune warhammer"
+      minimum: 1
+      maximum: 1
+    - name: "chaos rune"
+      minimum: 75
+      maximum: 150
+    - name: "death rune"
+      minimum: 50
+      maximum: 100
+    - name: "dragonstone"
+      minimum: 1
+      maximum: 1
+not_that_rare:
+  # Average denominator: (21.17 + 21.17) / 2 = 21.17 -> 21
+  accessibility: 21
+  items:
+    - name: "rune platelegs"
+      minimum: 1
+      maximum: 1
+    - name: "runite ore"
+      minimum: 2
+      maximum: 5
+kinda_rare:
+  # Single item at 1/25.4
+  accessibility: 25
+  items:
+    - name: "dragon javelin heads"
+      minimum: 30
+      maximum: 40
+rare:
+  # Average denominator: (127 + 127 + 127 + 127 + 127) / 5 = 127
+  accessibility: 127
+  items:
+    - name: "dragon platelegs"
+      minimum: 1
+      maximum: 1
+    - name: "dragon plateskirt"
+      minimum: 1
+      maximum: 1
+    - name: "dragon med helm"
+      minimum: 1
+      maximum: 1
+    - name: "dragon bolts unf"
+      minimum: 20
+      maximum: 40
+    - name: "wrath talisman"
+      minimum: 1
+      maximum: 1
+very_rare:
+  # Single item at 1/800
+  accessibility: 800
+  items:
+    - name: "dragon limbs"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+extremely_rare:
+  # Average denominator: (5000 + 8000) / 2 = 6500, but keeping as separate logic
+  # Use 5000 as it's the more common unique
+  accessibility: 5000
+  items:
+    - name: "dragon metal lump"
+      minimum: 1
+      maximum: 1
+      collection_log: true
+ultra_rare:
+  # Single item at 1/8000
+  accessibility: 8000
+  items:
+    - name: "draconic visage"
+      minimum: 1
+      maximum: 1
+      collection_log: true

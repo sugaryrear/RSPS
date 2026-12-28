@@ -1,0 +1,27 @@
+---
+id: 92
+name: "Fletching Supplies"
+items:
+  - name: "knife"
+  - name: "chisel"
+  - name: "sinew"
+  - name: "bow string"
+    amount: 1000
+  - name: "feather"
+    amount: 1000
+  - name: "arrow shaft"
+    amount: 1000
+  - name: "bronze dart tip"
+    amount: 1000
+  - name: "iron dart tip"
+    amount: 1000
+  - name: "steel dart tip"
+    amount: 500
+  - name: "bronze arrowtips"
+    amount: 1000
+  - name: "iron arrowtips"
+    amount: 1000
+  - name: "steel arrowtips"
+    amount: 1000
+  - name: "mithril arrowtips"
+    amount: 1000

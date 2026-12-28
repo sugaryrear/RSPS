@@ -1,0 +1,92 @@
+[
+  {
+    "id": 118,
+    "position": {
+      "x": 1973,
+      "y": 5356,
+      "height": 0
+    },
+    "walkingType": "FACE_EAST"
+  },
+  {
+    "id": 3226,
+    "position": {
+      "x": 1973,
+      "y": 5357,
+      "height": 0
+    },
+    "walkingType": "FACE_EAST"
+  },
+  {
+    "id": 4733,
+    "position": {
+      "x": 1973,
+      "y": 5358,
+      "height": 0
+    },
+    "walkingType": "FACE_EAST"
+  },
+  {
+    "id": 4753,
+    "position": {
+      "x": 1973,
+      "y": 5359,
+      "height": 0
+    },
+    "walkingType": "FACE_EAST"
+  },
+  {
+    "id": 5045,
+    "position": {
+      "x": 1973,
+      "y": 5360,
+      "height": 0
+    },
+    "walkingType": "FACE_EAST"
+  },
+  {
+    "id": 5036,
+    "position": {
+      "x": 1973,
+      "y": 5361,
+      "height": 0
+    },
+    "walkingType": "FACE_EAST"
+  },
+  {
+    "id": 7716,
+    "position": {
+      "x": 1973,
+      "y": 5362,
+      "height": 0
+    },
+    "walkingType": "FACE_EAST"
+  },
+  {
+    "id": 5810,
+    "position": {
+      "x": 1973,
+      "y": 5363,
+      "height": 0
+    },
+    "walkingType": "FACE_EAST"
+  },
+  {
+    "id": 5809,
+    "position": {
+      "x": 1973,
+      "y": 5364,
+      "height": 0
+    },
+    "walkingType": "FACE_EAST"
+  },
+  {
+    "id": 2886,
+    "position": {
+      "x": 1973,
+      "y": 5365,
+      "height": 0
+    },
+    "walkingType": "FACE_EAST"
+  }
+]

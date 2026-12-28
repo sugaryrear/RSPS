@@ -1,0 +1,20 @@
+---
+id: 170
+name: "Penance Rewards"
+items:
+  - id: 10548 # Fighter hat
+    price: 275
+  - id: 10550 # Ranger hat
+    price: 275
+  - id: 10547 # Healer hat
+    price: 275
+  - id: 10549 # Runner hat
+    price: 275
+  - id: 10551 # Fighter torso
+    price: 375
+  - id: 10555 # Penance skirt
+    price: 375
+  - id: 10552 # Runner boots
+    price: 100
+  - id: 10553 # Penance gloves
+    price: 150

@@ -1,0 +1,110 @@
+---
+id: 77
+name: "Vote Shop"
+items:
+  - id: 11739 #vote mbox
+    price: 5
+  - id: 6805 #fortune spin
+    price: 30
+  - id: 2528 #exp lamp
+    price: 5
+  - id: 12783 #row scroll
+    price: 50
+  - id: 24460 #faster clues
+    price: 25
+  - id: 7968 #25% skilling pet rate
+    price: 25
+  - id: 2841 #bonus xp
+    price: 25
+  - id: 6808 #double harvest 60 min
+    price: 5
+  - id: 6800 #bonus damage 60 min
+    price: 5
+  - id: 26713 #armadyl ornament kit
+    price: 30
+  - id: 88 #boots of lightness
+    price: 2
+  - id: 21259 #name change scroll
+    price: 5
+  - id: 6121 #break vial instruction
+    price: 1
+  - id: 23866 #crystal shard
+    price: 1
+  - id: 6529 #tokkul
+    price: 1
+  - id: 8851 #warrior guild token
+    price: 1
+  - id: 21820 #revenant ether
+    price: 1
+  - id: 28924 #sunfire splinters
+    price: 1
+  - id: 12934 #zulrah scales
+    price: 1
+  - id: 26356 #frozen key
+    price: 20
+  - name: "chaos gauntlets"
+    price: 5
+  - name: "arclight"
+    price: 5
+  - name: "coal bag"
+    price: 5
+  - id: 27012 #ammo mould
+    price: 5
+  - id: 25644 #imcando hammer
+    price: 5
+  - id: 28152 #nature offerings
+    price: 5
+  - name: "goldsmith gauntlets"
+    price: 5
+  - name: "ring of forging"
+    price: 5
+  - id: 25582 #fish barrel
+    price: 5
+  - id: 1580 #ice gloves
+    price: 5
+  - name: "gloves of silence"
+    price: 5
+  - id: 5553 #rogue top
+    price: 3
+  - id: 5554 #rogue mask
+    price: 3
+  - id: 5555 #rogue trousers
+    price: 3
+  - id: 5556 #rogue gloves
+    price: 3
+  - id: 5557 #rogue boots
+    price: 3
+  - id: 29976 #prescription goggles
+    price: 10
+  - id: 19685 #dark totem
+    price: 25
+  - name: "death talisman"
+    price: 2
+  - name: "blood talisman"
+    price: 5
+  - name: "wrath talisman"
+    price: 10
+  - name: "catalytic talisman"
+    price: 20
+  - name: "amys saw"
+    price: 20
+  - name: "imcando hammer"
+    price: 20
+  - name: "gricollers can"
+    price: 20
+  - name: "hespori seed"
+    price: 2
+  - name: "Magic butterfly net"
+    price: 2
+  - name: "spirit flakes"
+    price: 1
+  - name: "diabolic worms"
+    price: 1
+  - name: "ring of wealth scroll"
+    price: 20
+  - name: "burnt page"
+    price: 3
+  - name: "soaked page"
+    price: 3
+  - name: "fletching knife"
+    price: 20

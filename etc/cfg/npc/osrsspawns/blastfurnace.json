@@ -1,0 +1,20 @@
+[
+  {
+  "name": "Jorzik",
+  "id": 1561,
+  "x": 1935,
+  "y": 4969,
+  "z": 0,
+  "direction": "S",
+  "walkRange": 3
+},
+  {
+    "name": "Ordan",
+    "id": 1560,
+    "x": 1935,
+    "y": 4967,
+    "z": 0,
+    "direction": "E",
+    "walkRange": 0
+  }
+]

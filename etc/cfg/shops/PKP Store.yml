@@ -1,0 +1,67 @@
+id: 80
+name: "PKP store"
+items:
+  - id: 22616 # Vesta's chainbody
+    price: 600
+  - id: 22619 # Vesta's plateskirt
+    price: 550
+  - id: 22625 # Statius's full helm
+    price: 400
+  - id: 22628 # Statius's platebody
+    price: 600
+  - id: 22631 # Statius's platelegs
+    price: 500
+  - id: 22638 # Morrigan's coif
+    price: 400
+  - id: 22641 # Morrigan's leather body
+    price: 600
+  - id: 22644 # Morrigan's leather chaps
+    price: 500
+  - id: 22650 # Zuriel's hood
+    price: 300
+  - id: 22653 # Zuriel's robe top
+    price: 500
+  - id: 22656 # Zuriel's robe bottom
+    price: 400
+  - id: 22610 # Vesta's spear
+    price: 300
+  - id: 22613 # Vesta's longsword
+    price: 650
+  - id: 22622 # Statius's warhammer
+    price: 450
+  - id: 22634 # Morrigan's throwing axe
+    price: 300
+  - id: 22636 # Morrigan's javelin
+    price: 550
+  - id: 22647 # Zuriel's staff
+    price: 300
+  - id: 28072 # Dark bow imbue scroll
+    price: 100
+  - id: 28074 # Barrelchest anchor imbue scroll
+    price: 75
+  - id: 28076 # Dragon mace imbue scroll
+    price: 50
+  - id: 28078 # Dragon longsword imbue scroll
+    price: 50
+  - id: 28080 # Abyssal dagger imbue scroll
+    price: 150
+  - id: 28017 # Bounty hunter ornament kit
+    price: 50
+  - id: 27098 # Elder maul ornament kit
+    price: 50
+  - id: 26711 # Heavy ballista ornament kit
+    price: 50
+  - id: 27113 # Elder chaos robes ornament kit
+    price: 50
+  - id: 12846 # Bounty teleport scroll
+    price: 500
+  - id: 24595 # Blighted karambwan
+    price: 2
+  - id: 24589 # Blighted manta ray
+    price: 2
+  - id: 24592 # Blighted anglerfish
+    price: 2
+  - id: 24598 # Blighted super restore(4)
+    price: 2
+  - id: 27997 # Esoteric emblem (tier 1)
+    price: 2

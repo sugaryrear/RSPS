@@ -1,0 +1,51 @@
+id: 94
+name: "Blast Furnace"
+items:
+  - id: 1147 # Rune med helm
+    amount: 0
+  - id: 1163 # Rune full helm
+    amount: 0
+  - id: 1127 # Rune platebody
+    amount: 0
+  - id: 1093 # Rune plateskirt
+    amount: 0
+  - id: 1185 # Rune sq shield
+    amount: 0
+  - id: 1201 # Rune kiteshield
+    amount: 0
+  - id: 1113 # Rune chainbody
+    amount: 0
+  - id: 1079 # Rune platelegs
+    amount: 0
+  - id: 1145 # Adamant med helm
+    amount: 0
+  - id: 1161 # Adamant full helm
+    amount: 0
+  - id: 1123 # Adamant platebody
+    amount: 0
+  - id: 1091 # Adamant plateskirt
+    amount: 0
+  - id: 1183 # Adamant sq shield
+    amount: 0
+  - id: 1199 # Adamant kiteshield
+    amount: 0
+  - id: 1111 # Adamant chainbody
+    amount: 0
+  - id: 1073 # Adamant platelegs
+    amount: 0
+  - id: 1143 # Mithril med helm
+    amount: 0
+  - id: 1159 # Mithril full helm
+    amount: 0
+  - id: 1121 # Mithril platebody
+    amount: 0
+  - id: 1085 # Mithril plateskirt
+    amount: 0
+  - id: 1181 # Mithril sq shield
+    amount: 0
+  - id: 1197 # Mithril kiteshield
+    amount: 0
+  - id: 1109 # Mithril chainbody
+    amount: 0
+  - id: 1071 # Mithril platelegs
+    amount: 0

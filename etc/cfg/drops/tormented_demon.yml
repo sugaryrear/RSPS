@@ -1,0 +1,136 @@
+---
+npc_id: [13599, 13600, 13601]
+
+constant:
+  accessibility: 0
+  items:
+    - item: 25778 # Infernal ashes
+      minimum: 1
+      maximum: 1
+
+common:
+  # Average denominator: (8.793 + 12.75 + 12.75 + 12.75 + 12.75) / 5 = 11.959 -> 12
+  accessibility: 12
+  items:
+    - item: 73 # Magic shortbow (u) noted ~1/8.793
+      minimum: 1
+      maximum: 1
+    - item: 1127 # Rune platebody ~1/12.75
+      minimum: 1
+      maximum: 1
+    - item: 562 # Chaos rune ~1/12.75
+      minimum: 25
+      maximum: 100
+    - item: 892 # Rune arrow ~1/12.75
+      minimum: 65
+      maximum: 125
+    - item: 391 # Manta ray ~1/12.75
+      minimum: 1
+      maximum: 2
+
+uncommon:
+  # Average denominator: (17 + 17 + 25 + 25 + 25.5 + 25.5 + 25.5 + 25.5) / 8 = 23.25 -> 23
+  accessibility: 23
+  items:
+    - item: 1215 # Dragon dagger ~1/17
+      minimum: 1
+      maximum: 1
+    - item: 1392 # Battlestaff noted ~1/17
+      minimum: 1
+      maximum: 1
+    - item: 29587 # Smouldering gland ~1/25
+      minimum: 1
+      maximum: 1
+    - item: 29585 # Smouldering pile of flesh ~1/25
+      minimum: 1
+      maximum: 1
+    - item: 1201 # Rune kiteshield ~1/25.5
+      minimum: 1
+      maximum: 1
+    - item: 566 # Soul rune ~1/25.5
+      minimum: 50
+      maximum: 75
+    - item: 25772 # Malicious ashes ~1/25.5
+      minimum: 2
+      maximum: 3
+    - item: 570 # Fire orb noted ~1/25.5
+      minimum: 5
+      maximum: 7
+
+very_uncommon:
+  # Average denominator: (40.8 + 51 + 51 + 51 + 51 + 51) / 6 = 49.3 -> 49
+  accessibility: 49
+  items:
+    - item: 213 # Grimy kwuarm ~1/40.8
+      minimum: 1
+      maximum: 1
+    - item: 217 # Grimy dwarf weed ~1/51
+      minimum: 1
+      maximum: 1
+    - item: 215 # Grimy cadantine ~1/51
+      minimum: 1
+      maximum: 1
+    - item: 2434 # Prayer potion(4) ~1/51
+      minimum: 1
+      maximum: 1
+    - item: 141 # Prayer potion(2) ~1/51
+      minimum: 2
+      maximum: 2
+    - item: 11237 # Dragon arrowtips ~1/51
+      minimum: 30
+      maximum: 40
+
+kinda_rare:
+  # Average denominator: (68 + 81.6 + 102 + 102) / 4 = 88.4 -> 88
+  accessibility: 88
+  items:
+    - item: 2485 # Grimy lantadyme ~1/68
+      minimum: 1
+      maximum: 1
+    - item: 211 # Grimy avantoe ~1/81.6
+      minimum: 1
+      maximum: 1
+    - item: 207 # Grimy ranarr weed ~1/102
+      minimum: 1
+      maximum: 1
+    - item: 3051 # Grimy snapdragon ~1/102
+      minimum: 1
+      maximum: 1
+
+super_rare:
+  # Average denominator: (125 + 136 + 255) / 3 = 172
+  accessibility: 172
+  items:
+    - item: 29583 # Smouldering heart ~1/125
+      minimum: 1
+      maximum: 1
+    - item: 219 # Grimy torstol ~1/136
+      minimum: 1
+      maximum: 1
+    - item: 70 # Magic longbow (u) ~1/255
+      minimum: 1
+      maximum: 1
+
+# COLLECTION LOG ITEMS ONLY BELOW
+# Collection log auto-counts non-constant drops only in rare, very_rare, and extremely_rare.
+rare:
+  # Guthixian temple teleport 1/12
+  accessibility: 12
+  items:
+    - item: 29684 # Guthixian temple teleport
+      collection_log: true
+      minimum: 2
+      maximum: 2
+
+very_rare:
+  # Average denominator: (500 + 501) / 2 = 500.5 -> 501
+  accessibility: 501
+  items:
+    - item: 29580 # Tormented synapse 1/500
+      collection_log: true
+      minimum: 1
+      maximum: 1
+    - item: 29574 # Burning claw 1/501
+      collection_log: true
+      minimum: 1
+      maximum: 1

@@ -1,0 +1,5 @@
+dataSource.user=YOUR_DATABASE_USER
+dataSource.password=REPLACE_WITH_LOCAL_PASSWORD
+dataSource.databaseName=YOUR_DATABASE_NAME
+dataSourceClassName=com.mysql.cj.jdbc.MysqlDataSource
+dataSource.url=jdbc:mysql://127.0.0.1:3306/
